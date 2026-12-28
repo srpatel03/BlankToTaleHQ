@@ -1,0 +1,1672 @@
+[
+  {
+    "id": "outdoor_001",
+    "title": "The Upside-Down Tent Crisis",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., breezy, wobbly, heroic"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., seven, forty-two, three"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., pool noodle, toaster, accordion"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., flapping, wobbling, sneezing"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., proudly, frantically, clumsily"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., boing, whoosh, ka-thwack"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., chipmunk, alpaca, goose"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., parka, tutu, flip-flop"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pancake, burrito, marshmallow"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Great pinecones!, Yikes!, Huzzah!"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., architect, referee, tuba instructor"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., bewilderment, triumph, giggles"
+      }
+    ],
+    "template": "The box promised a {adj_1} two-second pop-up tent that practically pitched itself. After {number_1} confusing minutes on the gravel pad, our campsite looked less like a shelter and more like a giant folded {object_1}. The fiberglass poles were {verb_ing_1} wildly in every direction while I held the zipper corner {adverb_1} and pretended I had read the diagram.\n\nJust as we shoved the final aluminum stake into the dirt, the tent snapped upward with a magnificent {sound_1}. Unfortunately, the rainfly was inside out, the skylight sat right above the doormat, and the mud flap was waving cheerfully at the sky like a tiny parade flag. A curious {animal_1} trotted over wearing zero fear and stared at our doorway as if deciding whether to leave a five-star review.\n\nMy cousin crawled inside wearing a bright yellow {clothing_1} and immediately announced that the floor felt suspiciously like a lumpy {food_1}. \"{exclamation_1}\" I shouted, realizing we had staked the entire thing directly over the picnic-table bench. Soon three neighboring campers pulled up folding chairs to watch, cheering like spectators at a championship game.\n\nInstead of starting over, we tipped our hats like a proud {job_title_1} inspecting a masterpiece and declared it an upside-down loft suite. The breeze blew sideways, our flashlights swung overhead, and the whole tent radiated pure {emotion_1}. Nobody slept a wink, yet every ranger in the valley still asks for the blueprint."
+  },
+  {
+    "id": "outdoor_002",
+    "title": "Raccoon Diplomacy at Midnight",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Pine Hollow, Moose Creek, Echo Basin"
+      },
+      {
+        "key": "time_number",
+        "label": "Number",
+        "hint": "e.g., two, eleven, seventeen"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., marshmallows, mittens, spoons"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., solemn, crunchy, suspicious"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Sherlock Holmes, Yoda, Captain Hook"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., trail mix, cheesy popcorn, pickle jar"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., bowed, marched, tiptoed"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, pinky toe, whisker"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., root beer, maple syrup, sparkling water"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., napkin, pinecone, kazoo"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., diplomatically, dramatically, politely"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Deal!, Hold everything!, Mercy!"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., peaceful, sticky, historic"
+      }
+    ],
+    "template": "Nobody warns you that camping at {place_1} requires a permit for midnight snack negotiations. Around {time_number} o'clock, I unzipped the tent to check on our lockbox and spotted five tiny masked silhouettes sitting calmly on the picnic bench. Beside them sat an open bag of {plural_noun_1}, stacked in a surprisingly {adj_1} pyramid.\n\nThe leader had the sharp gaze of {celeb_1} and wore a crumb of {food_1} right on his nose like a medal of honor. He gently {verb_past_1} toward our cooler, tapped the latch with one polite {body_part_1}, and waited for my counteroffer. Meanwhile, his deputy unscrewed our thermos of {liquid_1} with terrifying efficiency.\n\nThinking fast, I laid a clean paper {noun_1} between us and pushed forward two stale crackers. The council huddled together, whispered softly in clicks and squeaks, and nodded {adverb_1}. \"{exclamation_1}\" I whispered back, signing our imaginary treaty with a marshmallow skewer.\n\nThey collected the crackers in single file and vanished beneath the cedars without knocking over a single lantern. For the rest of the weekend, our campsite stayed spotless, our cooler remained untouched, and we enjoyed the most {adj_2} alliance in park history. Truly, great diplomacy starts with decent crunch."
+  },
+  {
+    "id": "outdoor_003",
+    "title": "Captain Dramatic's Scenic Hike",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., perilous, sparkly, mildly damp"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., acorn, puddle, gravel pebble"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., pirate captain, weather anchor, opera singer"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., brace, salute, whisper"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., ferns, squirrels, pinecones"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., dread, awe, mild confusion"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., windbreaker, scarf, rain boot"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., granola bar, pretzel, apple slice"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., dun-dun-dun, crunch, squeak"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, cautiously, loudly"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., parking lot, gift shop, gazebo"
+      }
+    ],
+    "template": "The trailhead sign called it an easy stroll, yet our guide introduced the loop as a {adj_1} voyage beyond the edge of comfort. Before we stepped past the very first {noun_1}, he puffed out his chest like a retired {job_title_1} and told everyone to {verb_base_1} for shifting conditions. We were still twenty feet from the vending machine.\n\nEvery bend in the mulch path received a full theatrical monologue. When we passed three sleepy {plural_noun_1}, he froze in silent {emotion_1} and adjusted his oversized {clothing_1} against the fierce two-mile-per-hour breeze. At the halfway bench, he rationed half a {food_1} to each hiker as if winter were closing in around us.\n\nA tiny bluejay hopped across the boardwalk and let out a cheerful {sound_1}, which our guide immediately translated as an omen of legend. He marched {adverb_1} over the flat wooden bridge while narrating our bravery to a passing golden retriever. Even the park rangers near the trail marker tried hard not to grin.\n\nForty minutes later, we staggered victoriously back into the {place_1} with zero blisters and maximum glory. Our guide offered everyone an imaginary bronze badge for surviving the gentle meadow. I bought a lemonade just to keep the legend alive."
+  },
+  {
+    "id": "outdoor_004",
+    "title": "The Rogue Kayak Regatta",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., neon, fearless, sideways"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Willow River, Splashy Creek, Beaver Bend"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., honk, splash, bloop"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., spinning, paddling, waving"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., duckling, otter, heron"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., spatula, boomerang, umbrella"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, wildly, backward"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., lily pads, buoys, spectators"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Full speed sideways!, Ahoy!, Whoops!"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., lemonade, river spray, iced tea"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cinnamon roll, trophy cookie, watermelon"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., paddle, sunglasses, bucket hat"
+      }
+    ],
+    "template": "All I wanted was a peaceful Saturday float down {place_1} in my uncle's bright, {adj_1} kayak. Somehow I drifted directly behind the starting buoy right before the mayor blew the race horn with a mighty {sound_1}. Before I could explain I was just looking for a shady bank, sixty sleek racing boats surged past me.\n\nMy borrowed kayak had only one talent: {verb_ing_1} in slow decorative circles. A tiny {animal_1} swam alongside me, visibly faster than my finest strokes. I tried steering left with my paddle, which worked about as well as rowing a bathtub with a bendy {object_1}.\n\nStill, the crowd on the wooden bridge cheered louder for me than for the champions. I glided {adverb_1} straight past three floating {plural_noun_1} and yelled, \"{exclamation_1}\" whenever a gentle wave splashed over the bow. Half the river seemed to be rooting for the cheerful yellow spinning top, even after my cooler tipped and soaked my sandwich in cool {liquid_1}.\n\nBy the time I crossed the finish banner sideways twenty minutes after everyone else, the judges handed me a ribbon and a giant {food_1} for Most Entertaining Navigation. I raised my dripping {noun_1} high above my head and took a wobbly bow. Next year, I might even bring two oars."
+  },
+  {
+    "id": "outdoor_005",
+    "title": "Turf War at the Birdwatching Blind",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., feathered, solemn, whispery"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., sparrow, flamingo, pancake"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., four, twelve, twenty-nine"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., cargo vest, sun hat, bowtie"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., thermos, binoculars, field notebook"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., tiptoed, glared, coughed"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., chamomile tea, hot cocoa, pickle juice"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., tweedle-dee, squawk, toot"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., stealthily, furiously, politely"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., cattails, breadcrumbs, checklists"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., blueberry scone, pretzel rod, cheese cube"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., pride, panic, stunned silence"
+      }
+    ],
+    "template": "Dawn had barely broken over the marsh when two rival birding clubs claimed the same wooden lookout shed. Both teams were chasing the legendary golden-crowned {noun_1}, a bird so {adj_1} that nobody had snapped a clear photo in {number_1} seasons. The tension was thick enough to slice with a plastic butter knife.\n\nOur squad leader wore a camouflage {clothing_1} packed with emergency pencils and polished her trusty {object_1} without blinking. Across the bench, the opposing club captain quietly {verb_past_1} and poured himself a steaming cup of {liquid_1} just to prove his nerves were made of steel. Nobody dared whisper above the volume of a dandelion.\n\nSuddenly, from deep inside the reeds came a bright, melodic {sound_1}. Twelve pairs of elbows bumped {adverb_1} against the window frame while everyone scrambled to flip through their {plural_noun_1}. Unfortunately, the mysterious melody turned out to be my cousin's ringtone going off right as she unwrapped a crinkly {food_1}.\n\nBoth clubs stared at her in pure, motionless {emotion_1}, then erupted into muffled giggles that scared away three ducks. The legendary bird never appeared, so we called a truce and traded snacks on the boardwalk. Turns out, silent rivalry makes everyone hungry by seven in the morning."
+  },
+  {
+    "id": "outdoor_006",
+    "title": "Lost on the Ski Lift",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., frosty, glittery, overly confident"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., mitten, wool sock, earmuff"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., dangling, yodeling, spiraling"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., clunk, buzz, kerplunk"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., bunny hill, lodge patio, cocoa shack"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., snowmaker, mascot, trumpet player"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cinnamon donut, chili bowl, waffle"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., cheerfully, gently, dramatically"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Frosty the Snowman, Gandalf, Shrek"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Timber!, Save my cocoa!, Upward!"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., pinecone, chairlift, snowball"
+      }
+    ],
+    "template": "My very first chairlift ride began with {adj_1} energy and ended with me losing one fuzzy {clothing_1} somewhere over tower two. As the steel bar clicked down, my ski poles crossed like drumsticks and left me {verb_ing_1} slightly sideways above the pine tops. Then the whole cable rolled to a polite pause with a gentle {sound_1}.\n\nThere I sat, suspended smoothly above the snowy {place_1}, enjoying a breathtaking panoramic view of toddlers zipping down the slope without poles. Directly beside me hung the mountain's chattiest {job_title_1}, who happily pulled a slightly squished {food_1} out of his jacket pocket and offered to share life advice.\n\nWhile the crew reset a stubborn pulley, my neighbor waved {adverb_1} to every squirrel below and rated each passing skier's jacket color. He swore he once saw {celeb_1} ride the very same chair backward with a ukulele. \"{exclamation_1}\" I laughed as the breeze spun our skis like little weather vanes.\n\nThree minutes later, the lift hummed back to life and dropped us safely at the summit sign. Before I even clicked off the ramp, a ski patroller handed back my rescued mitten perched neatly on a wooden {noun_1}. Honestly, the scenic intermission was the best part of the whole mountain."
+  },
+  {
+    "id": "outdoor_007",
+    "title": "The Great Treasure Map Detour",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., crumpled, mysterious, coffee-stained"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., bicycle bell, wooden duck, spoon"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., twelve, forty, three"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., boulders, brambles, flamingos"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., hopped, crept, tumbled"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., knee, chin, thumb"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., crunch, splash, ta-da"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., mysteriously, eagerly, sideways"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., backyard patio, cul-de-sac, town park"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., potato salad, lemonade pie, taco"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., retired librarian, baker, pirate"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., trophy, cookie tin, garden gnome"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., delight, giggles, pure victory"
+      }
+    ],
+    "template": "We bought the {adj_1} treasure map for fifty cents at a roadside yard sale tucked inside an old tin box shaped like a {object_1}. The dotted trail promised hidden gold just {number_1} paces past the twin weeping willows and a cluster of suspicious {plural_noun_1}. Naturally, we canceled all our sensible afternoon plans immediately.\n\nFollowing the faded arrows, we {verb_past_1} across a trickling creek, ducked under low maple branches, and brushed one tiny sticker burr off my left {body_part_1}. Every ten minutes we heard a promising {sound_1} from the bushes, only to discover another curious rabbit monitoring our questionable compass skills.\n\nThe red X finally pointed {adverb_1} over a split-rail fence and straight into a sunny {place_1} bursting with checkered tablecloths. Instead of buried doubloons, a neighborhood potluck was serving giant platters of fresh {food_1}. The host turned out to be a cheerful {job_title_1} who recognized the doodle instantly.\n\nApparently, her grandchildren had drawn the map two summers ago to mark the secret hiding spot of a backyard {noun_1}. She awarded us two paper plates, extra napkins, and honorary explorer stickers anyway. We left with zero pirate gold and a surprising abundance of {emotion_1}."
+  },
+  {
+    "id": "outdoor_008",
+    "title": "Zip Line Confidence Check",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., fearless, squeaky, airborne"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., squirrel, eagle, flying toaster"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., sixty, eight, one hundred"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., kneecap, elbow, earlobe"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., nervously, briskly, heroically"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Geronimo!, Oh biscuits!, Look Mom!"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., ziiip, whoooa, screech"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., spinning, giggling, kicking"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., treetops, pinecones, butterflies"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., jellybean, pretzel, gummy bear"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., pride, dizzy relief, pure joy"
+      }
+    ],
+    "template": "In the parking lot, I talked like the most {adj_1} daredevil in the forest, boasting I would glide across the canopy like a seasoned {noun_1}. Climbing {number_1} wooden stairs up the oak tower cured that confidence instantaneously. Suddenly, my brave knees felt connected by rubber bands and every tiny {body_part_1} forgot how to relax.\n\nThe instructor clipped my shiny pulley onto the cable and smiled {adverb_1}. Taking one shaky breath, I stepped off the ledge shouting \"{exclamation_1}\" at a volume normally reserved for stadium sports. Gravity grabbed hold with a whistling {sound_1}, and I shot over the ferns while {verb_ing_1} gently in a slow midair spin.\n\nHalfway across, the panic melted into dazzling green {plural_noun_1} rushing past my sneakers. I even waved at a startled woodpecker perched on a branch the size of a {food_1}. When my boots finally skidded softly onto the foam landing mat, I stood tall overflowing with {emotion_1} and asked if we could do the big tower twice."
+  },
+  {
+    "id": "outdoor_009",
+    "title": "The Campfire Chili Championship",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Redwood Ridge, Timber Gulch, Sunny Hollow"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., smoky, bubbly, questionable"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., gummy worms, waffles, pickle slices"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., five, nineteen, three"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., apple cider, ginger ale, broth"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., canoe paddle, ladle, wooden spoon"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., bubbling, steaming, whistling"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., bloop, sizzle, kaboom"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., food critic, park ranger, mayor"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., bravely, suspiciously, enthusiastically"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Spicy!, Incredible!, More cornbread!"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., trophy, apron, golden spatula"
+      }
+    ],
+    "template": "Every autumn at {place_1}, campers compete in a legendary cook-off for the coveted wooden spoon crown. This year, I arrived determined to unveil a boldly {adj_1} Dutch-oven chili built strictly from what remained in our trunk. My secret pantry list included kidney beans, crushed tortilla chips, and exactly one handful of mystery {food_1} I swore would caramelize.\n\nWe stacked {number_1} glowing briquettes beneath the heavy iron lid and splashed in a generous glug of {liquid_1}. Since our whisk had gone missing near the tent pegs, my teammate stirred the swirling pot with the handle end of a scrubbed {object_1}. Within twenty minutes, the mixture was {verb_ing_1} cheerfully and puffing out fragrant clouds.\n\nOne especially ambitious bubble popped with a theatrical {sound_1}, dusting the judge's clipboard in bright paprika. Stepping up to the tasting table, the head judge—a stern {job_title_1} with legendary taste buds—raised his spoon {adverb_1} and took a single cautious bite. The entire meadow held its breath.\n\nHis eyebrows climbed straight toward his beanie before he bellowed, \"{exclamation_1}\" and requested seconds with extra cheddar. We somehow took second place and won a slightly singed {noun_1} for Most Creative Improvisation. I still refuse to reveal the full ingredient list."
+  },
+  {
+    "id": "outdoor_010",
+    "title": "Moose Crossing Etiquette",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., towering, unbothered, fuzzy"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Glacier Pass, Cedar Road, Mountain Loop"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., nine, fourteen, thirty"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., strolled, ambled, paused"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., bumper sticker, surfboard, spare tire"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., politely, calmly, judgmentally"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., apple core, bagel, cheese puff"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., snort, hum, click"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., minivans, bicycles, cameras"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., amazement, patience, quiet awe"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., roundabout, parade float, statue"
+      }
+    ],
+    "template": "Scenic driving along {place_1} moves wonderfully until an extraordinarily {adj_1} moose decides the center stripe belongs to him. Ahead of us, {number_1} cars tapped their brake lights in crisp harmony as the furry giant {verb_past_1} squarely across the asphalt. Nobody dared touch a horn.\n\nMoving at the unhurried pace of a Sunday porch swing, the moose drifted past a blue sedan and leaned close to study a peeling {object_1} on its rear window. He sniffed the air {adverb_1}, seemingly unimpressed by the family trying to hide a half-eaten {food_1} behind their windshield visor. Then he released one deep, resonant {sound_1} that rattled our rearview mirror.\n\nSoon our whole lane of {plural_noun_1} sat silently like guests waiting for a conductor to raise his baton. Everyone lowered their windows just an inch, watching in genuine {emotion_1} as sunlight glinted off his broad antlers. He clearly knew he owned the road, the shoulder, and the entire county.\n\nAfter holding court like a regal {noun_1} for eight memorable minutes, he casually hopped the guardrail into a patch of clover. Every driver applauded softly as traffic rolled forward again. That was easily the fanciest traffic jam of our lives."
+  },
+  {
+    "id": "outdoor_011",
+    "title": "Glamping Goes Slightly Off-Script",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., cozy, over-the-top, sparkly"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., throw pillows, fairy lights, llamas"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., chandelier, toaster, beanbag"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., disco ball, waffle iron, humidifier"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., pssshht, ding-dong, splat"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., mist, rainwater, lemonade"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., bathrobe, slippers, sleeping mask"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, frantically, triumphantly"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., floating, bouncing, giggling"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., croissant, s'more, cucumber sandwich"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Nature is wild!, Splash zone!, Bravo!"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., amusement, soggy bliss, wonder"
+      }
+    ],
+    "template": "The rental listing described our forest yurt as rustic serenity, yet stepping inside revealed a delightfully {adj_1} living room surrounded by twenty fluffy {plural_noun_1}. Above the quilted mattress hung a solar-powered {noun_1} swaying softly with every passing breeze. On the nightstand sat a welcome manual and a suspiciously shiny {object_1}.\n\nI was praising how effortless luxury camping felt when the lawn's hidden automatic sprinkler triggered with a startling {sound_1}. Two spinning nozzles aimed straight through our breezy canvas doorway, spritzing our decorative rugs in icy {liquid_1}. I leaped up wearing a giant plush {clothing_1} and wrestled the zipper flap shut.\n\nMoving {adverb_1} across the deck, we rescued our outdoor snacks while the inflatable ottoman started {verb_ing_1} gently down the gravel walkway. By the time the timer clicked off five minutes later, the porch shone like a tiny spa pool and my neatly plated {food_1} looked slightly damp around the edges.\n\n\"{exclamation_1}\" my partner laughed, tossing me a monogrammed towel from the bamboo basket. We brewed peppermint tea, flipped on the twinkling window stars, and soaked in pure {emotion_1}. Roughing it has never involved quite so many decorative cushions."
+  },
+  {
+    "id": "outdoor_012",
+    "title": "The Sandcastle Building Permit",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., colossal, crooked, damp"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., moat, lighthouse, garage"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., seashell, plastic shovel, flip-flop"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., four, seventeen, eighty"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., seagulls, crabs, beach towels"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., city inspector, lifeguard, architect"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., seriously, dramatically, politely"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., squawk, whoosh, bloop"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pretzel bite, strawberry, french fry"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., saluted, cheered, giggled"
+      }
+    ],
+    "template": "What started as a modest bucket tower quickly spiraled into a {adj_1} coastal fortress complete with drawbridge and defensive {noun_1}. We carved spiral staircases using nothing sharper than a cracked {object_1} and hauled {number_1} sloshing buckets straight from the foamy surf. Even the nearby umbrella crowd paused their crossword puzzles to watch.\n\nOur architectural critics arrived swiftly: five bold {plural_noun_1} strolling right along the perimeter wall like tiny inspectors. Moments later, the tanned lifeguard strolled past pretending to be a strict {job_title_1}, shading his eyes {adverb_1} as he studied our leaning turret. He asked whether we had filed proper paperwork with the tide.\n\nRight on cue, a sneaky afternoon wave rolled in with a bubbling {sound_1}, nibbling off our west garden and claiming one stray {food_1} wrapper left nearby. Everybody {verb_past_1} as the moat filled smoothly to the brim, turning our grand castle into a splendid beachfront swimming pool. Sure, the whole palace vanished by sunset, yet our permit record remains spotless."
+  },
+  {
+    "id": "outdoor_013",
+    "title": "S'mores Engineering Failure",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., scientific, toasted, ambitious"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., rocket engineer, baker, magician"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., coat hanger, twig, selfie stick"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., three, thirty-eight, ninety"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., spinning, wobbling, whistling"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., fwoosh, pop, plop"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., majestically, hastily, clumsily"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., nose, eyebrow, thumb"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., charcoal briquette, volcano cake, waffle"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Blast off!, Sticky alert!, Perfect!"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., napkin, graham cracker, trophy"
+      }
+    ],
+    "template": "Some people toast marshmallows simply for dessert, whereas I approach campfires with a {adj_1} blueprint worthy of a veteran {job_title_1}. First, I engineered a telescoping roasting wand from one sturdy maple branch and a spare {object_1}. Next, I calculated the golden thermal zone at roughly {number_1} degrees of imaginary warmth.\n\nEverything went smoothly while I practiced {verb_ing_1} the stick at precisely two rotations per second. Then one breezy ember hopped sideways with a bright {sound_1}, turning my snowy marshmallow into a miniature campfire of its own. Blowing it out {adverb_1}, I launched a soft gooey comet straight past my brother's left {body_part_1} and onto a waiting plate.\n\nThe outer shell resembled a crispy {food_1}, yet the center stayed deliciously creamy. \"{exclamation_1}\" cheered the whole log circle as I hastily slapped the masterpiece onto a waiting {noun_1}. Science may have bruised my dignity, though nobody turned down a bite."
+  },
+  {
+    "id": "outdoor_014",
+    "title": "The Suspiciously Friendly Goat",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Clover Ridge, Windy Peak, Pebble Meadow"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., charismatic, fluffy, fearless"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., yoga mat, clipboard, cowbell"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., trotted, bounded, winked"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., headband, poncho, hiking sock"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., baa-aah, honk, chime"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., confidently, gracefully, cheekily"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., trail apple, celery stick, oat biscuit"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., hikers, pinecones, sunglasses"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., tour director, life coach, referee"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., whistle, trail map, lantern"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., laughter, admiration, bewilderment"
+      }
+    ],
+    "template": "The outdoor stretching walk up {place_1} was supposed to bring serene mindfulness until a strikingly {adj_1} mountain goat hijacked the itinerary. Before anyone even unrolled a colorful {object_1}, he {verb_past_1} squarely to the front of the line and inspected my friend's brand-new {clothing_1}.\n\nWith one triumphant {sound_1}, he climbed gracefully atop the trailhead boulder and surveyed the group {adverb_1}. Whenever our instructor paused to explain breathing techniques, the goat politely chewed a stray dandelion and stared hopefully at the pocket holding my {food_1}. Within five minutes, half the {plural_noun_1} were mirroring the goat's posture instead of the instructor's.\n\nClearly enjoying his promotion to head {job_title_1}, our bearded guide led us briskly around the scenic loop, stopping thoughtfully at the best sunset rock. He even nudged our guide's dangling {noun_1} right as everyone gathered for the final group photo.\n\nBy the trail exit, the entire crew was beaming with {emotion_1} and pitching in for extra alfalfa treats. The brochure promised fresh air and balance, yet nobody expected such phenomenal hooves."
+  },
+  {
+    "id": "outdoor_015",
+    "title": "Compass Calibration Chaos",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., stubborn, shiny, battery-free"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., cereal box, gumball machine, sofa cushion"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Whispering Pines, Oak Hollow, Fern Creek"
+      },
+      {
+        "key": "direction_word",
+        "label": "Noun",
+        "hint": "e.g., pinecone, waterfall, picnic bench"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., six, twenty-three, eleven"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., boldly, mysteriously, repeatedly"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., spun, shivered, pointed"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., squirrels, trail markers, daisies"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., peanut butter sandwich, pretzel, mango"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Eureka!, Wait a second!, Oops!"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., tick-tock, bonk, zing"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., relief, sheepish glee, triumph"
+      }
+    ],
+    "template": "Determined to prove I had {adj_1} old-school wilderness instincts, I tucked away my phone and pulled a bright plastic compass straight from a {object_1}. Today's scavenger hunt across {place_1} required finding one mossy bridge, three carved owls, and the legendary painted {direction_word}. How hard could true north be?\n\nRoughly {number_1} minutes later, we marched {adverb_1} past the exact same split birch tree for the third time in a row. Every time I turned toward the ridge, the little red needle {verb_past_1} wildly toward my backpack pocket. Two curious {plural_noun_1} sat overhead watching us trace a remarkably neat circle around a berry bush.\n\nWe stopped on a sunny flat stone to split a squished {food_1} and figure out why the Earth's magnetic field seemed annoyed with me. \"{exclamation_1}\" my teammate burst out, tapping the chunky metal thermos strapped right beside my wrist. The giant magnet on its cap dropped away with a cheerful {sound_1}, and the needle snapped instantly toward the trailhead sign.\n\nWe laughed with pure {emotion_1}, jogged straight to the painted marker ten yards ahead, and finished just before lunchtime. Lesson learned: wilderness navigation works vastly better without a lunchbox interfering."
+  },
+  {
+    "id": "outdoor_016",
+    "title": "The Overnight Fishing Derby",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., four, five, twelve"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sleepy, legendary, sparkly"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Mirror Lake, Catfish Cove, Loony Pond"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., rubber boot, flannel cap, raincoat"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., donut, corn chip, gummy worm"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., plunk, splash, zing"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., eagerly, wildly, clumsily"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., lawn chair cushion, tuba, rubber duck"
+      },
+      {
+        "key": "object_2",
+        "label": "Object",
+        "hint": "e.g., license plate, garden hose, bowling pin"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Aquaman, Captain Ahab, SpongeBob"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Whopper!, Keep reeling!, Unbelievable!"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., minnows, judges, bullfrogs"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., trophy, plaque, pancake breakfast"
+      }
+    ],
+    "template": "Waking up at {number_1} in the morning requires either serious dedication or a dream about winning the {adj_1} fishing derby at {place_1}. Wrapped in my oversized plaid {clothing_1}, I balanced a thermos beside a box of lucky glazed {food_1} and cast my line smoothly across the misty water. The bobber landed with a satisfying {sound_1}.\n\nTen minutes later, my rod bowed sharply and I reeled {adverb_1} while my friends scrambled for the landing net. Out of the shimmering ripples popped one soggy, mossy {object_1}. Undeterred, I cast back out beside the lily pads and promptly landed a remarkably clean vintage {object_2} tangled neatly in weeds.\n\nBy sunrise, my cooler held zero fish but enough yard-sale treasures to impress {celeb_1}. Right before the closing horn blew, my line tugged once more with ferocious spirit. \"{exclamation_1}\" I hollered, hoisting up a grinning six-inch perch while the shoreline {plural_noun_1} erupted in applause.\n\nAt the weigh-in booth, I proudly entered both my polite little perch and my impressive salvage collection. The judges laughed so hard they handed me an honorary {noun_1} for Most Creative Catch. Next season, I am switching to a stronger lure and a bigger net."
+  },
+  {
+    "id": "outdoor_017",
+    "title": "Hammock Physics 101",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., breezy, peaceful, overly bouncy"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., birch trees, palms, fence posts"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., novel, comic book, harmonica"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., smoothly, cautiously, sideways"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., burrito, taco shell, caterpillar"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., twang, whoosh, boing"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, knee, ankle"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., rocking, flailing, chuckling"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pineapple, biscuit, watermelon"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., serenity, dizzy pride, pure giggles"
+      }
+    ],
+    "template": "All I dreamed about was one {adj_1} afternoon swinging silently between two tall {plural_noun_1} with my favorite adventure {noun_1}. The instructions insisted every knot held tight, so I sat down {adverb_1} in the fabric center without testing my balance first. Physics disagreed within half a second.\n\nThe striped canvas rolled me up like a cozy lunchtime {object_1} and tilted backward with a theatrical {sound_1}. Before I could catch my slipping sunglasses, one sturdy {body_part_1} popped skyward while I kept {verb_ing_1} gently upside down like a sleepy bat. A neighbor passing with a picnic basket stopped to admire my daring acrobatics.\n\nEventually I tumbled safely onto the soft clover without dropping my snack bag of sliced {food_1}. I re-tied the straps two inches lower, climbed back in horizontally, and drifted off radiating {emotion_1}. Relaxation takes practice, yet gravity makes a phenomenal teacher."
+  },
+  {
+    "id": "outdoor_018",
+    "title": "The Cave Tour Echo Incident",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., echoing, glittery, chilly"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Crystal Caverns, Batty Hollow, Deepstone Cave"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., ninety, twelve, two hundred"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., stalactites, helmets, lanterns"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., geologist, choir director, magician"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., whispered, coughed, hummed"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pickles, pancakes, nachos"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., yodel-lay-hee, boop, rumble"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., solemnly, cheerfully, awkwardly"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Batman, Darth Vader, Scooby-Doo"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Marvelous!, Who said that?, Encore!"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., delight, giggles, awe"
+      }
+    ],
+    "template": "Deep inside the cool, {adj_1} chambers of {place_1}, our group stepped {number_1} feet underground to admire sparkling stone curtains and hanging {plural_noun_1}. Our ranger guide spoke softly like a patient {job_title_1}, explaining that the cathedral dome carried even the tiniest whisper across the entire cavern.\n\nNaturally, my little brother chose that exact silent moment and accidentally {verb_past_1} the single word \"{food_1}\" toward the ceiling. The cavern walls bounced it right back with a booming, musical {sound_1} that rolled dramatically around three rocky corners. Seconds later, the whole tour group stared {adverb_1} into the amber glow of the walkway lights.\n\nWithout missing a beat, the guide lowered her chin and imitated {celeb_1} asking for extra butter on the side. The echo doubled instantly, sounding like an underground comedy orchestra performing for invisible bats. \"{exclamation_1}\" cheered the front row, turning a solemn geology lesson into an unforgettable acoustic concert.\n\nBy the time we rode the tiny elevator back into bright sunshine, every face glowed with {emotion_1}. Rocks may take centuries to form, yet one silly echo makes them unforgettable in a heartbeat."
+  },
+  {
+    "id": "outdoor_019",
+    "title": "Whitewater Rafting Orientation",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., bubbly, fearless, splashy"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., river guide, stunt coach, cheerleader"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., life vest, helmet, water shoe"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., rubber chicken, megaphone, paddle"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., seven, fifteen, three"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., lean, duck, cheer"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., splash, roar, ker-swoosh"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., frantically, proudly, sideways"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., glacier water, foamy spray, lemonade"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., chin, shoulder, pinky"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., waves, paddles, giggles"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., energy bar, pretzel, watermelon slice"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., High-five!, Paddle party!, Woohoo!"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., exhilaration, triumphant pride, joy"
+      }
+    ],
+    "template": "Before launching into our first rapid, our wildly {adj_1} {job_title_1} buckled every orange {clothing_1} tight enough to hug a sequoia. Waving a well-worn {object_1} in the air, she rattled off {number_1} vital safety commands and instructed everyone to {verb_base_1} sharply whenever she shouted \"Taco time.\" We nodded like absolute pros.\n\nFifty yards downstream, the frothy river rose up with a booming {sound_1} and instantly erased all memory of our briefing. Four crew members paddled forward, two paddled backward, and I stirred the current {adverb_1} like a giant soup pot. A glorious wall of chilly {liquid_1} soaked everyone straight from boots to {body_part_1}.\n\nSomehow we bounced straight through the rolling {plural_noun_1} right side up, laughing harder than we had all summer. In the calm eddy below, our guide tossed out celebratory wedges of crisp {food_1} while every crewmate slapped paddles together overhead. \"{exclamation_1}\" echoed off the canyon cliff above us.\n\nWe arrived at the gravel takeout dock drenched, windswept, and overflowing with pure {emotion_1}. Sure, our timing needed work, yet our splash enthusiasm earned a perfect ten."
+  },
+  {
+    "id": "outdoor_020",
+    "title": "Stargazing Without a Telescope",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., breezy, starry, snack-filled"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Bald Hilltop, Meadow Crest, Lookout Ridge"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., quilts, thermoses, lawn chairs"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., hot chocolate, apple cider, herbal tea"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., kettle corn, cookies, cheese crackers"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., giraffe, teapot, roller skate"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., solemnly, enthusiastically, wildly"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Neil Armstrong, Merlin, Buzz Lightyear"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., blinking, drifting, racing"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., zoom, twinkle, beep"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Make a wish!, Look there!, Classic!"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., wonder, coziness, quiet joy"
+      }
+    ],
+    "template": "Hosting a {adj_1} meteor-shower watch party atop {place_1} seemed brilliant until we realized nobody remembered to pack the telescope. Improvising cheerfully, we spread out four thick {plural_noun_1}, passed around mugs of steaming {liquid_1}, and guarded a giant bowl of salty {food_1} from the chilly hilltop breeze.\n\nWith zero star charts to restrict us, we boldly invented our own constellations. My sister pointed straight upward and traced a shimmering sky {noun_1} wearing tiny twinkling shoes. I nodded {adverb_1} like an astronomer trained personally by {celeb_1}, insisting the glowing triangle beside it represented an upside-down slice of pizza.\n\nWhenever a tiny bright light started {verb_ing_1} steadily across the velvet dark, someone whispered a dramatic {sound_1} and declared it a historic comet. Three minutes later, the faint cabin strobe proved it was just the late commuter flight heading toward Cleveland. \"{exclamation_1}\" everybody laughed, counting fourteen airplanes and two glorious genuine shooting stars.\n\nWrapped snug beneath the Milky Way, we soaked in effortless {emotion_1} until frost kissed the picnic basket. Fancy lenses show distant craters nicely, yet imagination paints the whole sky brighter."
+  },
+  {
+    "id": "outdoor_021",
+    "title": "The Wrong Bottle of Bug Spray",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., misty, sizzling, heroic"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., pancake syrup, vanilla glaze, pickle brine"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbows, ankles, nose"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., chipmunk, golden retriever, goose"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., fourteen, six, thirty-two"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., orbiting, high-fiving, tailgating"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Great pines, Sweet bark, Good grief"
+      }
+    ],
+    "template": "Right as sunset rolled over our {adj_1} campsite, I blindly grabbed the closest spray bottle from the picnic basket and misted myself generously. Too late, I realized it was not insect repellent—it was emergency camping {liquid_1} packed for morning griddle duty.\n\nWithin minutes my {body_part_1} sparkled like glazed barbecue, and every local {animal_1} within {number_1} yards dropped its acorns to come investigate. By the time we roasted dinner, three curious birds were politely {verb_ing_1} around my camp chair while my friends shouted, \"{exclamation_1}, you are officially the main course!\""
+  },
+  {
+    "id": "outdoor_022",
+    "title": "The Tide Pool Tour Guide",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., sun visor, giant poncho, flip-flops"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., dramatic, slippery, scholarly"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., hermit crab, sea otter, starfish"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., megaphone, wooden spoon, magnifying glass"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., squirted, waddled, applauded"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., SPLORCH, BLIP, SQUAWK"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., saltine cracker, gummy worm, pretzel stick"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., humility, amusement, soggy triumph"
+      }
+    ],
+    "template": "Armed with my brightest {clothing_1} and zero formal marine biology training, I appointed myself the beach's {adj_1} tide pool guide. A crowd of campers gathered closely around the rocks as I pointed proudly at a surprisingly confident {animal_1} resting near a clump of kelp.\n\nI leaned down holding our oversized {object_1} to deliver a grand lecture about ocean manners. Before I finished the first sentence, the tide pool resident dramatically {verb_past_1} straight onto my chin with a sharp {sound_1}.\n\nThe crowd cheered louder than they ever did for my facts, and someone handed me a soggy {food_1} as an award for bravery. I wiped saltwater from my glasses with dignified {emotion_1} and declared the tour officially adjourned."
+  },
+  {
+    "id": "outdoor_023",
+    "title": "The Inflatable Paddleboard Showdown",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., forty-two, three hundred, nineteen"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., heroic, floppy, neon-striped"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., HISS, FWOMP, SQUEAK"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., left elbow, kneecap, forearms"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, sideways, wildly"
+      },
+      {
+        "key": "celebrity_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Aquaman, Sherlock Holmes, SpongeBob"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., cannonball, wobble, freestyle"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., the duck dock, shallow mud, Canada"
+      }
+    ],
+    "template": "The instruction tag promised my new paddleboard inflated in five easy minutes, yet {number_1} minutes later I was still fighting my {adj_1} hand pump on the shoreline. Just as the valve let out a victorious {sound_1}, my poor {body_part_1} went completely numb from the workout.\n\nI stepped aboard trying to glide {adverb_1} across the cove like {celebrity_1} on vacation. Instead, the board tilted like a seesaw, forcing me to abandon dignity and {verb_base_1} directly toward {place_1} while every kayaker gave me synchronized golf claps."
+  },
+  {
+    "id": "outdoor_024",
+    "title": "Operation Lost Frisbee on Summit Ridge",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., breezy, reckless, sparkling"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., neon frisbee, waffle disc, flying saucer"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., ricocheted, boomeranged, skipped"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Pinecone Canyon, Mossy Ledge, Echo Gulch"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., trail strategist, snack quartermaster"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., binoculars, walking sticks, granola wrappers"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., seven, twenty-five, eighty"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., hiking bucket hat, fuzzy vest, knee pads"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., CRACKLE, WHOO-HOO, ZING"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., marmot, mountain goat, cheeky jay"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., guarding, modeling, tapping"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., trail mix, cheddar pretzel, jerky strip"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., cautiously, dramatically, nobly"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Eagle down, Jackpot, Timber"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., berry electrolyte, lukewarm cocoa, lemon water"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., cheer, frame, retire"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., legendary, windblown, unforgettable"
+      }
+    ],
+    "template": "It began as one completely harmless park toss on my favorite {adj_1} meadow overlook. One rogue gust caught our glowing {object_1}, which bounced off a boulder, {verb_past_1} past two pine trees, and vanished cleanly into {place_1}.\n\nRather than buy a replacement, our self-appointed {job_1} drew a rescue map in the dirt using pine needles and borrowed {plural_noun_1}. We marched down the switchbacks for {number_1} determined paces, adjusting our lucky {clothing_1} like seasoned alpine explorers.\n\nHalfway down, our walkie-talkies burst to life with a dramatic {sound_1} as our scout spotted the culprit. Sitting proudly atop the plastic disc was one unusually round {animal_1}, calmly {verb_ing_1} it like a royal dinner plate.\n\nWe held an emergency huddle and rolled my finest piece of {food_1} across the moss as a polite peace treaty. The creature blinked, stepped {adverb_1} aside to inspect the snack, and let me whisper, \"{exclamation_1}!\" while scooping our prize back into safety.\n\nBack at the summit overlook, we toasted our victory with warm bottles of {liquid_1} and vowed to {verb_base_1} the disc immediately. We never threw it near a cliff again, though every hiker still remembers the most {adj_2} rescue mission ever launched for twenty dollars of plastic."
+  },
+  {
+    "id": "outdoor_025",
+    "title": "The Junior Ranger Badge Blitz",
+    "category": "Outdoor Adventure",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., forty-two, seventeen, ninety"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., determined, glittery, caffeinated"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., lanyard, clipboard, whistle"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., tie, decode, identify"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., pretzel rope, tangled shoelace, garden hose"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., thumbs, ears, pinky fingers"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., squirrel, beaver, woodpecker"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., apple slice, s'more square, blueberry muffin"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., the kayak dock, Redwood Circle, Ranger HQ"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., THUNK, HONK, KABOOM"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., pond splash, iced tea, melted popsicle"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., waterproof socks, ranger vest, floppy sunhat"
+      },
+      {
+        "key": "celebrity_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Bear Grylls, Dora, Yoda"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., sprinted, tiptoed, cartwheeled"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., pine cones, leaf rubbings, trail markers"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., breathlessly, proudly, sloppily"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Mission complete, Hooyah, Sweet cedars"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., forest glory, pure victory, sore delight"
+      }
+    ],
+    "template": "With only {number_1} minutes before the park visitor center locked its doors, our {adj_1} group decided to earn every last nature badge in one afternoon. We clipped our blank booklet onto my trusty {noun_1} and jogged straight to the first station.\n\nFirst came the knot-tying challenge, where we had to {verb_base_1} our spare {object_1} around a wooden post without trapping our own {body_part_1}. It looked more like a bird's nest than a square knot, yet the passing {animal_1} stared approvingly while nibbling on my dropped {food_1}.\n\nNext we bolted over to {place_1} for the canoe-parking test, which ended with a theatrical {sound_1} against the rubber bumper and an unexpected wave of {liquid_1} soaking my favorite {clothing_1}. Channeling the calm wisdom of {celebrity_1}, I declared splashing an official hydration feature and checked the box anyway.\n\nFor the final scavenger hunt, everyone {verb_past_1} along the loop trail gathering photos of wild {plural_noun_1} and doodling remarkably blurry cloud shapes. We slid through the visitor center doorway {adverb_1} three seconds before closing time, waving our smudged booklet like a golden ticket.\n\nThe head ranger inspected every messy page, burst out laughing, and pinned the shiny wooden stars onto our shirts as we cheered, \"{exclamation_1}!\" Walking back to the parking lot felt downright legendary, overflowing with {emotion_1} and a very soggy set of shoes."
+  }
+]

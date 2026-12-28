@@ -1,0 +1,499 @@
+[
+  {
+    "id": "time_001",
+    "title": "Caveman Cooking Show",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Gordon Ramsay, Scooby-Doo" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., crunchy, prehistoric, mossy" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., brontosaurus burger, baked potato" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., rolling pin, giant pinecone" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., bonk, sizzle, kaboom" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., triumphant, confused, hungry" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Ooga booga, Sweet gravy" }
+    ],
+    "template": "Welcome back to Chopped: Stone Age Edition, filmed live inside our cave studio before fire was totally understood. Tonight, celebrity host {celeb_1} squinted at the campfire and judged our contestant's famously {adj_1} platter of smoked {food_1}. The prep chef mashed the garnish using one oversized {object_1} until the whole stone counter trembled.\n\nWhen the mammoth-bone timer went off with a booming {sound_1}, the judges took one dramatic bite and stared at the ceiling. Feeling deeply {emotion_1}, the host leaped onto a boulder, shouted \"{exclamation_1}!\" and awarded the winning chef two shiny pebbles and the right to nap nearest the embers."
+  },
+  {
+    "id": "time_002",
+    "title": "Jousting Helmet Backwards",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., wobbly, glorious, rusty" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., tutu, oversized sweater" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., llama, dachshund, goose" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., bravely, sideways, clumsily" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., banner, muffin, trumpet" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., clang, honk, boing" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., cabbages, kazoo whistles" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Huzzah, Oopsie daisy" }
+    ],
+    "template": "Sir Barnaby was determined to win the spring tournament, even though his squire buckled his {adj_1} helmet on completely backwards. Unable to see past his own ear vents, he accidentally pulled his royal tunic over one bright {clothing_1} and climbed onto the kingdom's sleepiest {animal_1}.\n\nThe herald raised the brass horn and Barnaby charged {adverb_1} straight toward the refreshment tent instead of the tilting rail. He skewered one giant festival {noun_1} right off the snack table as the crowd gasped and his visor struck a pole with a ringing {sound_1}.\n\nTumbling softly into a wooden cart full of {plural_noun_1}, Barnaby popped upright, lifted his lance in victory, and cried, \"{exclamation_1}!\" The queen laughed so hard she awarded him the trophy for Most Entertaining Detour in Knightly History."
+  },
+  {
+    "id": "time_003",
+    "title": "Smartphone in the Roman Forum",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., dramatic, suspicious, glowing" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., senator, pizza delivery driver" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., quack, ding-dong, disco beat" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., scrolls, sandals, grapes" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., panicking, tap-dancing" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., marble bust, wooden spoon" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., amazed, bewildered, dizzy" }
+    ],
+    "template": "My time-travel pocket ripped right outside the Senate steps, dropping my glowing phone straight into the middle of one very {adj_1} debate about grain taxes. Before I could snatch it back, the city's loudest {job_1} picked up the shiny rectangle just as my favorite alarm ringtone blasted a cheerful {sound_1} across the marble plaza.\n\nInstantly, forty robed officials dropped their {plural_noun_1} and began {verb_ing_1} in tight circles around the little glass slab. Thinking it was a message from Mount Olympus, they placed the device on top of one priceless {object_1} and looked utterly {emotion_1} when the weather app recommended bringing an umbrella to Pompeii."
+  },
+  {
+    "id": "time_004",
+    "title": "Confused Viking at the Buffet",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Thor, Aunt Linda" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., the cruise deck, Atlantis" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., cinnamon rolls, shrimp cocktail" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., chocolate fountain sauce, lemonade" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., fluffy, mighty, glittering" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., plastic forks, tiny umbrellas" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., marched, galloped, tiptoed" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 12, 47" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., By Odin's beard, Yum" }
+    ],
+    "template": "Erik the Slightly Lost steered his longship straight through a glowing fog bank and somehow docked beside the pool slide at {place_1}. Storming inside with his horned helm polished bright, he looked uncannily like {celeb_1} demanding tribute from the surprised salad-bar attendant.\n\nThe instant Erik spotted a mountain of hot {food_1} beside a bubbling pot of {liquid_1}, his fierce battle plan melted away. He grabbed three {adj_1} dinner plates, loaded his beard pockets with {plural_noun_1}, and {verb_past_1} straight toward the waffle iron.\n\nAfter stacking {number_1} crispy triangles on his wooden shield, Erik raised his napkin overhead and roared, \"{exclamation_1}!\" He tipped the manager two bronze coins, promised to tell the sagas about the ice cream machine, and sailed peacefully home before karaoke started."
+  },
+  {
+    "id": "time_005",
+    "title": "The T-Rex Petting Zoo",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., 65 million, 19" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., tiny, polite, toothy" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., shin, left elbow, chin" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., baby carrots, marshmallows" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., squeak, roar, chomp" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., nervously, eagerly, gracefully" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., giggle, sneeze, high-five" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., squeegee, rubber chicken" }
+    ],
+    "template": "Opening a family petting zoo {number_1} years in the past sounded brilliant on the brochure, right up until we met Barnaby, our surprisingly {adj_1} baby T-Rex. The laminated fence sign cheerfully advised visitors to keep every snack above shoulder height and never wave their {body_part_1} near the velvet rope.\n\nOur tour guide tossed a bucket of crisp {food_1} into the pen, prompting Barnaby to let out a thunderous {sound_1} that flipped three sun hats backwards. Visitors approached {adverb_1} trying not to {verb_base_1} while the toothy youngster rolled onto his back demanding belly scratches with a six-foot {object_1}."
+  },
+  {
+    "id": "time_006",
+    "title": "Renaissance Portrait Photobomb",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Mona Lisa, Captain Jack" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., neon windbreaker, bathrobe" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., pretzel, selfie stick" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., mysterious, goofy, lopsided" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., juggling, photobombing, winking" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., eyebrows, big toe" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., stunned, enchanted, amused" }
+    ],
+    "template": "I only ducked behind the velvet curtain in Florence to tie my shoe, never realizing {celeb_1} was holding perfectly still for the painter of the century. Dressed in my bright {clothing_1} and clutching one half-eaten {object_1}, I poked my head into the warm candlelight.\n\nBefore I could retreat, the artist captured my wildly {adj_1} grin right beside the left shoulder while I stood frozen, awkwardly {verb_ing_1} in midair. My panicked wiggle even made the subject twitch their painted {body_part_1}.\n\nTo my relief, the master painter stepped back looking strangely {emotion_1}. He declared the accidental cameo a bold triumph of modern perspective and doubled his museum ticket price on the spot."
+  },
+  {
+    "id": "time_007",
+    "title": "Victorian Tea-Time Robot",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., monocle, teapot, mustache" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., squeaky, gleaming, overly formal" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., sparkling apple juice, gravy" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., cucumber sandwiches, scones" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., politely, aggressively, briskly" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., catapulted, bowed, waltzed" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., clank, toot, hiss" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., doilies, silver spoons" }
+    ],
+    "template": "Lord Featherstone tried to impress London society by unveiling Butler Bot 1889, a brass automaton fitted with a tiny painted {noun_1} and spotless white gloves. The inventor wound the {adj_1} mainspring twice too far, causing the machine to pour lukewarm {liquid_1} into every flowerpot while skipping the teacups completely.\n\nWhen the guests reached for the plate of delicate {food_1}, the robot whistled {adverb_1}, {verb_past_1} straight past the grandfather clock, and emitted one mighty steam-powered {sound_1}. It gracefully stacked seventeen lace {plural_noun_1} on the chandelier before bowing and powering down into a biscuit tin."
+  },
+  {
+    "id": "time_008",
+    "title": "Pirate Map to the Dentist",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., soggy, mysterious, fearless" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., parrot, anchor, compass" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Toledo, the strip mall" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 300, 14" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., mint toothbrush, clipboard" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., hygienist, magician" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., suspicious, delighted, nervous" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., sticker sheets, treasure chests" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Shiver me timbers, Minty fresh" }
+    ],
+    "template": "Captain Patch squinted at the {adj_1} parchment clutching his trusty {noun_1}, convinced the crimson X marked a mountain of buried doubloons. He steered straight through a glowing tide pool in {place_1} and accidentally stepped out onto clean linoleum {number_1} years ahead of schedule.\n\nInstead of guarded caves, the crew entered a soothing waiting room filled with soft flute music and one smiling {job_1} waving a shiny {object_1}. Feeling deeply {emotion_1}, Captain Patch sat stiffly in the reclining chair until the staff polished his gold tooth to a blinding shine.\n\nWhen handed two complimentary floss packs and shiny {plural_noun_1}, the dread buccaneer beamed with pride and roared, \"{exclamation_1}!\" He booked the whole crew for six-month checkups before sailing back toward the Caribbean."
+  },
+  {
+    "id": "time_009",
+    "title": "Bronze Age Customer Support",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., 4000, 72" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., crumbly, overpriced, majestic" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., sundial, copper kettle" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., scribe, manager" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., clay tablets, olive jars" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., sighing, chiseling, humming" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., crunch, thud, chime" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., flatbread, date pudding" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., patiently, dramatically" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., exasperated, relieved, proud" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., donkey, coupon, reed pen" }
+    ],
+    "template": "Trying to return a slightly defective product {number_1} years ago required unbelievable patience and sturdy sandals. I marched into the Mesopotamian help booth carrying one deeply {adj_1} travel {object_1} that leaked every time someone looked at it sideways. Behind the limestone counter sat the kingdom's busiest {job_1}, surrounded by towering stacks of complaining {plural_noun_1}.\n\nFor twenty whole minutes, the clerk stayed busy {verb_ing_1} while a bored goat chewed hold music on a wooden flute. Finally, my turn arrived with a crisp clay stamp sounding like a heavy {sound_1}. I carefully explained my receipt, offered the clerk half a warm {food_1} for goodwill, and waited {adverb_1} while they inspected my warranty seal.\n\nFeeling noticeably {emotion_1}, the clerk chipped a tiny smiley face into the margin of my invoice and authorized an immediate store credit. The catch was simple: I had to haul my refund home inside a rented wicker basket strapped to the borough's grumpiest {noun_1}."
+  },
+  {
+    "id": "time_010",
+    "title": "Disco Knight of the Round Table",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., King Arthur, Elton John" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., glittery, funky, shiny" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., bell-bottoms, sequin cape" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., roller skates, lava lamps" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., moonwalked, shimmied, zoomed" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., cheese fondue, turkey leg" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., groove, swoosh, boogie" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., disco ball, chandelier" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., spinning, hustling, clapping" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., jazzed, stunned, delighted" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Right on, Forsooth" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 1978, 22" }
+    ],
+    "template": "When Sir Cedric returned from a mysterious fog quest, he did not bring home a dragon scale for {celeb_1}. Instead, he clattered into Camelot wearing brilliantly {adj_1} chain mail tucked neatly into velvet {clothing_1} and gliding effortlessly on borrowed {plural_noun_1}.\n\nBefore anyone could ask where his warhorse went, Cedric {verb_past_1} straight across the banquet stone past three platters of roasted {food_1}. With one snap of his steel gauntlets, the troubadours dropped their lutes and started humming a funky bass line filled with every {sound_1} they could invent.\n\nMerlin blinked twice, conjured one spinning silver {noun_1} from the ceiling rafters, and joined the knights who were already {verb_ing_1} in neat rows around the circular oak table. Everyone felt completely {emotion_1} as the royal herald yelled, \"{exclamation_1}!\" and declared Friday nights officially renamed Boogie-Lot.\n\nBy sunrise, even the castle moat sparkled with lanterns, and Merlin quietly booked {number_1} extra pairs of shiny dancing shoes for the entire guard."
+  },
+  {
+    "id": "time_011",
+    "title": "The Pharaoh's Wi-Fi Password",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Giza, the museum basement" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., dusty, cryptic, shimmering" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., scarab beetle, golden cat" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 24, 900" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., zigzags, tiny ducks" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., fig pastry, pita chip" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., type, whisper, dance" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., beep, ding, rumble" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., thrilled, confused, impressed" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., smartphone, glowing tablet" }
+    ],
+    "template": "Archaeologists excavating beneath the southern corridor at {place_1} expected ordinary pottery, not one suspiciously {adj_1} stone tablet shaped like a blinking router. Carved right underneath the royal emblem of one proud {animal_1} sat {number_1} neat rows of mysterious hieroglyphs featuring birds, waves, and tiny {plural_noun_1}.\n\nDr. Vance brushed crumbs of her morning {food_1} off her notebook and squinted closely at the glowing symbols. Just as a joke, her intern decided to {verb_base_1} the translated sequence into the expedition tablet's network settings screen.\n\nA crisp chime answered with a cheerful {sound_1}, instantly granting five full bars of high-speed signal inside solid granite. The entire research team stared looking utterly {emotion_1} while watching their trusty {object_1} load ancient cat videos at lightning speed."
+  },
+  {
+    "id": "time_012",
+    "title": "Benjamin Franklin's Kite Mishap",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Philadelphia, a breezy meadow" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., electric, soggy, mischievous" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., golf umbrella, waffle iron" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., yellow raincoat, powdered wig" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., tiptoeing, juggling, sneezing" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., zap, crackle, whoosh" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., eyebrows, left thumb" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., marshmallows, brass keys" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., dramatically, accidentally" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., shocked, thrilled, sheepish" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., blueberry pie, popcorn" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Great sparks, Oh fiddlesticks" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., lantern, hamster wheel" }
+    ],
+    "template": "The history books always mention the famous thunderstorm outside {place_1}, yet they conveniently leave out my time-traveling detour across that {adj_1} pasture. Trying to stay dry while watching history unfold, I opened my bright modern {object_1} and pulled the hood of my {clothing_1} tight over my chin.\n\nJust as Benjamin Franklin stepped outside {verb_ing_1} with his kite string and silk ribbon, one playful gust of wind tugged the silk straight toward my pocket charger. A bright spark flashed down the twine with a loud {sound_1}, frizzing the famous inventor's {body_part_1} into neat corkscrew curls and scattering three loose {plural_noun_1} across the clover.\n\nTurning {adverb_1} toward me, Franklin looked utterly {emotion_1} and inspected my faintly smoking phone charger like it was fresh {food_1}. \"Well now,\" he chuckled, shouting \"{exclamation_1}!\" before jotting fourteen excited sketches in his leather notebook.\n\nI politely slipped back into the bushes before he could invent podcasts two centuries early. Even today, I suspect my glowing pocket {noun_1} inspired half his almanac quotes."
+  },
+  {
+    "id": "time_013",
+    "title": "Woolly Mammoth Barber Shop",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., shaggy, glamorous, frosty" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., stylist, caveman receptionist" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., leaf blowers, giant combs" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., squirrel, saber-tooth kitten" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., pine-scented shampoo, maple syrup" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., sneezed, trotted, slid" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., snip, poof, honk" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., pompadour, bow tie, braided crown" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., proudly, nervously" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., fabulous, chilly, ecstatic" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., frozen berries, glacier pops" }
+    ],
+    "template": "Before the glacier melted, the hippest hangout in the tundra was Frosty's Salon, built specifically for every {adj_1} mammoth tired of tripping over bangs. Every morning, the tribe's bravest {job_1} climbed up wooden scaffolding holding oversized flint shears and two sturdy {plural_noun_1}.\n\nTuesday's VIP client was Manfred, a ten-ton diva who refused to sit still because one ticklish {animal_1} kept nesting inside his left ear tuft. The staff lathered Manfred's massive forehead with gallons of bubbling {liquid_1} until the whole clearing smelled like winter holidays.\n\nRight as the stylist prepared the final trim, Manfred {verb_past_1} loudly and blasted a snowbank straight off the roof with an echoing {sound_1}. Thinking fast, the barber fluffed the damp fur upward into one glorious high-volume {noun_1} secured with braided vines.\n\nStaring {adverb_1} into the frozen pond mirror, Manfred felt absolutely {emotion_1} and tipped the entire crew a bushel of crisp {food_1}. Within a week, every mammoth south of the valley demanded the exact same skyline silhouette."
+  },
+  {
+    "id": "time_014",
+    "title": "Ninja on a Squeaky Floorboard",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Kyoto, the bamboo castle" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., dark robe, fluffy socks" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., silent, sneaky, wobbly" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., squeeeeak, honk, creak" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., duck, grumpy owl" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., balancing, sweating, tiptoeing" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., pinky toe, left knee" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., soup dumpling, scroll" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., gracefully, desperately" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., mortified, triumphant, dizzy" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., slippers, origami cranes" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Oh snap, Meow" }
+    ],
+    "template": "Kenji spent seven years studying shadow movement outside {place_1}, mastering midnight jumps in his sleekest {clothing_1}. His final graduation exam looked simple on paper: stay completely {adj_1} while carrying one fragile treasure across the shogun's famously musical cedar hallway.\n\nEverything went smoothly until Kenji's third step landed directly on Plank Fourteen, unleashing a piercing {sound_1} that sounded exactly like one startled {animal_1}. Freezing instantly like a statue, Kenji balanced on one foot while {verb_ing_1} violently and shifting all his weight onto his trembling {body_part_1}.\n\nClenching the secret mission prize—a warm midnight snack shaped like a shiny {object_1}—he hopped {adverb_1} across the rafters to escape detection. Looking down feeling utterly {emotion_1}, he noticed the palace guards were merely tossing extra {plural_noun_1} down the corridor to drown out the noise.\n\nRealizing the guards thought it was just the wind, Kenji whispered \"{exclamation_1}!\" and rolled smoothly out the garden screen. He passed the exam with honors, though his master gently gifted him a tin of olive oil for next Tuesday's patrol."
+  },
+  {
+    "id": "time_015",
+    "title": "Wild West Espresso Showdown",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Dusty Gulch, Cactus Creek" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 12, 1884" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Wyatt Earp, Dolly Parton" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., frothy, fearless, caffeinated" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., brass pitcher, horseshoe" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., oat milk, sarsaparilla" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., hissss, clink, yeehaw" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., cowboys, tumbleweeds" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., squinting, tapping, swirling" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., cinnamon scone, flapjack" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., smoothly, fiercely" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., impressed, wired, stunned" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Yeehaw, Extra hot" }
+    ],
+    "template": "The main street of {place_1} went dead silent right when the town clock struck {number_1} noon. Two legendary baristas stepped off the wooden boardwalk facing one another beneath the swinging saloon sign. On the east side stood Slim Joe; across the dust stood {celeb_1}, wearing leather spurs and one remarkably {adj_1} apron.\n\nNo six-shooters were drawn that afternoon—only gleaming portafilters and one polished copper {object_1}. The crowd watched closely as both rivals steamed fresh {liquid_1} into billowing clouds that erupted with a dramatic {sound_1} audible past the canyon ridge.\n\nDozens of dusty {plural_noun_1} leaned over the hitching rail, quietly {verb_ing_1} while evaluating foam height and artistic leaf swirls. Beside the judge's barrel waited one crisp tasting plate topped with a warm {food_1} for palate cleansing.\n\nWith one final wrist flick, both contestants slid their mugs {adverb_1} down the oak counter and waited for the sheriff's verdict. The sheriff took one sip, looked completely {emotion_1}, and shouted, \"{exclamation_1}!\" across the valley.\n\nRather than declare one loser, the mayor decreed both rivals co-sheriffs of morning morale. Every stagecoach within fifty miles now schedules a mandatory iced-latte detour."
+  },
+  {
+    "id": "time_016",
+    "title": "Shakespeare's Autocorrect Play",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., tragic, hilarious, sparkly" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., skull, pancake, pickle" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Romeo, Kermit the Frog" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., wobble, snort, skateboard" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., broccoli florets, velvet capes" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., burrito, rhubarb pie" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., boing, trombone wah, gasp" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., passionately, loudly" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., bewildered, delighted, poetic" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., feathered quill, rubber duck" }
+    ],
+    "template": "Opening night at the Globe Theatre looked delightfully {adj_1}, mainly because a careless stagehand typed the entire final act into a modern tablet with overly helpful spellcheck. Instead of asking solemn questions while holding a classic stage prop, the lead actor raised one shiny plastic {noun_1} toward the balcony rafters.\n\nWatching from backstage, {celeb_1} tried not to {verb_base_1} as the villain delivered an emotional speech about betraying three kingdoms for soggy {plural_noun_1}. Even the dramatic balcony scene got scrambled into a tender sonnet praising lukewarm {food_1} beneath the London moonlight.\n\nEvery time a line sounded bizarre, the groundlings erupted into a giant {sound_1} of pure laughter. The playwright stepped forward {adverb_1}, looking half {emotion_1} and half proud, waving his trusty {object_1} to claim it had been avant-garde comedy all along."
+  },
+  {
+    "id": "time_017",
+    "title": "Gladiator Half-Time Show",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., 50000, 14" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., announcer, balloon artist" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., bouncy, magnificent, chaotic" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., foam finger, giant trampoline" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., corgi, flamingo, miniature pony" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., polka-dot shorts, golden cape" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., zooming, waving, cheering" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., trumpet blast, squeak, splash" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., kettle corn, soft pretzels" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., confetti cannons, laurel wreaths" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., cheerfully, wildly" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., energized, amused, thrilled" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Bravo, Go team" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., thumbs, knees" }
+    ],
+    "template": "Attendance at the Colosseum dipped slightly until the Emperor hired one energetic {job_1} from the twenty-first century to revamp intermission. Before {number_1} cheering spectators, arena crews rolled out one wildly {adj_1} inflatable obstacle course centered around a gleaming {object_1}.\n\nAs the brass fanfare kicked off, twelve trained champions dressed in breezy {clothing_1} raced tiny chariots pulled by the city's fastest {animal_1} squads. Fans leaped out of the stone tiers, loudly {verb_ing_1} while foam shields flew past the shade awning and every lap concluded with a booming {sound_1}.\n\nVendors sprinted through the aisles tossing bags of salted {food_1} while backstage apprentices fired shimmering {plural_noun_1} toward the clouds. Even the grumpy senators clapped {adverb_1}, looking totally {emotion_1} when the mascot accidentally scored a surprise victory basket.\n\nWith one triumphant \"{exclamation_1}!\" ringing across Rome, the Emperor raised both {body_part_1} skyward and immediately booked the inflatable castle for next month's chariot finals."
+  },
+  {
+    "id": "time_018",
+    "title": "Pioneer Wagon GPS Rerouting",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Oregon, the prairie canyon" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., bumpy, optimistic, squeaky" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., butter churn, glowing dashboard screen" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., boop-boop, ding, clatter" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., bison, confused ox" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., prairie dogs, suitcases" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., swerved, splashed, sighed" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 400, 17" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., campfire beans, sour candy" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., politely, stubbornly" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., frustrated, relieved, giggly" }
+    ],
+    "template": "Crossing the frontier toward {place_1} usually required paper maps, yet our covered wagon had accidentally picked up one very {adj_1} satellite device from the future. Strapped right beside the lantern hook, the glowing {object_1} cheerfully chimed with a crisp {sound_1} every time we drifted near a sagebrush patch.\n\n\"In two hundred yards, take the scenic fork past the grumpy {animal_1},\" the synthetic voice announced while startled {plural_noun_1} peeked out from their burrows. Our lead mule {verb_past_1} abruptly, bumping our tea kettle straight into the crate labeled Emergency Socks.\n\nAfter looping around the same giant boulder {number_1} times, Pa offered the dashboard gadget a bite of warm {food_1} hoping silence would improve navigation. Instead, it recalculated {adverb_1}, promised zero highway traffic ahead, and directed us right onto a meadow overlooking the sunset.\n\nAlthough we arrived two days early feeling slightly {emotion_1}, nobody dared complain—especially once the device pointed straight to the flattest campsite in the territory."
+  },
+  {
+    "id": "time_019",
+    "title": "Leonardo's Flying Bicycle",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Tuscany, a windy hilltop" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., ambitious, creaky, magnificent" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., feathers, wooden gears" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., laundry basket, accordion" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., apprentice, test pilot" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., leather cap, puffy vest" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., pedal, flap, shout" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., whoosh, rattling clang, ta-da" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., pigeon, startled sheep" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., briskly, gracefully" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., proud, breathless, dizzy" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., crispy focaccia, gelato" }
+    ],
+    "template": "High above the olive groves of {place_1}, Leonardo rolled his newest workshop blueprint onto the grass and beamed proudly at his {adj_1} sky-cycle. Built from carved spruce, silk canvas, and forty spare {plural_noun_1}, the contraption even featured one woven {object_1} bolted between the handlebars for picnic snacks.\n\nHis bravest {job_1} climbed aboard wearing a snug {clothing_1}, tightened the chin strap twice, and waited for the breeze. \"Remember to {verb_base_1} evenly!\" Leonardo shouted from behind his sketchbook as the wings shuddered with an eager {sound_1}.\n\nFor six glorious seconds, the machine glided right past one deeply confused {animal_1} hovering over the stone wall. Pumping the brass pedals {adverb_1}, the pilot cleared the cypress hedge and bounced gently into a soft haystack.\n\nThough the landing tilted both wheels slightly sideways, the inventor sprinted down the hill looking utterly {emotion_1}. He declared the flight an astonishing success and treated the whole courtyard to warm {food_1} while drafting Version Two on the back of his sleeve."
+  },
+  {
+    "id": "time_020",
+    "title": "The Grand Time-Traveler HOA Meeting",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Maplewood Cul-de-Sac, Chrono Estates" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 14, 600" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., chaotic, historic, noisy" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., president, bylaw referee" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., chariots, stone monoliths" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., catapult, harpsichord" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., boom, twang, honk" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Julius Caesar, Queen Victoria" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., stegosaurus, woolly goat" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., ambrosia salad, meat pie" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., waving, arguing, munching" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., velvet cloak, powdered wig" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., sternly, politely, loudly" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., exasperated, hopeful, proud" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., gavel, pool noodle" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Order in the court, Good heavens" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., agree, clap, park" }
+    ],
+    "template": "Living on {place_1} meant enjoying affordable property taxes, though sharing one cul-de-sac with neighbors from {number_1} centuries turned every quarterly meeting into one wildly {adj_1} adventure. Tonight, our weary neighborhood {job_1} called everyone to order beside the folding snack table and sighed deeply.\n\nFirst on the agenda came street parking, specifically the three brass {plural_noun_1} blocking the fire hydrant since the Renaissance. Next, the Viking family apologized for tuning their lawn {noun_1} past midnight, admitting the testing launch produced one startling {sound_1} that rattled every windowpane down the block.\n\nRight in row two, {celeb_1} politely raised a parchment scroll to report that somebody's pet {animal_1} kept nibbling prize roses along the back fence. Beside the lemonade dispenser sat a community potluck bowl of steaming {food_1} while half the residents stayed busy {verb_ing_1} over whether moats counted as landscaping features.\n\nAdjusting one slightly lopsided {clothing_1}, the chairperson tapped the desk {adverb_1} and scanned the room feeling wonderfully {emotion_1} despite the noise. Lifting one squeaky borrowed {object_1}, they cried \"{exclamation_1}!\" and proposed one simple compromise for every era on the street.\n\nQuiet hours would begin at nine sharp, hedges stayed under twelve feet, and every homeowner promised to {verb_base_1} before firing up their time portal before brunch. Everyone applauded heartily, grabbed two napkins, and floated home through separate centuries."
+  },
+  {
+    "id": "time_021",
+    "title": "Cleopatra's Surprise Pool Party",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., glamorous, shimmering, pink" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., flamingo, unicorn" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., the Nile River, Alexandria" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., silk banners, palm fans" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., royal chef, lifeguard" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., mango smoothie, sparkling cider" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., honey cakes, watermelon skewers" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., splash, boing, squeak" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., snorkel mask, bucket hat" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., drifted, cannonballed, twirled" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., stunned, ecstatic, amused" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., lounging, splashing, humming" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., beach ball, sunscreen bottle" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., gracefully, joyfully" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 50, 200" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Sun's out, Marvelous" }
+    ],
+    "template": "The royal barge glided peacefully down {place_1}, draped in fragrant jasmine and shimmering {plural_noun_1} fluttering in the warm breeze. Cleopatra had planned an elegant afternoon banquet, right until one mysteriously {adj_1} vinyl float shaped like a grinning {animal_1} bobbed straight past her golden oars.\n\nThinking quickly, her surprised {job_1} leaned over the railing carrying icy pitchers of fresh {liquid_1} alongside silver trays heaped with sweet {food_1}. A moment later, my cousin leaped off a nearby sandbar with a dramatic {sound_1}, sporting oversized sunglasses and one bright tourist {clothing_1}.\n\nBefore security could untie the rope, the giant float {verb_past_1} straight toward the velvet canopy where the court musicians paused, looking utterly {emotion_1}. Rather than frown, Cleopatra chuckled softly, kicked off her beaded sandals, and climbed aboard the vinyl ring calmly {verb_ing_1} while testing out one shiny modern {object_1}.\n\nRowers paddled {adverb_1} around the reeds while crowds along both banks tossed {number_1} extra woven flower rings into the water. The queen waved toward the delighted harbor cheering, \"{exclamation_1}!\" and declared the entire summer dedicated to royal floatie parades.\n\nWhen my cousin finally paddled back toward the hidden portal, they left behind two waterproof flip-flops and a sparkling legend historians still debate over lunch."
+  },
+  {
+    "id": "time_022",
+    "title": "The Medieval Castle Airbnb Review",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., 4, 1347" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., drafty, authentic, majestic" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Yorkshire, Whispering Ridge" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., drawbridge, chandelier" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., peacock, grumpy goose" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., suits of armor, throw pillows" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., parka, fuzzy slippers" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., hot cocoa, turnip broth" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., clank, creak, cock-a-doodle-doo" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., court jester, night watchman" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., sourdough loaf, salted mutton" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., echoing, bowling, shivering" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., toes, nose tip" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., hair dryer, feather mattress" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., enthusiastically, cautiously" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., thrilled, sleepy, amused" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Five stars, Huzzah" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., pack, visit, whisper" }
+    ],
+    "template": "If you ever book a weekend getaway {number_1} hundred years ago, read every line of the listing before arriving in misty {place_1}. Our host proudly advertised one wonderfully {adj_1} stone fortress complete with scenic turret views and a functional wooden {noun_1}.\n\nCheck-in started smoothly once we bribed the moat's territorial {animal_1} with half a trail-mix bar. Inside the great hall, we found zero electrical outlets, plenty of decorative {plural_noun_1}, and a breezy draft strong enough to require wearing your {clothing_1} directly to dinner.\n\nTo their credit, the kitchen staff brewed bottomless mugs of steaming {liquid_1} whenever the floorboards groaned with a spooky {sound_1}. Our favorite amenity was easily the enthusiastic {job_1} who greeted breakfast with fresh {food_1} and cheerful juggling drills.\n\nSleep required earplugs because the guard dogs loved {verb_ing_1} across the spiral staircase right before dawn. Keeping warm meant tucking both {body_part_1} beneath three wool quilts while hugging one warm microwave-safe {object_1} we smuggled inside our duffel bag.\n\nDespite small quirks, the host responded {adverb_1} to every message and sent us off feeling thoroughly {emotion_1} with homemade jam jars. We even left a glowing note on the stone guestbook shouting, \"{exclamation_1}!\"\n\nOverall rating: four out of five shining shields—we definitely plan to {verb_base_1} extra socks and book again next autumn."
+  },
+  {
+    "id": "time_023",
+    "title": "Apollo Mission Time-Slip to 1492",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., 1492, 11" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., shiny, bewildered, wooden" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., the Atlantic Ocean, the splashdown zone" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., spyglass, clipboard" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., puffy spacesuit, wool cap" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., seagulls, life vests" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., splash, pop, whoosh" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., navigator, astronaut" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., freeze-dried ice cream, ship biscuit" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., floated, gasped, saluted" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., carefully, excitedly" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., amazed, relieved, speechless" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., parachute, compass" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Houston, Land ahoy" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., wave, smile, nap" }
+    ],
+    "template": "One tiny decimal mistake during atmospheric reentry bounced our capsule five centuries backward to autumn {number_1}, splashing gently down across the sparkling swells of {place_1}. Mission Control's radio went quiet as we floated bobbing inside our wonderfully {adj_1} cone-shaped craft beneath three bright orange canopies.\n\nFifty yards away, a creaky wooden caravel lowered its sails while the lookout squinted hard through a tarnished brass {object_1}. Imagine the sailors' surprise when our hatch popped open with a fizzy {sound_1} and out hopped three folks dressed in bulbous white {clothing_1} surrounded by curious {plural_noun_1}.\n\nThinking swiftly, our ship's calmest {job_1} tossed a silver pouch of strawberry {food_1} onto the deck as a peaceful greeting gift. Every sailor aboard {verb_past_1} in disbelief, tasting futuristic sugar that melted without crumbs on the tongue.\n\nSpeaking {adverb_1}, both captains swapped friendly sketches of round globes, looked utterly {emotion_1}, and realized nobody had brought spare batteries. Our crew folded the giant striped {noun_1} neatly before the return shimmer glowed bright above the mast.\n\nAs the time ripple reopened, our commander radioed \"{exclamation_1}!\" and reminded everyone to {verb_base_1} politely toward the past before disappearing safely back into the modern sky."
+  },
+  {
+    "id": "time_024",
+    "title": "The Great Time-Zone Talent Show",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Grand Theater, History Dome" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., dazzling, bizarre, spectacular" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., velociraptor, poodle" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., tap-dancing, yodeling, juggling" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., feathered boa, ruff collar" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Mozart, Cleopatra" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., kazoo, golden megaphone" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., ta-da, honk, boom" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., caramel popcorn, fancy grapes" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., jazz hands, scorecards" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., referee, judge" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 10, 99" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., swooned, cheered, moonwalked" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., hourglass, microphone" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., brilliantly, dramatically" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., breathless, joyful, proud" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Encore, Sensational" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., elbows, eyebrows" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., applaud, bow, dance" }
+    ],
+    "template": "Every leap year, the curtains lift inside {place_1} for the universe's most {adj_1} variety competition: the Great Time-Zone Talent Show. Tickets sell out across five millennia before the doors even creak open.\n\nAct One opened with a remarkably nimble {animal_1} straight from the Jurassic, cheerfully {verb_ing_1} across the spotlight wearing one sequined {clothing_1}. Next up, musical prodigy {celeb_1} surprised the balcony by abandoning the piano entirely to play a sizzling solo on a humble tin {object_1}.\n\nThe finale hit full momentum when three Tudor acrobats stacked into a pyramid shouting a crisp {sound_1} while tossing sweet handfuls of {food_1} toward the orchestra pit. Down front, all four judges waved shimmering {plural_noun_1} as our head {job_1} scribbled a flawless score of {number_1} on the chalkboard.\n\nWhen the spotlight swirled gold across center stage, the entire audience {verb_past_1} and stood up beside their velvet seats. Up rolled the grand prize: one gleaming crystal {noun_1} filled with glittering sand that sparkled {adverb_1} under the chandelier.\n\nBackstage, every rival hugged looking completely {emotion_1} while the announcer hollered \"{exclamation_1}!\" into the brass speaker. Even the grumpy caveman usher wiggled both {body_part_1} in time with the closing polka band.\n\nBefore midnight struck and closed the doorways between eras, every winner promised to return next season—and reminded the crowd to {verb_base_1} kindly for history's weirdest encore."
+  },
+  {
+    "id": "time_025",
+    "title": "Chrono-Museum Overnight Security",
+    "category": "Time Travel & History",
+    "blanks": [
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., night guard, museum intern" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 12, 3" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., sleepy, enchanted, rowdy" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., flashlight, plastic bowling pin" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., clatter, screech, giggle" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., the Dino Atrium, the gift shop" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., saber-tooth tiger, woolly rhino" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., stale pretzels, pizza rolls" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., marble statues, velvet ropes" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., bowling, singing, gliding" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., glowing sneakers, knight helmet" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Abraham Lincoln, Robin Hood" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., root beer, glittery punch" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., cheered, waltzed, tumbled" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., enthusiastically, neatly" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., stunned, delighted, awake" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., jaw, elbows" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., microphone, broomstick" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Strike, Quiet down" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., sweep, giggle, hide" }
+    ],
+    "template": "My first shift as the newest {job_1} at the Chrono-Museum sounded quiet enough: lock the brass gates, sip coffee, and check each hallway every hour. Right as the lobby clock chimed {number_1}, however, I discovered why the previous employee left such a deeply {adj_1} warning note taped beneath my trusty {object_1}.\n\nAn unmistakable {sound_1} echoed down the marble corridor coming straight from {place_1}. Shining my beam around the corner, I spotted our giant fossil {animal_1} gently pushing a wheeled cart piled high with warm breakroom {food_1} toward the gift shop.\n\nBefore my mind caught up, five famous {plural_noun_1} stepped carefully off their pedestals and started {verb_ing_1} down the polished tile aisle toward empty plastic soda bottles. Near the Renaissance wing, one painted duke borrowed oversized {clothing_1} just to keep better traction while taking turns against {celeb_1}.\n\nThe snack kiosk hummed brightly as someone poured foamy cups of {liquid_1}, and the whole hallway {verb_past_1} whenever a shiny marble spare knocked down all ten pins. Cleaning up {adverb_1} between rounds, the ancient Egyptian scribe noticed me standing utterly {emotion_1} with my {body_part_1} hanging wide open.\n\nWith one welcoming grin, they pressed one sparkling wireless {noun_1} straight into my hand and invited me to start the midnight karaoke duet. I took a deep breath, shouted \"{exclamation_1}!\" and somehow nailed every single high note alongside three powdered wigs.\n\nAt five fifty-five sharp, everyone raced to {verb_base_1} every crumb under the rug before snapping peacefully back onto their plaques. When the morning curator unlocked the door, the halls gleamed spotless—and I casually asked for permanent Friday night shifts."
+  }
+]

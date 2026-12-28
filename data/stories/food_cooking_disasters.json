@@ -1,0 +1,1677 @@
+[
+  {
+    "id": "food_001",
+    "title": "The Sourdough That Achieved Sentience",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., bubbly, suspicious, soggy"
+      },
+      {
+        "key": "name_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Shrek, Mozart, Captain Kirk"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 14, 97, 300"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., bloop, squelch, kaboom"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., maple syrup, pickle juice, gravy"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., yodeling, tap-dancing, vibrating"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, left eyebrow, kneecap"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., toaster, bowling pin, remote control"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., mild panic, pure triumph, confusion"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, suspiciously, furiously"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., llama, raccoon, goldfish"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Great gravy!, Yikes!, Sweet mother of toast!"
+      }
+    ],
+    "template": "It started as a completely innocent weekend hobby: nurturing a {adj_1} jar of sourdough starter I proudly named {name_1}. For {number_1} days straight, I forgot to feed it, tucked it behind the cereal boxes, and pretended the faint {sound_1} coming from the pantry was just the refrigerator settling down.\n\nBy Friday morning, my neglected yeast colony had doubled in size, pushed its glass lid off the counter, and started oozing across the kitchen like warm {liquid_1}. I stood there frozen while it sat on the breadboard, gently {verb_ing_1} at me in what felt unmistakably like Morse code. When I reached out with a wooden spoon to poke it, a rogue dough tendril slapped me right on the {body_part_1} and confiscated my {object_1}.\n\nFueled by {emotion_1}, I grabbed a mixing bowl as a shield and marched {adverb_1} toward the counter to negotiate a truce. Before I could say a word, the dough expanded sideways into the rough shape of a triumphant {animal_1} wearing a chef's hat made of flour dust.\n\n\"{exclamation_1}\" I yelled, tossing a handful of salt over the bowl like a cartoon wizard. It immediately shrank back to normal size, smelled vaguely like victory, and baked into the single most delicious loaf my family has ever nervously eaten."
+  },
+  {
+    "id": "food_002",
+    "title": "Microwave Burrito Code Red",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., hangry, delirious, overly confident"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., lasagna, waffle, sardine"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 45, 99, 400"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., sprinted, moonwalked, waddled"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., zzzap, krakow, fwoosh"
+      },
+      {
+        "key": "color_1",
+        "label": "Color",
+        "hint": "e.g., neon purple, radioactive lime, beige"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., oven mitt, ukulele, spatula"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., eyebrows, slippers, socks"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., crossing guard, astronaut, tax auditor"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Abort snack!, Holy guac!, Run for the salsa!"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., crispy, smoky, legendary"
+      }
+    ],
+    "template": "Never trust someone who is deeply {emotion_1} with a keypad microwave at midnight. All I wanted was a quick frozen burrito stuffed with beans, cheese, and leftover {food_1}, so I shoved it inside without reading the label and accidentally punched in {number_1} minutes instead of two.\n\nI {verb_past_1} back into the living room to scroll on my phone while the carousel hummed peacefully. Three minutes later, the kitchen let out an alarming {sound_1} followed by a flickering light show that turned the entire hallway {color_1}. I rushed in waving a {object_1} like a fire marshal only to discover the burrito had achieved surface temperatures hot enough to weld two spoons together.\n\nWhen I yanked the door open, a dramatic puff of tortilla steam floated upward, curled both of my {plural_noun_1}, and triggered the smoke alarm so loudly that our neighbor—a retired {job_title_1}—peeked through the window holding a garden hose. \"{exclamation_1}\" I coughed through the haze.\n\nThe outer shell was now {adj_1} enough to pass as a roofing shingle, while the exact center somehow remained an impenetrable ice cube. I ordered pizza on the spot and apologized to the microwave."
+  },
+  {
+    "id": "food_003",
+    "title": "The Spice Rack Identity Crisis",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., dazzling, questionable, ambitious"
+      },
+      {
+        "key": "relative_1",
+        "label": "Family Member",
+        "hint": "e.g., Aunt Linda, Grandpa, my cousin"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cinnamon roll, scrambled egg, turnip"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., eyeballing, sprinkling, launching"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., chocolate milk, hot sauce, ranch dressing"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, dramatically, recklessly"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., forehead, left ear, pinky toe"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., whoosh, screech, gurgle"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., goose, badger, dolphin"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., My tongue is vibrating!, Sweet pancakes!, Call the dairy!"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., traffic cone, waffle iron, gold medal"
+      }
+    ],
+    "template": "Sunday brunch was supposed to be my {adj_1} culinary comeback, especially since {relative_1} was visiting to judge my famous sweet pancake stack. Unfortunately, someone had reorganized the spice rack by color instead of flavor, which turned every single jar into a culinary trap disguised as delicious {food_1}.\n\nWithout wearing my glasses, I whistled cheerfully while {verb_ing_1} three giant spoonfuls of what I thought was sweet cinnamon directly into the batter. Then I topped the whole fluffy tower with powdered sugar—which was actually fine garlic powder—and drizzled warm {liquid_1} over the edges for extra flair. Everyone sat down, raised their forks, and took one giant bite {adverb_1}.\n\nSilence lasted exactly two seconds before smoke practically poured off {relative_1}'s {body_part_1}. A collective {sound_1} echoed across the dining room as we all dove for the milk pitcher like a panicked {animal_1}. \"{exclamation_1}\" squeaked my little brother, licking an ice cube.\n\nFrom that morning on, our family keeps cayenne pepper, cinnamon, and garlic powder on three entirely different shelves labeled with bright stickers and a miniature {object_1} warning sign."
+  },
+  {
+    "id": "food_004",
+    "title": "Pancake Flip Gone Orbital",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., heroic, slippery, unnecessarily dramatic"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., bathrobe, tuxedo, rain poncho"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., blueberry, pickled onion, marshmallow"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., dazzle, impress, entertain"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., violently, majestically, carelessly"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., twang, boing, kaboom"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., bakery roof, community pool, DMV parking lot"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., balloons, pigeons, lawn flamingos"
+      },
+      {
+        "key": "name_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Gandalf, Beyoncé, Kermit"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., nose, shoulder, shiny forehead"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Incoming breakfast!, Touchdown!, Watch the syrup!"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 4, 17, 112"
+      }
+    ],
+    "template": "All great kitchen disasters begin when someone decides to pull off a {adj_1} cast-iron flip before breakfast. Wearing nothing but my lucky {clothing_1} and a pair of fuzzy socks, I poured an extra-thick batch of {food_1} batter straight into the sizzling skillet.\n\nInstead of using a spatula like a reasonable human, I crouched low to {verb_base_1} my cheering dog and flicked my wrist {adverb_1}. The pan gave a crisp {sound_1}, and the pancake left Earth's atmosphere. It bypassed the ceiling fan entirely, clipped the open skylight, and soared cleanly over the neighborhood fence.\n\nPanic-stricken, I jogged barefoot onto the driveway just in time to watch my breakfast glide gracefully above the {place_1}, startling a dozen {plural_noun_1} along the way. On the sidewalk below, a local parade float shaped like {name_1} rolled slowly past—and my golden flapjack landed square on the mascot's {body_part_1}.\n\n\"{exclamation_1}\" cheered an entire row of spectators who assumed it was part of the show. They awarded my skylight aim a solid {number_1} out of ten, and I quietly went back inside to eat plain dry toast."
+  },
+  {
+    "id": "food_005",
+    "title": "The Lidless Blender Eruption",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., virtuous, neon, questionable"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., kale, beets, canned tuna"
+      },
+      {
+        "key": "food_2",
+        "label": "Food",
+        "hint": "e.g., mango, peanut butter, broccoli"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., oat milk, pickle brine, lemonade"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., jabbed, slammed, whispered to"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., splortch, brrrrrap, ka-splat"
+      },
+      {
+        "key": "color_1",
+        "label": "Color",
+        "hint": "e.g., swamp green, flamingo pink, mustard yellow"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., curtains, cabinets, houseplants"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., poodle, ferret, parrot"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., chin, toes, left kneecap"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., It's alive!, My smoothie betrayed me!, Grab a mop!"
+      }
+    ],
+    "template": "Monday was officially the day I became a {adj_1} morning smoothie person. With sleep still glued to my eyelids, I loaded the blender pitcher to the absolute brim with frozen {food_1}, two giant scoops of {food_2}, and a generous splash of chilled {liquid_1}.\n\nFeeling unstoppable, I admired the little rubber lid sitting politely beside the toaster, completely forgot to put it on, and {verb_past_1} the button marked TURBO LIQUEFY. For half a second, nothing happened. Then came a volcanic {sound_1} that rewrote my interior decorating plans forever.\n\nA towering fountain of thick, {color_1} breakfast sludge painted a perfect starburst across the ceiling, soaked all four {plural_noun_1}, and gave our bewildered {animal_1} an instant avant-garde mohawk. I stood dripping from my eyebrows down to my {body_part_1}, blinking slowly through a single blueberry seed stuck to my glasses.\n\n\"{exclamation_1}\" I groaned while grabbing six paper towels and a step stool. In a weird twist of fate, the tiny sip left at the bottom of the pitcher tasted fantastic—though cleaning spinach dots off the light fixtures took until Thursday."
+  },
+  {
+    "id": "food_006",
+    "title": "Showdown at the Mystery Chili Cook-Off",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., town square, bowling alley, rodeo arena"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., fierce, sweaty, legendary"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., trophy, golden ladle, velvet apron"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., dark chocolate, gummy bears, cornbread"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., tuba player, accountant, pirate"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., root beer, apple cider, barbecue sauce"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., simmering, bubbling, vibrating"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., goggles, mittens, earmuffs"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., nervously, proudly, solemnly"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., glug-glug, boom, ding"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., stunned awe, confusion, sudden courage"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., forehead, knuckles, mustache"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Sweet thunder!, Pass the crackers!, Behold the beans!"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., sparkly, fearless, unforgettable"
+      }
+    ],
+    "template": "Every autumn, our neighborhood gathers at the {place_1} for the annual chili cook-off, and the rivalry is genuinely {adj_1}. This year, I swore I would finally take home the coveted {object_1} using my family's secret recipe—which relies on a tiny pinch of {food_1} melted directly into the pot.\n\nThings went sideways when my overly enthusiastic helper, a part-time {job_title_1}, misunderstood my hand signals from across the folding table. While I was busy chopping onions, they dumped in an entire bottle of fizzy {liquid_1}, double the jalapeños, and a surprise handful of cinnamon sticks just for \"showbiz.\"\n\nWithin twenty minutes, our cauldron was {verb_ing_1} so violently that the judges approached wearing protective {plural_noun_1}. I ladled out three tiny paper cups and handed them over {adverb_1}, bracing for immediate disqualification. The pot let out one defiant {sound_1} as steam spiraled toward the banner.\n\nThe head judge chewed slowly, squinted in {emotion_1}, dabbed their {body_part_1} with a napkin, and slammed their clipboard onto the table. \"{exclamation_1}\" they barked. \"I have no earthly idea what is in this pot, but it plays jazz music on my taste buds!\"\n\nI somehow walked away with the ribbon for Most {adj_2} Wildcard Entry—and a strict request never to share the recipe with the local fire department."
+  },
+  {
+    "id": "food_007",
+    "title": "Rogue Taco Truck Down Main Street",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., rickety, shiny, suspiciously loud"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., mango salsa, crispy fish, pickled radish"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., sombrero, neon vest, bowtie"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., rattled, groaned, squeaked"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., farmer's market, skate park, library steps"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., honk-honk, whoosh, ka-chunk"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., limes, avocados, tortillas"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., duck, goat, hamster"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., queso, lime juice, mild salsa"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, knees, left ear"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., frantically, gracefully, heroically"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Taco incoming!, Mind the guac!, Extra napkins!"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 19, 42, 85"
+      }
+    ],
+    "template": "Borrowing my uncle's {adj_1} taco truck for a quick Saturday lunch shift sounded like easy money. I prepped three tubs of fresh {food_1}, tied on my brightest {clothing_1}, and parked proudly at the very top of Maple Hill. Unfortunately, I forgot to double-check the notoriously finicky parking brake.\n\nJust as I turned around to grab a stack of foil wrappers, the floor {verb_past_1} beneath my sneakers and the serving window framed a rapidly moving view of the {place_1}. With a cheerful {sound_1} from the novelty horn, the truck began coasting downhill while I slid sideways across the stainless-steel counter.\n\nBehind me, trays of sliced {plural_noun_1} took flight like tiny edible confetti. I dodged a startled {animal_1}, hopped over a rolling cooler of warm {liquid_1}, and reached the driver's seat using only one frantic {body_part_1} for balance. Leaning out the window, I waved {adverb_1} at every stunned shopper. \"{exclamation_1}\" I hollered as we eased safely into the grassy park meridian.\n\nBefore the tires even stopped turning, {number_1} hungry bystanders lined up along the curb—calling it the fastest drive-through taco delivery service the town had ever seen."
+  },
+  {
+    "id": "food_008",
+    "title": "The Great Fondue Concrete Incident",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sophisticated, alpine, overly ambitious"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., apple juice, chicken broth, ginger ale"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., sourdough cubes, pretzel sticks, carrot spears"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 6, 12, 50"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., thwunk, squelch, clank"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., tug, wiggle, wrestle"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., canoe paddle, crowbar, rolling pin"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., bicep, chin, thumbs"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., quiet defeat, awe, giggly panic"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Don't drop the bread!, It's structural!, Call a mason!"
+      }
+    ],
+    "template": "Trying to throw a {adj_1} dinner party on a tiny budget meant making homemade Swiss fondue from a suspiciously fast online video. I skipped the fancy thermometer, substituted leftover {liquid_1} because the pantry was nearly empty, and dumped in triple the recommended cornstarch before arranging a platter of crispy {food_1}.\n\nFor approximately {number_1} glorious seconds, the pot looked silky and restaurant-worthy. Then it cooled by half a degree and immediately transformed into industrial-grade cheddar cement. When I tapped the surface with my wooden spoon, it made a hollow {sound_1} strong enough to patch a sidewalk.\n\nThree guests tried to {verb_base_1} their trapped dipping forks free at the same time, accidentally hoisting the entire heavy ceramic pot six inches off the table like we were pulling up a sunken {object_1}. I braced my {body_part_1} against the tablecloth and watched in {emotion_1} as a single heroic stretch of mozzarella arched past the chandelier. \"{exclamation_1}\" shouted my best friend.\n\nNobody got injured, the forks eventually surrendered around dessert time, and my fondue pot now proudly doubles as the heaviest paperweight in the county."
+  },
+  {
+    "id": "food_009",
+    "title": "Attack of the Triple-Tiered Wedding Cake",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "relative_1",
+        "label": "Family Member",
+        "hint": "e.g., cousin, sister, Uncle Bob"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., towering, delicate, gravity-defying"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., raspberry, vanilla bean, caramel"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., yoga mat, cereal box, trombone case"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., botanical garden, barn, yacht club"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., trembling, leaning, humming"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 7, 15, 29"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., squish, boing, crunch"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gently, heroically, sideways"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., buttercream roses, sprinkles, toothpicks"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., forearm, knees, eyebrows"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Freeze the frosting!, Hold the top tier!, We're tilting!"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., relief, chaotic joy, pride"
+      }
+    ],
+    "template": "Never volunteer to bake and deliver your {relative_1}'s wedding cake unless you own a helicopter. Mine was a {adj_1} three-story masterpiece filled with fluffy {food_1} frosting, balanced precariously inside my hatchback on top of a folded {object_1}.\n\nThe reception hall at the {place_1} was only ten minutes away, which felt like ten hours when the middle layer started {verb_ing_1} at every red light. I cranked the air conditioner to arctic tundra mode and crawled over {number_1} gigantic speed bumps so slowly that a passing cyclist tapped my window to cheer me on.\n\nTwo blocks from the entrance, a squirrel darted across the lane. I tapped the brakes, heard a soft frosting {sound_1}, and glanced in the rearview mirror to see the top tier sliding {adverb_1} toward the spare tire. I pulled over, balanced six stray {plural_noun_1} back into place, and sculpted a brand-new swirl pattern using a clean plastic spoon and my steadier {body_part_1}.\n\n\"{exclamation_1}\" I whispered while carrying the cardboard box up the front steps like a ticking prize. The bride gasped in pure {emotion_1} when she saw my slightly slanted Leaning Tower of Sponge Cake—and declared it had twice the personality of a boring straight one."
+  },
+  {
+    "id": "food_010",
+    "title": "The Popcorn Tsunami of Apartment 4B",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., cozy, overstuffed, dramatic"
+      },
+      {
+        "key": "name_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Darth Vader, Sherlock Holmes, SpongeBob"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 3, 10, 40"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., melted butter, coconut oil, honey mustard"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., pop-pop-kaboom, brrrt, whoomph"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., rocketed, bounced, tumbled"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., couch cushions, bowling trophies, potted ferns"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., golden retriever, squirrel, penguin"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., shins, elbows, chin"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., snow shovel, laundry basket, tennis racket"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Snow day indoors!, Abort the kernels!, Save the remote!"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., buttery, fluffy, crunchy"
+      }
+    ],
+    "template": "Movie night was supposed to be a {adj_1} marathon starring {name_1}, which obviously required real stovetop popcorn. Reading carefully has never been my superpower, so instead of pouring half a cup of kernels into the pot, I emptied approximately {number_1} whole cups over a sizzling puddle of {liquid_1}.\n\nAt first, the pot hummed peacefully like a polite little locomotive. Then the lid began vibrating with an aggressive {sound_1}, lifted straight into the air, and {verb_past_1} squarely behind the refrigerator while a blizzard of white fluff erupted toward the ceiling.\n\nWithin ninety seconds, the avalanche buried the toaster, spilled into the living room, and crept halfway up the {plural_noun_1}. Our ecstatic {animal_1} instantly dove headfirst into the drift up to its {body_part_1}, chomping tunnels like an explorer on a rescue mission. I grabbed a spare {object_1} and began scooping wildly.\n\n\"{exclamation_1}\" yelled my roommate, opening the front door only to receive a gentle cascade of warm corn directly on her shoes. We swept up seven trash bags, declared the sofa officially {adj_2}, and still watched the movie with salty floors."
+  },
+  {
+    "id": "food_011",
+    "title": "Junior Chef and the Great Gelatin Collapse",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., retro, translucent, ridiculously wobbly"
+      },
+      {
+        "key": "color_1",
+        "label": "Color",
+        "hint": "e.g., electric lime, neon orange, bubblegum pink"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pineapple chunks, mini marshmallows, cucumber slices"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., backyard patio, church picnic, pool deck"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., shimmying, dancing, quaking"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., bloing, schloop, boop-boop"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., potato chips, paper plates, deviled eggs"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., majestically, sideways, aggressively"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., nose, palm, elbow"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., It's escaping!, Jiggle alert!, Scoop fast!"
+      }
+    ],
+    "template": "For the annual family potluck, I unearthed a {adj_1} vintage cookbook and built a twelve-layer gelatin tower glowing a proud, unmistakable shade of {color_1}. Each stripe suspended tiny treasures of {food_1} until the whole dessert resembled a cheerful science fair volcano.\n\nEverything stayed perfectly firm inside the fridge, right up until I inverted the mold onto a glass platter out on the sunny {place_1}. The dessert slid free, exhaled a wet {sound_1}, and immediately started {verb_ing_1} like it had heard an invisible disco beat. As the hot breeze swept past the folding table, the top five rings bowed politely, lost traction, and slid {adverb_1} straight past the bowl of {plural_noun_1}.\n\nI dove forward to catch it with one open {body_part_1}, which only gave the gelatin a trampoline bounce straight into the empty ice bucket. \"{exclamation_1}\" screamed my cousins, who promptly grabbed plastic spoons and proclaimed the wobbly rubble \"deconstructed fruit soup\"—then finished every last shiny bite."
+  },
+  {
+    "id": "food_012",
+    "title": "Operation Emergency Thanksgiving Turkey",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 18, 24, 30"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., prehistoric, bulletproof, rock-solid"
+      },
+      {
+        "key": "relative_1",
+        "label": "Family Member",
+        "hint": "e.g., Grandma, Uncle Sal, Mom"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., hair dryer, leaf blower, heating pad"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., frantically, delicately, optimistically"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., scarf, fuzzy sweater, bicycle helmet"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., warm apple cider, butter sauce, lukewarm tea"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., clunk, buzzzz, hiss"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., dinner rolls, marshmallows, cranberries"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., sheer desperation, calm denial, giggly panic"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., knee, shoulder, left thumb"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Gobble emergency!, Stall the appetizers!, Order waffles!"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., grilled cheese, mashed potatoes, pumpkin pie"
+      }
+    ],
+    "template": "Holiday morning began with a chill down my spine—mostly because our {number_1}-pound Thanksgiving turkey was still a {adj_1} block of arctic ice. Worse, {relative_1} was scheduled to pull into the driveway in exactly two hours expecting golden drumsticks.\n\nRefusing to surrender, I staged a rescue mission using a folding chair, two bath towels, and the household {object_1}. I stood over the roasting pan waving hot air {adverb_1} across the frost while dressed in a holiday apron and a completely unnecessary {clothing_1}. When the wings barely softened, I tried basting the glacier in gentle splashes of {liquid_1}.\n\nEvery time I knocked on the breastbone to check progress, it answered back with an unimpressed hollow {sound_1}. Meanwhile, a tray of forgotten {plural_noun_1} puffed up inside the oven like tiny beige balloons, forcing me to juggle tongs in a state of {emotion_1}.\n\nI bumped the counter with my {body_part_1}, unplugged the dryer, and dropped dramatically onto a stool just as the doorbell chimed. \"{exclamation_1}\" I whispered toward the foyer.\n\nThankfully, {relative_1} laughed so hard they nearly cried, tucked the icy bird neatly back in the fridge for Sunday, and helped us turn dinner into a glorious feast of emergency {food_1} and cranberry sauce."
+  },
+  {
+    "id": "food_013",
+    "title": "The Garlic Bread Vampire Alarm",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., romantic, humble, dangerously fragrant"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 4, 8, 12"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., pulverized, smashed, mistreated"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., olive oil, melted butter, ranch dip"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., eyeballs, nostrils, earlobes"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., sizzle, whoosh, sniff-sniff"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., bloodhound, seagull, llama"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., bus stop, soccer field, corner grocery"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., mints, breath strips, coffee beans"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Zero vampires tonight!, Open every window!, Pass the parsley!"
+      }
+    ],
+    "template": "All I wanted was a {adj_1} basket of homemade garlic bread to serve alongside spaghetti. The recipe clearly called for {number_1} cloves of garlic—which, in my hungry hurry, I confidently misread as entire whole bulbs. For forty heroic minutes, I peeled and {verb_past_1} garlic until my fingertips smelled strong enough to scare off mythical creatures three counties over.\n\nI whisked that mountain of minced potency into a bowl of warm {liquid_1}, slathered it two inches thick onto a crusty baguette, and slid it beneath the broiler. Within minutes, a bold aromatic cloud drifted upward and politely stung my {body_part_1}. The oven gave a triumphant {sound_1} just as a neighbor's passing {animal_1} stopped dead in the driveway to sneeze twice.\n\nBy the time I pulled the glowing loaf onto a cutting board, people waiting down at the {place_1} were already texting to ask why the breeze suddenly tasted like pizza night. \"{exclamation_1}\" I declared, handing out emergency bowls of {plural_noun_1} right next to the parmesan shaker—and somehow, everyone still reached for seconds."
+  },
+  {
+    "id": "food_014",
+    "title": "Soufflé Silence or Bust",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., legendary, feather-light, dramatic"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cheddar, chocolate, broccoli"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., tiptoeing, gliding, creeping"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., wool socks, slippers, scuba flippers"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., frozen terror, breathless hope, quiet suspense"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., leaf blower, blender, accordion"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., honk, kaboom, rattle-rattle"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., Chihuahua, peacock, goose"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., heel, pinky finger, kneecap"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., tragically, instantly, politely"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Don't breathe!, My cloud collapsed!, It's a pancake now!"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., beret, trampoline, hockey puck"
+      }
+    ],
+    "template": "Baking a {adj_1} French soufflé requires patience, stiff egg whites, and absolute library-level silence. After carefully whipping up a golden {food_1} batter and sliding the ramekin into the oven, I declared a strict house-wide ban on sneezing, giggling, or shutting drawers.\n\nFor twenty-two agonizing minutes, I circled the stove {verb_ing_1} in my softest {clothing_1} while staring through the glass door in {emotion_1}. Slowly, gloriously, a puffy crown rose right above the rim like a culinary hot-air balloon. I was practically ready to frame a photograph.\n\nNaturally, the universe picked that exact heartbeat to unplug my luck. Outside, a lawn crew revved up an industrial {object_1}, a delivery van released a thunderous {sound_1}, and the neighbor's tiny {animal_1} launched into a three-octave opera solo. Startled, I clipped a squeaky kitchen chair with my {body_part_1}.\n\nInside the oven, my magnificent puffy cloud sighed {adverb_1} and sank flat into a wrinkly little {noun_1}. \"{exclamation_1}\" I groaned as I slid it onto a plate, poured extra butter across the crater, and officially renamed it \"French Bistro Omelet.\""
+  },
+  {
+    "id": "food_015",
+    "title": "The Expressive Hibachi Onion Volcano",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., flashy, fearless, slightly reckless"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., metal spatula, wooden ladle, frying pan"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., zucchini slices, fried rice, shrimp"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., soy sauce, sesame oil, lemon juice"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., fwoosh, chugga-chugga, ding-dong"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., tumbled, flipped, catapulted"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., forehead, shoulder, eyebrows"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., smoke detectors, smart speakers, curtains"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., shock, pride, hysterical laughter"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., dramatically, clumsily, proudly"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Choo-choo!, Dinner is airborne!, Towel please!"
+      }
+    ],
+    "template": "After watching one too many hibachi chefs online, I decided Friday dinner needed a {adj_1} tableside performance. I dusted off our indoor electric griddle, grabbed my trusty {object_1}, and stacked six onion rings into a neat tower surrounded by sizzling {food_1}.\n\nFirst, I tried spinning a spatula like a marching-band baton, only to launch a single innocent mushroom straight into the fruit bowl. Next came the grand finale: pouring {liquid_1} directly down the center of the glowing onion stack to trigger steam. Instead of a polite puff, the griddle burst with a theatrical {sound_1} as the ring tower {verb_past_1} sideways into the butter dish.\n\nA warm spray of teriyaki steam kissed my {body_part_1}, and both kitchen {plural_noun_1} instantly erupted—one shrieking a shrill beep and the other politely asking if I wanted to dial local takeout. My family burst into {emotion_1} while I bowed {adverb_1} with a dish towel draped over my arm. \"{exclamation_1}\" I declared, serving slightly bruised rice that honestly tasted better than any show I paid for."
+  },
+  {
+    "id": "food_016",
+    "title": "Night of the Infinite Pasta Pot",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., microscopic, ambitious, suspiciously small"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 5, 9, 14"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., meatballs, basil leaves, garlic knots"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., swelling, marching, slithering"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., blurp, squish, whoosh"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., colander, kayak oar, soup ladle"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., marinara sauce, bubbly starch water, pesto"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., octopus, sloth, giant worm"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., mixing bowls, coffee mugs, saucepans"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., desperately, wildly, neatly"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., The noodles have won!, Grab the tongs!, Carb alert!"
+      }
+    ],
+    "template": "Dry pasta looks ridiculously innocent in the box, which is how I ended up trusting a {adj_1} saucepan to boil {number_1} whole pounds of spaghetti for a casual team dinner. While the water bubbled, I turned away to simmer {food_1} and check the score of the big game.\n\nTen minutes later, a frantic frothy foam spilled across the burners and the spaghetti was actively {verb_ing_1} over the steel rim like an unstoppable starch tide. Every time I pressed it down with a spoon, it bounced back with a mocking {sound_1} and claimed another inch of counter space. I grabbed my biggest {object_1} to rescue the stovetop, only to unleash a slippery cascade of steaming {liquid_1} directly across my shoes.\n\nBy the time I killed the burner, the kitchen held what resembled a sleeping yellow {animal_1} curled proudly between the toaster and the sink. I loaded noodles {adverb_1} into six mismatched {plural_noun_1} and yelled, \"{exclamation_1}\" Nobody left hungry that evening—in fact, everyone took home leftover spaghetti in zip-top bags for the rest of the fiscal quarter."
+  },
+  {
+    "id": "food_017",
+    "title": "The Great Competitive Pie-Lattice Betrayal",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., county fairgrounds, barn pavilion, town hall"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., flaky, dramatic, fiercely contested"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., sour cherry, peach cobbler, spiced apple"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., sweaty focus, pure ambition, mild panic"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., delicately, furiously, sideways"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., splat, rip, twang"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., rolling pin, whisk, plastic ruler"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., squirrel, duck, sneaky raccoon"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., cowboy hat, plaid apron, oven mitt"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., chin, shoulder, knuckles"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., cherry syrup, melted butter, whipped cream"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., county sheriff, ballet teacher, mayor"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Guard the crust!, Modern art pie!, Save the berries!"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., heroic, abstract, crumbly"
+      }
+    ],
+    "template": "The pie tent at the {place_1} is not for the faint of heart. Under a blazing afternoon sun, twelve bakers assembled to craft the most {adj_1} blue-ribbon {food_1} pie ever witnessed. I tucked my sleeves up in {emotion_1}, swearing my woven lattice top would look like a museum quilt.\n\nFive minutes into rolling out the dough, peak summer humidity turned cold butter into soft wallpaper paste. Each time I lifted a strip {adverb_1}, it tore right down the center with a heartbreaking {sound_1}. I tried patching gaps using the edge of my {object_1}, turning the tidy weave into what closely resembled a knitted fishing net.\n\nThen the tent flap rustled. A wildly confident {animal_1} zipped under the judging banner, leaped past my spare {clothing_1}, and nudged the edge of my cooling rack directly toward my {body_part_1}. Before I could freeze, bright red {liquid_1} bubbled sideways over the fluted rim.\n\n\"Don't touch a crumb!\" gasped the head judge—our retired {job_title_1}—leaning over with a glittering fork. \"{exclamation_1}\" I winced, expecting immediate dismissal.\n\nInstead, they took one massive bite, sighed happily, and pinned the bronze ribbon for Most {adj_2} Rustic Presentation right onto my flour-dusted apron."
+  },
+  {
+    "id": "food_018",
+    "title": "Deep-Fryer Doughnut Domino Effect",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., puffy, carnival-sized, suspiciously dense"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., biscuit cutter, soup can, coffee mug"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., plop, boing, sizzle-pop"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., maple glaze, vanilla icing, melted chocolate"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., ricocheted, zoomed, wobbled"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., sprinkles, cereal boxes, bananas"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 6, 11, 24"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., porch steps, laundry room, front lawn"
+      },
+      {
+        "key": "job_title_1",
+        "label": "Job Title",
+        "hint": "e.g., mail carrier, dog walker, piano tuner"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, nose, forehead"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., politely, breathlessly, triumphantly"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Fresh doughnuts incoming!, Duck the glaze!, Stop that pastry!"
+      }
+    ],
+    "template": "Making homemade carnival doughnuts from scratch seemed adorable until I accidentally mixed up baking soda with rubbery extra bread flour. After stamping out a fleet of {adj_1} rings with an upside-down {object_1}, I lowered the first batch into hot oil.\n\nInstead of puffing up delicately, the dough puffed into springy spheres that gave a joyful {sound_1} and shot right off the draining rack. One frosted ring bounced clean out of the bowl of sticky {liquid_1} and {verb_past_1} straight across the backsplash, knocking over a jar of rainbow {plural_noun_1}.\n\nSuddenly, {number_1} glazed spheres were rolling down the hallway like a miniature bowling league. I chased them out onto the {place_1}, arriving just in time to witness the lead doughnut land cleanly across the surprised {job_title_1}'s {body_part_1} without dropping a single sprinkle.\n\n\"{exclamation_1}\" I called out, offering a paper napkin {adverb_1}. Our neighborhood legend shrugged, took a cheerful crunchy bite right there on the sidewalk, and promised to bring their bike back next Sunday for round two."
+  },
+  {
+    "id": "food_019",
+    "title": "The Ice Cream Maker That Refused to Quit",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., vintage, creaky, overly enthusiastic"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., mint chip, peanut brittle, blueberry fudge"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., cordless drill, egg beater, bicycle wheel"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., forearm, wrists, shoulder blade"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., whirr-clank, brrrap, ka-ping"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., orbiting, wobbling, breakdancing"
+      },
+      {
+        "key": "color_1",
+        "label": "Color",
+        "hint": "e.g., bright turquoise, neon pistachio, lavender"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., patio chairs, garden gnomes, flip-flops"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, wildly, sideways"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., beagle, chipmunk, curious crow"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Brain freeze incoming!, Kill the motor!, Lick the porch!"
+      }
+    ],
+    "template": "Cranking a {adj_1} wooden ice cream bucket on a sweltering July afternoon builds character—right up until you get impatient. Halfway through churning a double batch of {food_1}, I decided my tired {body_part_1} deserved an upgrade and taped the crank directly onto a high-speed {object_1}.\n\nFor ten breezy seconds, I felt like a genius inventor. Then the gear shifted into overdrive with a metallic {sound_1}, and the whole bucket broke loose and began {verb_ing_1} across the wooden deck like a runaway bumper car. Thick waves of freezing {color_1} cream spun out in crisp arcs, plastering three {plural_noun_1} and frosting the mailbox flag.\n\nI lunged {adverb_1} for the power cord while dodging stray flying chocolate chips. Beside the fence, a thrilled {animal_1} sat staring upward waiting for sweetened snow to fall on its nose. \"{exclamation_1}\" I yelled, finally clamping down the lid—saving just enough gloriously silky scoops for two small waffle cones and a very popular backyard porch."
+  },
+  {
+    "id": "food_020",
+    "title": "Bananas Foster, Flambé, and the Eyebrow Incident",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., glamorous, sparkly, overly theatrical"
+      },
+      {
+        "key": "relative_1",
+        "label": "Family Member",
+        "hint": "e.g., Aunt Rita, Grandpa, my older sister"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., sliced bananas, ripe peaches, marshmallows"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., brown-sugar syrup, orange juice, caramel glaze"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., dusted, showered, launched"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 2, 5, 18"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., whoomph, crackle-pop, fwoosh"
+      },
+      {
+        "key": "color_1",
+        "label": "Color",
+        "hint": "e.g., bright amber, dragon orange, sunny gold"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., eyebrows, bangs, nose hairs"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., cookie sheet, waffle plate, pot lid"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, swiftly, dramatically"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., breathless applause, shock, tearful giggles"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Ta-da!, Smoke alarm encore!, Pass the ice cream!"
+      }
+    ],
+    "template": "Dinner ended with a {adj_1} tableside dessert surprise for {relative_1}'s birthday. I planned to sizzle ripe {food_1} in bubbly {liquid_1}, dim the dining lights, and add a gentle pinch of cinnamon sparks right over the pan for dazzling restaurant theater.\n\nInstead of using a modest teaspoon, I accidentally {verb_past_1} roughly {number_1} times too much cinnamon dust directly above the glowing skillet rim. The instant it hit the hot air, a crisp {sound_1} rolled upward in a dazzling, {color_1} flash that lit up the whole ceiling like a tiny indoor aurora borealis.\n\nThe warmth brushed politely across my freshly surprised {body_part_1}, leaving me blinking with the shocked expression of a cartoon owl. Moving {adverb_1}, I slapped an oversized {object_1} right over the skillet and snuffed out the show safely in half a second—just as the smoke detector chimed in with a steady backup solo.\n\nThe table erupted into {emotion_1} while caramelized dessert steam curled over the birthday napkins. \"{exclamation_1}\" I bowed proudly, scooped vanilla ice cream straight over the warm toasted bananas, and vowed to stick to cold birthday cake next year."
+  },
+  {
+    "id": "food_021",
+    "title": "The Waffle Iron Emergency Protocol",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., ambitious, lumpy, glossy"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pickled radish, butterscotch, tuna salad"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., seven, twelve, forty-two"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., hiss, boing, clank"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., maple syrup, fizzy lemonade, melted butter"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., wooden spatula, bike tire lever, shoehorn"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Great spatula, Hold everything, Whoa"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., catapulted, tumbled, launched"
+      }
+    ],
+    "template": "Saturday breakfast began with my most {adj_1} idea of the year: stuffing leftover {food_1} directly inside the waffle batter. I plugged in the cast-iron press, poured in {number_1} generous ladles, and clamped the lid down with confidence.\n\nThree minutes later, the machine let out one frantic {sound_1} and began bubbling {liquid_1} sideways across the countertop. When I tried to lift the handle, it refused to budge, so I grabbed my trusty {object_1} for leverage and leaned my entire shoulder into the hinge.\n\n\"{exclamation_1}!\" yelled my roommate as the lid finally popped open and {verb_past_1} one smoking golden square straight onto the ceiling fan. We ordered plain oatmeal from down the street and quietly retired the waffle iron to the top shelf."
+  },
+  {
+    "id": "food_022",
+    "title": "Avocado Toast Speedrun Gone Wrong",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., food critic, park ranger, ballet coach"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., artisanal, suspicious, crunchy"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, pinky toe, kneecap"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., ricocheting, wobbling, spinning"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., spice jars, teacups, cactus pots"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., majestically, frantically, clumsily"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., awe, mild panic, pure pride"
+      }
+    ],
+    "template": "With our new neighbor—who happens to be a famous {job_1}—ringing the doorbell in five minutes, I attempted to speedrun my most {adj_1} avocado toast. Unfortunately, I flicked the slippery pit too hard, sending it flying off my {body_part_1} and {verb_ing_1} straight through a neat row of {plural_noun_1}.\n\nTwo pieces of sourdough popped out and landed {adverb_1} in the cat's water bowl just as the front door swung open. Our guest stared at the green polka dots on my forehead with quiet {emotion_1}, handed me a folded napkin, and asked if we could just eat cereal."
+  },
+  {
+    "id": "food_023",
+    "title": "The Sushi Rolling Class Catastrophe",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., community center, library basement, bowling alley"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., ferocious, bouncy, sticky"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., brick, bowling pin, wet sponge"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., mango, crispy onion, gummy worm"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., aggressively, politely, sideways"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., startled goose, sea otter, chubby hamster"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., thwack, squelch, zoop"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., sun hat, woolly cardigan, tuxedo jacket"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., applaud, flee, renegotiate"
+      }
+    ],
+    "template": "Signing up for Thursday sushi night at the local {place_1} sounded relaxing until my sticky rice turned into one {adj_1} slab of mortar. By the time I smoothed it onto the seaweed sheet, it felt heavy enough to pass as a decorative {noun_1}.\n\nI stacked in strips of cucumber and way too much {food_1}, then rolled the bamboo mat {adverb_1} like I was wrangling a slippery {animal_1}. With one mighty {sound_1}, the mat snapped back and flicked three rogue cucumber wheels right into the instructor's {clothing_1}.\n\nThe room went silent for two beats before everyone began to {verb_base_1} my accidental creation. I did not win neatest maki, but the instructor politely renamed my plate \"Chaos Roll Number Nine.\""
+  },
+  {
+    "id": "food_024",
+    "title": "The Five-Alarm Backyard Pizza Oven Saga",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., eighteen, thirty-five, ninety"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., towering, wobbly, theatrical"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., garden trowel, rusty rake, frying pan"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., trampoline, rubber band, accordion"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., fluttering, gliding, flapping"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., baseball cap, apron, oven mitt"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., root beer, salsa water, espresso"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cheddar broccoli, pineapple, garlic butter"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., marshmallow puffs, tiny pickles, olive slices"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., fwoosh, crackle, kaboom"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., curious raccoon, golden retriever, chubby pigeon"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., hardware store, public pool, city hall"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Timber, Save the mozzarella, Sweet oregano"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, wildly, cautiously"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., eyebrow, left ankle, forehead"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., skidded, bounced, parachuted"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Sherlock Holmes, Captain Hook, Marie Curie"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., triumph, disbelief, hungry glee"
+      }
+    ],
+    "template": "All summer long, Uncle Marco boasted he could build a backyard brick pizza oven in {number_1} minutes flat. By dusk, we had one {adj_1} dome held together by optimism, river stones, and my trusty {object_1}. Twenty hungry neighbors gathered along the patio fence waving paper plates and humming happily.\n\nMy job was tossing the dough, which behaved less like pastry and more like an enchanted {noun_1}. On my third dramatic spin, it peeled off my knuckles and went {verb_ing_1} over the grill before draping neatly across Uncle Marco's favorite {clothing_1}. We peeled it free, dusted off the grass clippings, and swapped our spilled tomato paste for a splash of {liquid_1} just to keep the sauce moving.\n\nNext came toppings: mountain-high piles of {food_1}, three handfuls of {plural_noun_1}, and enough mozzarella to patch a roof leak. When Marco shoved the wooden paddle into the firebox, the chimney gave one thunderous {sound_1} and puffed out a smoke ring shaped like a surprised {animal_1}. It floated three blocks straight toward the {place_1}, convincing half the neighborhood we had invented barbecue signals.\n\n\"{exclamation_1}!\" shouted my cousin as the paddle jammed halfway inside the glowing dome. Marco yanked {adverb_1}, dusting soot across his right {body_part_1}, while the bubbling crust {verb_past_1} off the stones and folded itself into a gigantic calzone. For a tense second it looked like a prop straight out of a movie starring {celeb_1}.\n\nYet when we sliced open that smoky, lopsided crescent, the steam smelled surprisingly heavenly. Nobody spoke until every crumb vanished, leaving the entire backyard smiling in stunned {emotion_1}. Marco officially retired from masonry the next morning, though he still insists the grass clipping gave it character."
+  },
+  {
+    "id": "food_025",
+    "title": "The Great Caramel Apple Assembly Line",
+    "category": "Food & Cooking Disasters",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., elementary school gym, town square, firehouse"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., eighty, two hundred, fourteen"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., blistering, bubbly, suspiciously thick"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., safety inspector, tuba player, math teacher"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., tirelessly, briskly, nervously"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., rolling pin, wooden ladle, desk fan"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., gloop, splat, boink"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., crushed pretzels, spicy popcorn, sprinkles"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., rubber duck, tape dispenser, pinecone"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., fuzzy mitten, bow tie, denim vest"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., stretching, oozing, tangoing"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., left wrist, chin, shoeless heel"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., warm apple cider, soda pop, hot milk"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., spatulas, paper towels, mixing bowls"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., slid, skated, spiraled"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Sweet amber, Sticky situation, Hands off"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., giddy relief, pure triumph, baffled joy"
+      }
+    ],
+    "template": "The autumn fundraiser at the {place_1} needed {number_1} shiny caramel apples before sunset, so four friends turned our tiny kitchen into an express factory. Station One melted three giant bags of brown sugar and cream into a cauldron of {adj_1} golden lava. My brother appointed himself chief {job_1} and stood by the timer clapping loudly.\n\nAt first the assembly line moved {adverb_1}: dip, twirl, tap the handle against the edge, and pass it down. Then someone bumped the counter with a stray {object_1}, launching a dripping orb with one comical {sound_1} straight into the bowl of {food_1}. Before we could grab it, three more apples bumped together like sticky bumper cars and fused onto my kitchen-counter {noun_1}.\n\nPanic spread the moment the melted ribbon snagged the sleeve of my favorite {clothing_1}. Suddenly golden taffy strands were {verb_ing_1} across the toaster, wrapping neatly around my brother's {body_part_1}, and sealing the cutlery drawer shut. Someone tried loosening the mess with a splash of {liquid_1}, which only turned the tabletop into a glistening skating rink.\n\nUsing all remaining {plural_noun_1} as emergency shields, we finally freed the trapped apples from the counter. The giant cluster {verb_past_1} sideways onto a chilled baking sheet and hardened instantly into one magnificent sculpture. \"{exclamation_1}!\" gasped the bake-sale coordinator when we carried the gleaming monster inside.\n\nInstead of hiding the mishap, we named it the Ultimate Caramel Glacier and auctioned off slices to the crowd. Every single dollar goal doubled before nightfall, leaving our sticky crew grinning with {emotion_1}. It took three warm washcloths and a butter knife to unlock the cutlery drawer afterward, yet everyone agreed we would gladly volunteer again."
+  }
+]

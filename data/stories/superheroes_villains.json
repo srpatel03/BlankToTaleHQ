@@ -1,0 +1,499 @@
+[
+  {
+    "id": "hero_001",
+    "title": "The Dry-Cleaning Cape Emergency",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., sparkly, crispy, dramatic" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 14, 900" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., raincoat, bathrobe" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., hot sauce, gravy" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., ripping, fwoomp, squeak" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Great thunder, Oh dear" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., mortified, triumphant" }
+    ],
+    "template": "Twenty minutes before the Mayor's rooftop gala, Captain Valor burst into QuickPress Cleaners holding a cape that had shrunk down to the size of a very {adj_1} napkin. The ticket claimed it was ready in {number_1} minutes, yet the clerk accidentally handed over someone else's bright pink {clothing_1} smelling faintly of warm {liquid_1}. Outside, the distress siren wailed across downtown while two confused pigeons stared through the window.\n\nWith no time to argue, the hero tied the loaner garment around their shoulders, struck a pose, and leaped toward the fire escape with a heroic {sound_1}. \"{exclamation_1}!\" gasped the tailor, rushing out with a lint roller as the breeze caught the ruffled hem. Captain Valor swooped onto the gala balcony looking thoroughly {emotion_1}, stopped the runaway blimp with one gentle tug, and politely asked the press not to photograph the dry-clean tag."
+  },
+  {
+    "id": "hero_002",
+    "title": "Mildly Inconvenient Superpower Orientation",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., librarian, tuba repairer" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., soggy, lukewarm, jazzy" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., garlic toast, waffles" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., tube socks, spatulas" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., hum, wiggle, sneeze" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., hamster, pelican" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., waffle iron, traffic cone" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., politely, mysteriously" }
+    ],
+    "template": "The Department of Slightly Unusual Talents sat between a laundromat and a retired {job_1}, buzzing with fluorescent lights that looked remarkably {adj_1}. My orientation folder congratulated me on awakening my official gift: forcing any nearby {food_1} to land upright, but only when no one is watching. Across the hallway, my new partner could instantly tell which of a villain's {plural_noun_1} was missing its match.\n\nOur instructor warned us never to {verb_base_1} during roll call, especially around the department mascot—a heavily armored {animal_1} perched atop a laminated {object_1}. We signed our secrecy waivers, posed {adverb_1} for plastic badges that refused to stick straight, and were assigned our very first patrol guarding the downtown bakery's Tuesday muffin tray."
+  },
+  {
+    "id": "hero_003",
+    "title": "Doctor Petty's Bake-Sale Plot",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "food_1", "label": "Food", "hint": "e.g., pickles, marshmallow fluff" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 3, 400" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., devious, crumbly, fluorescent" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., pickle juice, ranch dressing" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., tiptoed, waltzed" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Drat, Foiled again" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., muffin tin, kazoo" }
+    ],
+    "template": "Rather than building another giant laser, notorious mastermind Doctor Petty decided to sabotage the elementary school bake sale from the inside. Overnight, the villain sneaked into the gymnasium carrying a secret batch of cupcakes frosted entirely with pureed {food_1} and set up a rival stand priced exactly {number_1} cents lower than the PTA table.\n\nTheir masterstroke was a cardboard sign painted totally {adj_1}, promising free samples of lukewarm {liquid_1} with every receipt. Unfortunately, Doctor Petty underestimated the hallway monitor, who calmly {verb_past_1} past the folding chairs and moved the villain's banner into the Lost and Found corner.\n\n\"{exclamation_1}!\" hissed the mastermind, clutching their prized golden {noun_1} as every shopper lined up for the regular brownies instead. Defeated by polite signage and superior fudge, Doctor Petty bought two snickerdoodles and vanished behind the tetherball pole."
+  },
+  {
+    "id": "hero_004",
+    "title": "Squeaky Boots on a Stealth Mission",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., glossy, rubbery, towering" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., squonk, eek, honk" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., the museum, Grandma's attic" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., ceramic teapot, golden stapler" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., stealthily, furiously" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., duck, alpaca, squirrel" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., bewildered, proud" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., tiptoeing, hopping" }
+    ],
+    "template": "The Phantom Shadow had trained for years in silent infiltration, yet forgot to break in their brand-new boots crafted from impossibly {adj_1} vinyl. Every single step across the skylight emitted a crisp {sound_1} loud enough to wake pigeons three blocks away from {place_1}.\n\nLowering on a grappling rope toward the prized {object_1}, our hero tried shifting weight {adverb_1} from heel to toe. Instead, the rubber soles played a cheerful melody that sounded unmistakably like an upset {animal_1} stepping on bubble wrap.\n\nWhen the night guard flipped on the flashlight, they looked genuinely {emotion_1} to see a masked vigilante furiously {verb_ing_1} in place on one foot. Smiling weakly, The Phantom Shadow tossed a smoke pellet, squeaked briskly toward the fire exit, and ordered thick wool socks before midnight."
+  },
+  {
+    "id": "hero_005",
+    "title": "Secret Identity at the Coffee Drive-Through",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., melted ice cream, root beer" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 7, 19" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., cinnamon roll, bagel" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., gravelly, theatrical, suspicious" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., megaphone, traffic cone" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Justice is served, Yowza" }
+    ],
+    "template": "After a long night chasing roof-hopping jewel thieves, Night Owl pulled into the drive-through lane desperately craving a tall iced latte splashed with extra {liquid_1}. Unfortunately, they forgot to unplug the voice-scrambler collar hidden under their jacket, so the speaker requested {number_1} sugar packets and one slightly toasted {food_1} in a thunderous, deeply {adj_1} rumble.\n\nThrough the pickup window, the teenage barista squinted at the tinted visor, slid the cup across atop a plastic {object_1}, and whispered that the cape was peeking out the sunroof. Rather than break character, Night Owl boomed \"{exclamation_1}!\" left a crisp twenty in the tip jar, and sped off at exactly fifteen miles per hour."
+  },
+  {
+    "id": "hero_006",
+    "title": "The Villain's Dramatic Monologue Rehearsal",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., fuzzy bathrobe, tuxedo vest" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., hairbrush, turkey baster" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., ominous, wobbly, glamorous" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., glitter cannons, rubber ducks" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., cackling, moonwalking" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., slowly, recklessly" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., eyebrow, left pinky" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., microwaved nachos, soup" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., cough, kaboom, toot" }
+    ],
+    "template": "Before conquering the tri-state area, Baron Bramble stood in the apartment bathroom wearing their finest {clothing_1} and brandishing a shampoo-covered {object_1}. In the foggy mirror, the villain practiced a slow, impressively {adj_1} turn meant to terrify crowds while hiding spare {plural_noun_1} behind the shower curtain.\n\nFor twenty minutes straight, Baron Bramble kept {verb_ing_1} beside the sink while rotating {adverb_1} and dramatically raising one {body_part_1} at every comma. The miniature fog machine under the towel rack hummed overtime, setting off the hallway smoke detector just as the speech reached its climax.\n\nThe door swung open, revealing a tired roommate holding a bowl of {food_1} who listened until the villain finished with a theatrical {sound_1}. \"Solid diction,\" the roommate yawned, \"but you forgot to explain why you're stealing the town fountain before bedtime.\""
+  },
+  {
+    "id": "hero_007",
+    "title": "Utility Belt Security Check",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Orlando, the moon base" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., grappling hooks, breath mints" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., tuna sandwich, pickle jar" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., heavy, suspicious, neon" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., tuba coach, customs inspector" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., blushed, shrugged" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., embarrassed, relieved" }
+    ],
+    "template": "Flying commercially to a justice summit in {place_1} seemed economical until Thunderbolt had to empty every single pocket of the golden utility belt into one plastic bin. Clattering through the X-ray tunnel went twelve emergency {plural_noun_1}, a roll of reflective tape, and one foil-wrapped {food_1} clearly labeled 'FOR MORALE ONLY.'\n\nThe conveyor belt groaned under something remarkably {adj_1} while the supervisor—a former {job_1}—flipped through a binder of banned gadgets. Thunderbolt politely {verb_past_1}, surrendered the tiny smoke marbles, and walked past the archway feeling remarkably {emotion_1} after getting patted down for spare confetti."
+  },
+  {
+    "id": "hero_008",
+    "title": "Heroic Parallel Parking",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., supersonic, gleaming, wiggly" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 12, 400" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., taco trucks, unicycles" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., crunch, beep, screech" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., steer, panic, cheer" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Shrek, Gordon Ramsay" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., anxiously, gloriously" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., parking meter, fern" }
+    ],
+    "template": "Solar Streak could outrun meteors inside their jet-powered, impossibly {adj_1} cruiser, yet downtown parking turned every rescue into a sweat-soaked ordeal. After circling City Hall {number_1} times, the hero spotted one narrow curb wedged tightly between two festive {plural_noun_1} and shifted nervously into reverse.\n\nEach turn of the oversized wing mirror triggered a frantic {sound_1} from the dashboard sensor, making bystanders hold their breath and refuse to {verb_base_1}. Stepping onto the sidewalk to wave frantic directions was {celeb_1}, gesturing {adverb_1} with a half-eaten pretzel while traffic backed up behind the fountain.\n\nSeven crooked adjustments later, the bumper rested two millimeters away from a blinking {object_1}. Solar Streak climbed out grinning, dropped four quarters into the slot, and realized the bank robbery had already wrapped up fifteen minutes earlier."
+  },
+  {
+    "id": "hero_009",
+    "title": "Sidekick Orientation Day",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., fluorescent, heroic, crooked" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., mascot, substitute teacher" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., neon vest, cargo shorts" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., flashlights, granola bars" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., whistle, trip, juggle" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., celery sticks, nacho cheese" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 42, 7" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., whoosh, ding, snap" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Leapin' lizards, Neat" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., ferret, llama" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., briskly, faithfully" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., inspired, dizzy" }
+    ],
+    "template": "Welcome to your very first morning at the Apprentice Hero Academy, where every conference chair wobbles and the welcome banner hangs slightly {adj_1}. Leading today's session was Coach Sparks, a retired {job_1} who wore reflective sunglasses indoors and distributed each trainee's starter {clothing_1} from a rattling laundry cart.\n\nSlide One covered the sacred duties of carrying spare {plural_noun_1} and knowing exactly when not to {verb_base_1} during the mentor's dramatic pause. Slide Two explained the strict rooftop snack stipend, emphasizing that soggy bowls of {food_1} never survived a gust above {number_1} miles per hour.\n\nAfter lunch, recruits lined up inside the practice alley for the Catchphrase Certification Exam. Each time the mannequin popped up with a sharp {sound_1}, trainees had to shout \"{exclamation_1}!\" while tossing a foam {animal_1} toward the cardboard villain without snagging their own cape on the railing.\n\nBy five o'clock, I nodded {adverb_1} at my brand-new laminated certificate and tucked the emergency whistle behind my belt. Stepping onto the sidewalk feeling unexpectedly {emotion_1}, I practiced pointing confidently at the sky—just in case a lost cat needed rescuing before dinner."
+  },
+  {
+    "id": "hero_010",
+    "title": "Secret Lair HOA Meeting",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Mount Doom, Boca Raton" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., ominous, pastel, soggy" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., molten lava, soup broth" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 14, 88" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., piranhas, garden gnomes" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., cheese puffs, garlic bread" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., lawn flamingo, skull lantern" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., cackling, mowing" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., furious, polite" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., gasped, pounded" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Preposterous, Yikes" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., drawbridge, sprinkler" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., calmly, dramatically" }
+    ],
+    "template": "Building an underground fortress in Volcano Estates sounded peaceful until the residents got summoned to the quarterly Homeowners Association meeting near {place_1}. Folding chairs squeaked across a stone terrace glowing faintly {adj_1} from the neighborhood moat, where warm {liquid_1} spilled two inches over the approved curb line.\n\nBoard President Lady Mischief opened the binder to Bylaw {number_1}, reminding everyone that unleashed {plural_noun_1} must stay behind the hedges after sunset. Across the snack tray of stale {food_1}, Doctor Frost complained loudly about a neighbor's blinking fiberglass {object_1} keeping the penguins awake all night.\n\nThings grew heated when Countess Echo admitted she had been {verb_ing_1} past quiet hours to calibrate her thunder organ. Looking deeply {emotion_1}, the treasurer {verb_past_1} the gavel and cried, \"{exclamation_1}!\" before threatening to tow anyone's rocket pod parked blocking the shared {noun_1}.\n\nEventually, the villains voted {adverb_1} to paint all volcano shutters beige by April and signed up for alternating potluck cleanup duties. World domination could wait until Tuesday, right after the compost bin dispute was resolved."
+  },
+  {
+    "id": "hero_011",
+    "title": "The Telemarketer on the Crisis Line",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., crimson, frantic, sparkling" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., brrring, clank, honk" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Sherlock Holmes, SpongeBob" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., hover-scooter, toaster" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 5,000, 12" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., dangling, juggling" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., annoyed, confused" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., bumper stickers, coupons" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., smoothly, politely" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., broccoli melt, pancake" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., hang up, apologize" }
+    ],
+    "template": "Deep inside the secret headquarters, the emergency glass dome flashed wildly {adj_1} as the Crisis Line rang out with a piercing {sound_1}. Expecting the Police Commissioner—or at least {celeb_1} reporting a runaway submarine—Cobalt Defender flipped back their hood and answered in a gravelly growl.\n\nInstead, a cheerful voice chirped from a call center, asking to discuss the expired extended warranty on the squad's armored {noun_1}. \"We show only {number_1} miles left before your cape-vent coverage lapses!\" the caller insisted, completely unbothered that the hero was currently {verb_ing_1} from a chandelier trying to catch a runaway drone.\n\nFeeling wonderfully {emotion_1}, Cobalt Defender wedged the handset under one shoulder while batting away a swarm of flying {plural_noun_1}. The telemarketer pivoted {adverb_1} into a bonus offer featuring roadside waffle service and a complimentary lukewarm {food_1}.\n\nDesperate to {verb_base_1} before the drone reached the trophy case, the hero finally pressed option nine to join the Do-Not-Call list. To this day, headquarters only rings on Tuesdays—mostly with reminders about overdue library books."
+  },
+  {
+    "id": "hero_012",
+    "title": "Captain Mild's Coupon Crusade",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., frugal, glowing, crinkled" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., oatmeal, cheese puffs" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 47, 300" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., paper clips, loyalty cards" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., boop, clang, buzz" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., barcode scanner, shopping basket" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., defiant, tearful" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., scanned, squinted" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., By the receipts, Eureka" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., aisle manager, wizard" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., triumphantly, carefully" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., fanny pack, scarf" }
+    ],
+    "template": "Metropolis celebrated flashier legends, yet nobody defended suburban budgets fiercer than Captain Mild, draped in a cape woven from laminated flyers looking delightfully {adj_1}. Tonight's nemesis awaited in Lane Four: the self-checkout machine refusing to honor a crumpled discount on family-size {food_1} worth {number_1} precious cents.\n\nReaching into a belt packed with alphabetized {plural_noun_1}, the hero waved the bar code past the glass until the kiosk beeped a stubborn {sound_1} and demanded 'UNEXPECTED ITEM IN BAGGING AREA.' Captain Mild gently tapped the plastic {object_1}, stood tall while feeling gloriously {emotion_1}, and {verb_past_1} the coupon backwards, sideways, and upside-down.\n\n\"{exclamation_1}!\" cried the shopper behind them as the flashing blue light summoned the store's senior {job_1}. After typing a secret manager code, the screen turned bright green, dropping the total by half a dollar while Captain Mild tucked the receipt {adverb_1} inside their prized {clothing_1} and vanished toward the parking lot."
+  },
+  {
+    "id": "hero_013",
+    "title": "The Costume Tailor's Toughest Client",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., seamstress, balloon architect" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., glittery, bulletproof, itchy" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., turtleneck, leg warmers" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 16, 400" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., zippers, juice boxes" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., pretzel bites, pudding" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., grape soda, maple syrup" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., kneecap, elbow" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., backflipping, sneezing" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., exhausted, proud" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., thimble, giant safety pin" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., No more fringe, Marvelous" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., gracefully, sideways" }
+    ],
+    "template": "Above a quiet noodle shop worked Rosa, the city's busiest masked-hero {job_1}, surrounded by spools of thread that felt suspiciously {adj_1}. Her newest client demanded a custom aerodynamic {clothing_1} featuring no fewer than {number_1} secret pockets tailored specifically for spare {plural_noun_1} and emergency packs of {food_1}.\n\n\"Oh, and make sure the lining shrugs off splashing {liquid_1},\" the vigilante added while balancing on the wooden stool. Rosa sighed gently as the measuring tape snapped neatly across the client's left {body_part_1}. They insisted the fabric needed to stay dramatic in a gentle breeze, survive constant {verb_ing_1} over brick chimneys, and dry completely before the morning dentist visit.\n\nBy sunset, looking deeply {emotion_1}, Rosa fastened the last seam with one brass {object_1} and held up the mirror. The client gasped, \"{exclamation_1}!\" and spun {adverb_1} past the mannequin until the hemline brushed the ceiling fan.\n\nRosa handed over the receipt alongside a laminated care card with only one rule underlined in red marker: absolutely no fabric softener, and never wear this outfit near revolving doors."
+  },
+  {
+    "id": "hero_014",
+    "title": "The Day the Henchmen Went on Strike",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Mount Snicker, Pittsburgh" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., cardboard, menacing, soggy" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., megaphones, swivel chairs" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 300, 14" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., stale bagels, cold soup" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., toaster, trapdoor" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., marching, yodeling" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., matching helmet, slippers" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., panicked, bewildered" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., negotiate, cry, juggle" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., lower back, chin" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., clipboard, velvet cushion" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Fine then, Hooray" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., reluctantly, cheerfully" }
+    ],
+    "template": "Chaos erupted outside the hollowed-out volcano near {place_1} when every single minion dropped their wrench and raised picket signs painted totally {adj_1}. Holding borrowed {plural_noun_1}, the Henchmen's Guild demanded decent dental plans, shorter evil-laugh overtime, and an immediate end to working {number_1} straight weekends.\n\nThe breakroom grievances filled three binders. Apparently, management had stocked only trays of {food_1} next to a sputtering breakroom {noun_1} that smelled faintly of burnt rubber. Rather than polishing the doomsday ray, forty loyal workers kept {verb_ing_1} past the lava bridge wearing matching sneakers instead of their official {clothing_1}.\n\nInside the control room, Supreme Doom glanced at the security monitors looking intensely {emotion_1} because nobody knew how to reboot the fog machine. Marching down the ramp to {verb_base_1}, the mastermind winced, clutching an aching {body_part_1} from sitting too long on an unpadded metal throne.\n\nThe union representative extended one wooden {object_1} stamped with the final proposal: ergonomic chairs, casual sweater Fridays, and zero surprise trapdoors under the snack cart. \"{exclamation_1}!\" Supreme Doom sighed, signing {adverb_1} on the dotted line.\n\nWithin ten minutes, everyone clocked back in humming happily, and the mastermind even ordered three deluxe veggie pizzas for the afternoon plotting session."
+  },
+  {
+    "id": "hero_015",
+    "title": "Shrink-Ray Mishap at the Dog Park",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., oversized, glittery, squeaky" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., lawn sprinkler, frisbee" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., pew-pew, boing, zip" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., corgi, goose, pug" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 3, 99" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., pinecone, tennis ball" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., sprinted, tumbled" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., dandelions, shoelaces" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., terrified, thrilled" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., biscuit crumb, grape" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., wildly, bravely" }
+    ],
+    "template": "The Tiny Terror intended to shrink the entire courthouse bell tower, yet tripped over an impossibly {adj_1} garden hose while aiming behind the bushes. One stray bounce off a chrome {object_1} fired the violet beam straight sideways with a cheerful {sound_1}—hitting Mighty Comet instead.\n\nIn a swirl of sparkles, our proud defender shrank down beside an unsuspecting neighborhood {animal_1} until standing barely {number_1} inches tall. Suddenly, every blade of grass looked like a redwood forest, and one forgotten {noun_1} loomed larger than a city bus.\n\nThinking fast, Mighty Comet {verb_past_1} through a jungle of towering {plural_noun_1} while dodging enthusiastic wet sniffs that left everyone thoroughly {emotion_1}. Using half a dropped {food_1} as a distracting decoy, the hero leaped onto the villain's bootlace, flipped the ray's toggle switch {adverb_1}, and popped back to full height just in time to catch the flying tennis ball."
+  },
+  {
+    "id": "hero_016",
+    "title": "Professor Awkward's First Bank Heist",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., polka-dot tie, trench coat" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., courteous, tangled, velvet" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., umbrella, gold trophy" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., lemon tart, peanut butter" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., pens, lollipops" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., complimented, straightened" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., apologetically, swiftly" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 4, 28" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Pardon me, Zoinks" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., flattered, stunned" }
+    ],
+    "template": "Dressed in a sharp {clothing_1} and a mask knitted to look oddly {adj_1}, Professor Awkward stepped inside First National Bank determined to steal the ceremonial ruby {object_1}. Unfortunately, years of impeccable manners completely derailed the criminal timeline before reaching the vault.\n\nFirst, the villain held the revolving door for a toddler carrying a box of {food_1} and paused to organize the lobby's cup of free {plural_noun_1} by ink color. Approaching the velvet rope, Professor Awkward warmly {verb_past_1} the security guard's mustache, dusted off the potted palm, and stepped {adverb_1} over the wet-floor sign.\n\nAfter spending {number_1} minutes helping the teller unjam the receipt printer, the mastermind gasped, \"{exclamation_1}!\" and realized the alarm clock back home was ringing for choir practice. The guard waved goodbye looking genuinely {emotion_1}, handed over a complimentary mint, and left a glowing review on the neighborhood board."
+  },
+  {
+    "id": "hero_017",
+    "title": "League of Backup Heroes Potluck",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Jupiter, the convention center" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., questionable, tangy, glowing" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., taco dip, potato salad" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Yoda, Dolly Parton" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., tortilla chips, spoons" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., capybara, flamingo" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., flexing, humming" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., ginger ale, salsa" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 19, 3" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., competitive, sleepy" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., splat, ding, crash" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., ladle, shield" }
+    ],
+    "template": "Whenever the A-List defenders flew off to save {place_1}, the watchtower fell squarely to the Backup Squad—a cheerful crew whose greatest battles involved fixing the coffee maker. Rather than wait silently by the radar screen, someone suggested a potluck, resulting in a folding table covered with deeply {adj_1} appetizers and a bubbling crockpot of {food_1}.\n\nChairing the tasting panel was Honorary Member {celeb_1}, who inspected the mountain of crisp {plural_noun_1} wearing a golden paper crown. Beside the punch bowl sat Bounce Boy's rescue {animal_1}, happily {verb_ing_1} while eyeing a pitcher of fizzy {liquid_1} chilling under a laser shield.\n\nWithin {number_1} minutes, friendly compliments turned intensely {emotion_1} as two speedsters raced to slice the last brownie simultaneously. A stray elbow knocked the dip tower sideways with a dramatic {sound_1}, prompting Captain Shield-Polish to slide across the tiles wielding a gleaming {object_1} to catch the guacamole mid-air.\n\nNot a single drop touched the control console. When the famous heroes returned at midnight expecting chaos, they smelled fresh garlic bread, saw the sparkling floors, and politely asked to join the Backup Squad next Friday."
+  },
+  {
+    "id": "hero_018",
+    "title": "The Villain's Jury Duty Dilemma",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., 408, 72" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., cardigan, striped scarf" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., harmless, itchy, dramatic" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., florist, dentist" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., briefcase, thermos" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., blueprints, crossword puzzles" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., giggle, confess, sneeze" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., vending-machine pretzels, salad" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., restless, honorable" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., nervously, diligently" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Objection, Gosh" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Shark Lagoon, Omaha" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., stapler, parking pass" }
+    ],
+    "template": "Receiving Summons Number {number_1} put Professor Chaos in an unexpected bind: ignore civic duty and risk a fine, or attend municipal court wearing a sensible gray {clothing_1}. Determined to prove a mastermind respected local paperwork, the villain flattened their wild hair with water until looking thoroughly {adj_1} and sat beside a smiling {job_1} in Waiting Room B.\n\nInside one scuffed leather {object_1} sat six folded {plural_noun_1} disguised carefully inside yesterday's newspaper. During the welcome video, Professor Chaos fought hard not to {verb_base_1} every time the narrator mentioned teamwork, munching quietly on salty {food_1} while jurors debated the broken thermostat.\n\nBy afternoon, feeling surprisingly {emotion_1}, our villain raised a hand {adverb_1} during roll call and nearly shouted \"{exclamation_1}!\" when asked for a residential street name. Instead of blurting out the hollowed-out skull island off {place_1}, they muttered their cousin's condo zip code and accepted a stamped pink {noun_1}.\n\nSurprisingly, the clerk thanked Professor Chaos for such tidy handwriting and dismissed the group early. Feeling oddly proud, the mastermind skipped the afternoon bank caper and went straight home to frame the civic service receipt."
+  },
+  {
+    "id": "hero_019",
+    "title": "Flying Lesson With a Nervous Mentor",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., 12, 3" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., wobbly, heroic, breezy" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., Canada goose, squirrel" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., bike helmet, mittens" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., sideways, gracefully" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., windmilling, screaming" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., weathervane, clothesline" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., rustle, boop, thud" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Arms in, Watch out" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., marshmallow, pancake" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., dizzy, fearless" }
+    ],
+    "template": "Hovering {number_1} feet above the backyard trampoline sounded thrilling until I realized my mentor Skyward was terrified of heights below cloud level. Wearing oversized aviator goggles that sat noticeably {adj_1}, they squinted nervously at one circling {animal_1} before buckling my spare {clothing_1} under my chin.\n\n\"Point your chin forward, never backward,\" Skyward instructed as I drifted {adverb_1} past the birch branches while frantically {verb_ing_1} both elbows like loose propellers. Before I mastered braking, a sudden gust nudged my sneakers gently against the neighbor's copper {object_1} with a soft metallic {sound_1}.\n\n\"{exclamation_1}!\" yelled Skyward, tossing up a rescue net shaped like a giant fluffy {food_1} just in case. Feeling slightly {emotion_1} yet grinning from ear to ear, I angled my palms downward, eased gracefully toward the lawn, and landed upright without crushing a single tulip."
+  },
+  {
+    "id": "hero_020",
+    "title": "The Great Cape-Tangle Championship",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., 7, 15" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., glittering, frantic, braided" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., revolving doors, umbrellas" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., golden croissant, hubcap" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., rip, sproing, whoosh" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Captain Hook, Beyoncé" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., somersaulting, bouncing" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., cinnamon rolls, spaghetti" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., poodle, raccoon" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., hopelessly, briskly" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., ankle, elbow" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., scarf, sparkly boot" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Untie me, Good gravy" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., berry syrup, lemonade" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., mortified, ecstatic" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., Boy Scout leader, baker" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., untangle, celebrate" }
+    ],
+    "template": "It began as one tidy midday pursuit, yet somehow {number_1} rival defenders converged on Maple Plaza wearing capes so long and dangerously {adj_1} that traffic ground to a halt. Sprinting right through the hotel's spinning {plural_noun_1} was Slippery Sam, clutching the stolen diamond-crusted {object_1} while shouting cheerful taunts behind a cloud of confetti.\n\nWhen three heroes vaulted toward the awning simultaneously, silk met velvet with a thunderous {sound_1}. Watching from a street bench, {celeb_1} dropped a shopping bag as the costumed trio kept {verb_ing_1} into a pyramid right above a pastry cart stacked with fresh {food_1}. A startled neighborhood {animal_1} dashed underneath the fringe, looping two crimson sashes {adverb_1} around Captain Breeze's left {body_part_1} and snagging one neon {clothing_1} onto the flagpole latch.\n\n\"{exclamation_1}!\" echoed from deep inside the human fabric knot as the bakery umbrella tilted, showering everybody gently in sweet {liquid_1}. Stranded shoulder-to-shoulder in a swirling rainbow bundle, the heroes felt deeply {emotion_1} while Slippery Sam politely stopped two paces away just to take a panoramic souvenir photo.\n\nFortunately, the plaza's sharpest knot-tying expert—a retired {job_1} sipping iced tea—stepped forward with reading glasses and patient fingers. It took twenty calm minutes to {verb_base_1} every clasp, match every mask to its owner, and recover the missing trophy from inside the tallest helmet.\n\nThat evening, the Mayor officially unveiled Downtown's brand-new ordinance: velvet capes shorter than elbow length only, effective immediately, with emergency velcro snaps strongly encouraged."
+  },
+  {
+    "id": "hero_021",
+    "title": "Doctor Snooze's Monday Morning Takeover",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., lukewarm, drowsy, dramatic" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., chamomile tea, decaf sludge" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., alarm clocks, staplers" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 14, 200" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., office chair, pillow" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., downtown, the library" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., yawn, ding, click" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., accountant, mayor" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., drifting, blinking" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., blueberry scone, oatmeal" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., plaid bathrobe, slippers" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., mellow, panicked" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., sluggishly, bravely" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Five more minutes, Awake" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., brewed, vaulted" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., kazoo, espresso machine" }
+    ],
+    "template": "Nobody took Doctor Snooze seriously until Monday dawned eerily gray and suspiciously {adj_1}. Overnight, the villain had replaced every city espresso supply with gentle {liquid_1}, jammed all office {plural_noun_1}, and reset crosswalk timers across {number_1} intersections to play soothing harp music instead of chirping.\n\nPerched high atop the skyscraper inside a motorized velvet {object_1}, Doctor Snooze broadcast a drowsy manifesto across {place_1}. Each elevator paused on every single floor with a velvety {sound_1}, causing even the city's sharpest {job_1} to nod calmly over their inbox. Commuters staggered past bus stops slowly {verb_ing_1} while holding half-eaten bites of toasted {food_1} that smelled faintly of lavender.\n\nSensing danger, Vanguard hurried down the avenue wearing fleece armor over a cozy {clothing_1}, fighting off waves of yawning citizens who seemed blissfully {emotion_1}. Climbing the lobby stairwell {adverb_1} because the escalators had slowed to snail pace, our hero burst onto the roof shouting \"{exclamation_1}!\" before pulling the fuzzy extension cord free from the antenna.\n\nTo snap the skyline awake, Vanguard quickly {verb_past_1} a marching band onto the balcony blasting bright fanfare through one shiny golden {noun_1}. Windows flew open, office blinds rattled upright, and coffee mugs refilled with unmistakable enthusiasm.\n\nDoctor Snooze surrendered peacefully wrapped inside a weighted blanket, accepting only one condition for going quietly: guaranteed fifteen-minute afternoon power naps inside the minimum-security reading lounge."
+  },
+  {
+    "id": "hero_022",
+    "title": "The Annual Superhero Tax Audit",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., beige, intimidating, tidy" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., auditor, librarian" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., calculator, clipboard" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 42, 18,000" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., smoke pellets, shiny boots" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., velvet cape, visor" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., energy tacos, jellybeans" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., tap-tap, gulp, squeak" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., adjusted, coughed" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., cold brew, pickle juice" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., the harbor, Mars" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., sweaty, bewildered" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., skyscraper, satellite dish" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., politely, frantically" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Deductible, Oh boy" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., forehead, shoulder" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., explain, vanish" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., raccoon, alpaca" }
+    ],
+    "template": "Facing an armored robot never rattled Blaze Guardian, yet sitting across a desk painted hopelessly {adj_1} made the hero clutch their mask strap twice as tight. Across the paper stacks sat Ms. Ledger, the revenue agency's calmest {job_1}, clicking one massive steel-gray {object_1} with terrifying accuracy.\n\n\"Let's review Schedule C,\" she murmured, sliding forward {number_1} crumpled hardware receipts for bulk {plural_noun_1} and dry-cleaning claims covering one scorched {clothing_1}. Blaze cleared their throat nervously when Ms. Ledger highlighted a suspicious catering invoice for midnight watchtower {food_1} totaling more than a compact sedan.\n\nThe fluorescent lamp hummed overhead alongside the steady {sound_1} of her red pencil checking every line item. Slowly, Blaze {verb_past_1} their gloves and took a tiny sip of lukewarm {liquid_1} from a paper cup shaped like a rocket ship. \"And this towing fee out near {place_1}?\" she asked gently, watching our hero look visibly {emotion_1} beneath the reflective visor.\n\nNext came Depreciation: one slightly dented sky-cycle, a broken rooftop {noun_1}, and three dozen emergency skylights shattered during dramatic landings. Blaze spoke {adverb_1}, gesturing at newspaper clippings until Ms. Ledger paused, tapped the desk once, and murmured, \"{exclamation_1}!\"—actually finding an extra charitable credit nobody had remembered to claim.\n\nWiping one grateful drop from their sweating {body_part_1}, Blaze listened carefully while promising never to {verb_base_1} past April fifteenth again. They left with a tidy new folder, a yellow sticky note reminding them to catalog every rescue, and one mild penalty because claiming a stray rooftop {animal_1} as a security consultant still required signed documentation.\n\nNow headquarters runs QuickBooks before sunset every Friday, right after checking the weather radar."
+  },
+  {
+    "id": "hero_023",
+    "title": "Doom-Con: The Villain Trade Show",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Cleveland, the airport hotel" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., flickering, extravagant, beige" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., lanyards, trapdoors" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., lava lamp, freeze ray" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 400, 17" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., mini quiches, pretzels" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., whoosh, bwaha, clank" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., dentist, pitchman" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., cackling, demonstrating" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., shoulder pads, loafers" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., shark, parrot" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., impressed, dizzy" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., lime punch, smoke juice" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Count Dracula, Elvis" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., enthusiastically, cautiously" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., What a bargain, Oops" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., bumper sticker, tote bag" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., snagged, applauded" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., vocal cords, knee" }
+    ],
+    "template": "Once every autumn, supervillains checked their lasers at the door of Ballroom C in {place_1} for Doom-Con, the industry's premier gadget expo. Under chandeliers glowing slightly {adj_1}, attendees swapped shiny embossed {plural_noun_1}, collected free stress balls, and leaned anxiously over booths displaying the season's flashiest handheld {object_1}.\n\nBooth {number_1} drew the largest crowd beside the lukewarm platter of complimentary {food_1}, where salesmen demonstrated a whisper-quiet smoke bomb that popped with a polite {sound_1}. Nearby, a retired {job_1} hosted the standing-room-only workshop on posture while {verb_ing_1} without straining the neck, wearing sensible orthopedic {clothing_1} under a dramatic silver collar.\n\nChaos struck briefly near Aisle Four when a miniature inflatable {animal_1} bounced loose from the shark-tank display, sending three masterminds diving over plastic potted ferns. Even rival inventors looked genuinely {emotion_1} as a velvet curtain swept sideways, splashing bright green {liquid_1} onto keynote speaker {celeb_1}'s freshly pressed cufflinks.\n\nInstead of panicking, the crowd clapped {adverb_1} and cheered \"{exclamation_1}!\" when the trapdoor vendor offered twenty percent off floor models plus a commemorative canvas {noun_1}. Smiling politely, Baron Sparkle {verb_past_1} three free pens, signed up for the dry-cleaner raffle, and stretched out aching {body_part_1} along the buffet bench.\n\nBy Sunday afternoon, everyone packed brochures neatly into rolling suitcases and exchanged friendly handshakes at the shuttle curb.\n\nAfter all, plotting against humanity feels much less lonely when you leave with fresh coupons and reliable evil-laughter ergonomics tips."
+  },
+  {
+    "id": "hero_024",
+    "title": "The Sidekick Union Talent Show",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., glittering, rusty, dramatic" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., the community center, Mars" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 19, 3" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., traffic cones, shields" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., juggling, tap-dancing" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., popcorn, nacho cheese" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., bow tie, shiny vest" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., drumroll, honk, clang" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., thrilled, bashful" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., kazoo, spotlight" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., passionately, sideways" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., parrot, terrier" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Bravo, Encore" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., tossed, bowed" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., trophy, waffle maker" }
+    ],
+    "template": "Tired of always holding the flashlight in the shadows, the Sidekick Union rented out the velvet curtain stage that looked delightfully {adj_1} at {place_1}. Almost {number_1} main-event heroes sat quietly in the back row clutching programs, ready for once to watch their loyal partners command the spotlight.\n\nAct One opened with Dynamic Duo alumni effortlessly balancing flashing {plural_noun_1} while {verb_ing_1} across a confetti trail that smelled faintly like buttered {food_1}. Act Two featured Junior Bolt wearing a sparkling {clothing_1}, reciting dramatic weather forecasts punctuated by one sharp {sound_1} from the backstage cymbals.\n\nThe crowd leaned forward looking truly {emotion_1} during the finale: an operatic duet accompanied solely by one shiny brass {object_1} played {adverb_1} by an energetic rescue {animal_1}. When the final note echoed smoothly toward the balcony rafters, mentors jumped up roaring \"{exclamation_1}!\" until the cardboard moon backdrop swayed in the breeze.\n\nGrinning ear to ear, the host {verb_past_1} the glittering plastic {noun_1} into the middle of the stage so every assistant could grab a handle for the group picture. For one unforgettable Friday night, nobody asked them to fetch spare batteries or double-check the getaway car."
+  },
+  {
+    "id": "hero_025",
+    "title": "Rescue at the County Fair Pie Tent",
+    "category": "Superheroes & Villains",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., flaky, supersonic, colossal" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., blueberry pie, chili" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., the grandstand, Iowa" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., frosting cannon, leaf blower" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., whipped cream, syrup" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., sploosh, kaboom, zip" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 50, 300" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., blue ribbons, corn dogs" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Gordon Ramsay, Scooby-Doo" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., prize pig, alpaca" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., hovering, galloping" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., apron, cowboy boots" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., heroically, frantically" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., stunned, ecstatic" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Save the crust, Yikes" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., nose, right hand" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., catch, taste, cheer" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., head judge, rodeo clown" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., slid, applauded" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., ladle, trampoline" }
+    ],
+    "template": "Every summer ended peacefully at the Tri-County Fair until two rival villains crashed the grand finale chasing one impossibly {adj_1} champion {food_1}. Sunlight bounced off the Ferris wheel beyond {place_1} while Professor Flambé wheeled out a freshly painted {object_1} rigged to blast floating clouds of airy {liquid_1} directly over the judges' platform.\n\nThe instant the nozzle sputtered awake with a glorious {sound_1}, anti-gravity bubbles lifted the prize tin {number_1} feet straight into the warm breeze. Bystanders scrambled past tables piled high with {plural_noun_1}, knocking over celebrity guest {celeb_1}'s lemonade while a very curious {animal_1} trotted beneath the tent flap looking right up at the spinning crust.\n\nSpringing into action simultaneously, three local defenders began {verb_ing_1} past the string lights, dodging sugar clouds and straightening one flapping canvas {clothing_1}. Moving {adverb_1} along the wooden flagpole, Captain Breeze looped a clothesline across the rafters while fairgoers watched utterly {emotion_1} beneath the banners.\n\n\"{exclamation_1}!\" yelled the crowd as Professor Flambé accidentally backed into a giant tray of meringues, coating the villain's entire {body_part_1} in toasted peaks. Seeing one chance to {verb_base_1} the runaway dessert before sunset, the tent's quick-thinking {job_1} dashed underneath alongside two reformed henchmen.\n\nAll four allies {verb_past_1} together beneath the glowing carousel sign holding one stretched-out bouncy {noun_1} like an oversized trampoline. The glittering tin landed squarely in the center without dropping a single berry.\n\nBy twilight, heroes, villains, and judges sat side-by-side sharing paper plates on the bleachers. Nobody agreed on who had technically won the trophy, yet every single contestant voted unanimously to save a double slice for next year's rematch."
+  }
+]

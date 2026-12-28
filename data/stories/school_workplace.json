@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "work_001",
+    "title": "The Meeting That Should Have Been a Nap",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 47, 300, 12"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., caffeinated, wobbly, dramatic"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., snack director, kazoo coach"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., capybara, llama, seagull"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., rubber chicken, soup ladle"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., juggling, yodeling, moonwalking"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Great gravy!, Yikes!"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., soggy waffle, jalapeño bagel"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., HONK, SPLAT, BOING"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., sparkly, suspicious, sleepy"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., paperclips, garden gnomes"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., confusion, triumph, dread"
+      }
+    ],
+    "template": "It began as a routine Tuesday video call scheduled for {number_1} minutes, which everyone knew meant nobody would escape before sunset. Half the team looked {adj_1}, clutching mugs large enough to bathe a poodle. Right on cue, our {job_1} leaned toward the webcam to share quarterly updates—except a glitchy background filter turned their head into a glowing {animal_1} wearing sunglasses.\n\nInstead of pausing to fix it, they kept talking with total confidence while waving a wooden {object_1} at invisible graphs. In the corner tile, three coworkers forgot their microphones were live and started {verb_ing_1} while debating whether cereal counted as soup. Suddenly, someone shouted, \"{exclamation_1} My screen is frozen on a close-up of my {food_1}!\" before slamming their laptop shut with a booming {sound_1}.\n\nBy the time the chat window filled with frantic apology emojis, our presenter had accidentally switched to a wildly {adj_2} voice modulator that sounded like a tiny robot inside a tin can. The call ended early with zero action items, seventeen new spreadsheets about {plural_noun_1}, and a wave of pure {emotion_1}.\n\nStill, the follow-up email praised our \"dynamic synergy\" and promised to do it all again on Thursday. Every single camera mysteriously stayed off for the rest of the month."
+  },
+  {
+    "id": "work_002",
+    "title": "Baking Soda Volcano, Maximum Regret",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., ambitious, lumpy, glittery"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., laundry basket, waffle iron"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., pickle juice, maple syrup"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 14, 90, 6"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., mashed potatoes, blueberry jam"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., KABOOM, FWOOSH, SPROING"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., eyebrows, left elbow, chin"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Shrek, Oprah, SpongeBob"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., sprinted, kartwheeled, slid"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., sequined vest, bathrobe"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., sticky, heroic, bewildered"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., the trophy case, the bleachers"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., trombone, toaster, pine cone"
+      }
+    ],
+    "template": "The middle school science fair always starts calmly, right up until someone unveils a slightly too {adj_1} volcano. My partner and I spent two weekends building our mountain out of papier-mâché and an upside-down {object_1}. Because plain vinegar seemed boring, we secretly substituted three liters of {liquid_1} and {number_1} generous scoops of {food_1}.\n\nWhen the judges stepped up with clipboards, my partner tipped the cup inside the crater. For two silent seconds, nothing happened. Then the tabletop rumbled and erupted with a deafening {sound_1}, shooting lavender foam straight onto the principal's {body_part_1}. The blast knocked over a cardboard cutout of {celeb_1} that the astronomy club was weirdly proud of.\n\nChaos spread faster than gossip in the hallway. The head judge {verb_past_1} behind the refreshment table, sacrificing a spotless {clothing_1} to shield the lemon bars. Meanwhile, our eruption kept fizzing like one {adj_2} bubble bath until someone aimed a fire extinguisher toward {place_1}.\n\nWe did not win first place in chemistry, mostly because the gymnasium smelled like breakfast until June. However, they did invent a brand-new trophy for \"Most Memorable Cleanup\"—and glued a tiny golden {noun_1} right on top."
+  },
+  {
+    "id": "work_003",
+    "title": "Potluck Wars in the Breakroom",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., intense, festive, chaotic"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., mystery chili, tuna Jell-O"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., kazoo, traffic cone, spatula"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., stealthily, proudly, dramatically"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., ranch dressing, ginger ale"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., assistant regional temp, IT wizard"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., jealousy, horror, bliss"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., GASP, CLATTER, ZING"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., sticky notes, croutons, mittens"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., whispering, pacing, saluting"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Sweet biscuits!, Hold everything!"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., legendary, lukewarm, crunchy"
+      }
+    ],
+    "template": "Nobody admits how {adj_1} the annual office potluck gets until someone claims the good outlet next to the toaster. At precisely eleven o'clock, an unlabeled slow cooker appeared beside the napkins, bubbling with {food_1} and topped with a decorative {noun_1} made from foil. Everyone circled the table {adverb_1}, pretending to check the microwave clock while sizing up the competition.\n\nThings escalated when accounting brought a glowing punch bowl filled with sparkling {liquid_1}. Not to be outdone, our newest {job_1} unveiled a seven-layer dip that radiated pure {emotion_1}. With one sharp {sound_1}, the folding table sagged in the middle and sent plastic forks skittering across the linoleum.\n\nWithin twenty minutes, passive-aggressive {plural_noun_1} began appearing on every serving platter: \"NO DOUBLE-DIPPING,\" \"WHO TOOK MY LADLE,\" and \"ALLERGIC TO COWARDS.\" Two managers from opposite floors spent lunch {verb_ing_1} over the last brownie corner like pirates guarding treasure. Someone finally stood on a rolling chair and yelled, \"{exclamation_1} It is literally just snacks!\"\n\nBy three o'clock, all that remained were crumbs, two mystery lids, and one slightly {adj_2} celery stick. Naturally, the sign-up sheet for next year's potluck already has four people signed up to bring \"cups.\""
+  },
+  {
+    "id": "work_004",
+    "title": "The Substitute Teacher Who Lost the Attendance Sheet",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., wizard cloak, snowsuit, tutu"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., booming, breezy, confused"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., pelican, hamster, yak"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., bowling pin, baguette, umbrella"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 7, 42, 108"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., yodel, salivate, march"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., nacho cheese, broccoli"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., BONK, WHOOSH, TADA"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., rulers, rubber ducks, maps"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Batman, Taylor Swift, Kermit"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., delight, disbelief, panic"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., applauded, fainted, giggled"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., unforgettable, chaotic, brilliant"
+      }
+    ],
+    "template": "The moment our substitute teacher drifted into fourth-period history wearing a velvet {clothing_1}, we knew the textbook stood no chance. They announced in one wildly {adj_1} voice that their pet {animal_1} had eaten the attendance sheet, so from now on everyone would be called by seat number. Then they tapped the chalkboard twice with a giant {object_1} and began teaching completely backwards.\n\nInstead of silently reading chapter {number_1}, we were ordered to {verb_base_1} every time someone said the word \"empire.\" Ancient trade routes were demonstrated using cafeteria napkins and packets of {food_1}. Whenever a student asked a genuine question, the substitute tossed a foam ball against the clock with a loud {sound_1} and declared, \"Excellent curiosity—zero points for sitting still!\"\n\nBy the middle of the hour, every desk was stacked with rolled-up {plural_noun_1} forming an improvised fortress. One brave classmate claimed {celeb_1} had invented the telegraph using tin cans and pure willpower. Rather than correcting them, the substitute nodded with trembling {emotion_1} and wrote \"BONUS FACT\" in huge cursive letters across the entire whiteboard.\n\nWhen the bell finally rang, the whole hallway {verb_past_1} as we marched out in single file. Nobody actually learned when the Renaissance happened, yet somehow we all agreed it was the most {adj_2} Tuesday of the semester."
+  },
+  {
+    "id": "work_005",
+    "title": "Turf War at the Supply Closet",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., velvet stapler, neon calculator"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., ruthless, shiny, territorial"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., spreadsheet baron, photocopy intern"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., suspiciously, gracefully, loudly"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., binders, highlighters, erasers"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., tiptoeing, crawling, skateboarding"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., stale pretzel, garlic knot"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., CLICK, SQUEAK, SLAM"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Caught ya!, Hands off!"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., betrayal, smugness, shock"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 55, 212, 9"
+      }
+    ],
+    "template": "Peace on the fourth floor lasted until someone vanished with the only heavy-duty {object_1} in the building. Two longtime cubicle rivals—each convinced they deserved this {adj_1} heirloom—immediately locked eyes across the potted ferns. One was our senior {job_1}, famous for labeling their own thumbtacks, while the other kept spare pens taped under the desk {adverb_1}.\n\nBefore noon, the supply closet resembled a tiny medieval castle fortified with towering boxes of {plural_noun_1}. Security footage later showed both suspects {verb_ing_1} past the water cooler disguised behind rolling mail carts. Someone even planted a decoy wrapped inside a brown paper bag next to a half-eaten {food_1} to lure the enemy into the open.\n\nThe showdown happened beside the laminator. One hand reached for the shelf, a drawer jammed with a sharp {sound_1}, and both rivals shouted, \"{exclamation_1}\" at the exact same millisecond. The office manager walked by, blinked in slow {emotion_1}, and quietly confiscated the prize for the front reception desk.\n\nToday, the floor has entered a fragile truce overseen by {number_1} color-coded checkout logs. Still, everybody locks their drawer before going to the bathroom—just in case."
+  },
+  {
+    "id": "work_006",
+    "title": "Locker 214 Has Its Own Ecosystem",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 19, 88, 300"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., stubborn, mossy, mysterious"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., CRUNCH, CREAK, FWOMP"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., wool sock, rain poncho"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., fossilized taco, cheddar cracker"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., raccoon, gecko, pigeon"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., permission slips, guitar picks"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., grape soda, shampoo"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., gasped, leaped, tripped"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., fearless, dizzy, horrified"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., snow shovel, megaphone"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., the nurse's office, outer space"
+      }
+    ],
+    "template": "Nobody had opened locker 214 in {number_1} weeks, and its dial felt suspiciously {adj_1} when I spun the combination. I tugged the metal handle three times until it finally surrendered with a theatrical {sound_1}. Immediately, an avalanche tumbled into the hallway: one soggy {clothing_1}, a math textbook shaped like a banana, and something that used to be some {food_1} back in October.\n\nThree eighth-graders froze mid-step to admire the mini-jungle living on the top shelf. Honestly, I half expected a tiny {animal_1} wearing tiny goggles to poke its nose out and charge me rent. Buried beneath four crumpled {plural_noun_1}, I discovered a mystery thermos slowly leaking lukewarm {liquid_1} directly onto my lost library card.\n\nThe vice principal turned the corner, stared straight into the abyss, and {verb_past_1} loudly enough to rattle the trophy glass. Rather than handing out detention, this {adj_2} educator marched away and returned carrying a yellow {object_1} and heavy rubber gloves. \"Before Friday,\" they sighed, \"this locker gets scrubbed clean—or donated directly to {place_1}.\""
+  },
+  {
+    "id": "work_007",
+    "title": "Sixty-Four Slides of Pure Panic",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., waffle strategist, junior analyst"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., neon, crooked, confident"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 64, 140, 29"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., banana, TV remote, bicycle bell"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., blinking, spinning, weeping"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Godzilla, Gordon Ramsay, Yoda"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., pickles, tambourines, clouds"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., frantically, cheerfully, boldly"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., BEEP, WHOOPS, KABANG"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pepperoni pizza, fruit salad"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., awe, confusion, giggles"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., majestic, sideways, questionable"
+      }
+    ],
+    "template": "The quarterly presentation was supposed to be a sleek triumph for our nervous {job_1}. Instead, the projector flickered to life in dazzling {adj_1} font, revealing slide one of {number_1} titled \"TBD—FIX LATER.\" My hand gripped the wireless clicker like a lifesaving {object_1}, and the laser pointer immediately began {verb_ing_1} across the conference room ceiling.\n\nWhen I clicked forward, the pie chart had somehow been replaced by a stretched photograph of {celeb_1} judging a baking contest. Every bullet point was now written in wavy rainbow letters mentioning {plural_noun_1} for no clear reason. Sweating gently, I pressed the back button {adverb_1}, which triggered a deafening star-wipe transition accompanied by a jaunty {sound_1}.\n\nHalf the executives squinted at a bar graph shaped like a slice of {food_1}, nodding politely because nobody wanted to admit they were lost. I improvised wildly, inventing three brand-new buzzwords while my team watched in silent {emotion_1}. On the final slide—just a giant thumbs-up spinning sideways—someone actually started slow-clapping.\n\nAfterward, the CEO shook my hand and called the deck \"bravely {adj_2}.\" I thanked them, sprinted back to my desk, and swore never to trust an auto-save draft five minutes before showtime again."
+  },
+  {
+    "id": "work_008",
+    "title": "Bus Route 42 Takes the Scenic Detour",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., bumpy, sparkly, foggy"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., ostrich, goose, badger"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Hold your hats!, Jeepers!"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., a pancake factory, the zoo parking lot"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 16, 400, 3"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., HONK, RATTLE, VROOM"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., garden hoses, trumpets, tacos"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., cheering, knitting, juggling"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cinnamon roll, carrot stick"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., giant inflatable flamingo, mop"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., victorious, breathless, baffled"
+      }
+    ],
+    "template": "Morning bus rides are usually a sleepy blur of foggy windows and {adj_1} backpacks. Not today. Two blocks past Oak Street, a stubborn {animal_1} strutted directly into the crosswalk and refused to budge. Our veteran driver adjusted their mirror, chuckled, and declared, \"{exclamation_1} Looks like Route 42 is going off-script.\"\n\nOne improvised left turn later, we were cruising slowly past {place_1} while {number_1} confused joggers waved at our yellow bumper. The engine gave a heroic {sound_1} as we squeezed past a parade float loaded with cardboard {plural_noun_1}. In the back rows, half the students forgot all about their homework and started {verb_ing_1} like tourists on a sightseeing cruise.\n\nOur driver even paused briefly outside a roadside stand where a friendly baker tossed a warm {food_1} toward the front door—mostly landing beside a stray {object_1} rolled up on the steps. By the time we finally looped back toward the school flagpole, every kid on board felt wildly {adj_2}.\n\nWe arrived twelve minutes late with zero tardy slips and one legendary excuse. The principal simply stared at the map, rubbed their forehead, and asked if the detour ran on Fridays too."
+  },
+  {
+    "id": "work_009",
+    "title": "Reply All Apocalypse",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., exhausted, fearless, clumsy"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., tuna melt, mango smoothie"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 850, 1200, 47"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., PING, DING, BOOP"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., confessed, panicked, bragged"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., staplers, houseplants, muffins"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Unsubscribe!, Stop replying!"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., morale captain, night janitor"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., disco ball, frying pan"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, immediately, wildly"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., dachshund, sloth, ferret"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., exhaustion, unity, hilarity"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., glorious, cursed, polite"
+      }
+    ],
+    "template": "All it took was one {adj_1} intern trying to locate a missing lunchbox containing a homemade {food_1}. Instead of messaging their team of four, their thumb hit \"Reply All\" and beamed the question to all {number_1} employees across five time zones. Within ninety seconds, every computer in the building chimed with a relentless chorus of {sound_1}.\n\nNaturally, people tried to help—and made everything ten times worse. A vice president {verb_past_1} that they also lost two decorative {plural_noun_1} back in April. Twelve different people immediately fired back shouting, \"{exclamation_1}\" while completely missing the irony of replying to everybody to beg everybody to stop replying.\n\nBy ten-fifteen, the thread had transformed into a digital town square. Our cheerful {job_1} attached a blurry photo of a forgotten {object_1} in the stairwell just to keep momentum alive. Someone from engineering {adverb_1} added a GIF of a dancing {animal_1} wearing a tiny tie, which instantly generated four hundred heart reactions.\n\nAt noon, the IT department finally pulled the emergency brake with a wave of stunned {emotion_1} sweeping the lobby. The original lunchbox never turned up, though the company handbook gained one {adj_2} new rule: think twice before clicking send before coffee."
+  },
+  {
+    "id": "work_010",
+    "title": "P.E. Class: Dodgeball Diplomacy",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., theatrical, squeaky, fearless"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., neon headband, trench coat"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., cafeteria trays, pool noodles"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., WHISTLE, THWACK, ZOINK"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., waddle, twirl, zigzag"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., left knee, nose, shoulder"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., flamingo, turtle, walrus"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Victory is squishy!, Incoming!"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 12, 300, 5"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., dabbing, marching, leaping"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., applesauce, garlic bread"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., dramatic, breathless, proud"
+      }
+    ],
+    "template": "Rainy days meant one thing in sixth grade: our wonderfully {adj_1} gym teacher invented brand-new rules nobody understood. Standing center court in a bright {clothing_1}, Coach dumped out a mesh bag packed with foam balls, orange cones, and twelve borrowed {plural_noun_1}. \"Welcome,\" Coach boomed right after a piercing {sound_1}, \"to Championship Galactic Dodgeball!\"\n\nThe rules sounded simple until you tried them. Every player had to {verb_base_1} across the center line without bending their knees. Getting tagged on your {body_part_1} didn't eliminate you—it meant hopping like a confused {animal_1} behind the bleachers until your captain shouted, \"{exclamation_1}\" at top volume.\n\nWithin {number_1} wild minutes, sneakers squeaked like startled seagulls and nobody remembered which team wore pennies. One kid scored a legendary rebound while {verb_ing_1} past the scoreboard, earning thunderous applause from the substitute watching from the stage. Coach rewarded the winning squad with shiny gold stickers smelling faintly of {food_1}.\n\nWhen the whistle blew, we collapsed onto the wooden floor feeling thoroughly {adj_2}. Somehow, every single person forgot we still had a pop quiz in algebra next period."
+  },
+  {
+    "id": "work_011",
+    "title": "The Printer Has Achieved Attitude",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 11, 45, 3"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., ancient, moody, humming"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., butter knife, tuning fork"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., GRIND, BEEP, KERCHUNK"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pancake, pickle slice"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., clouds, rubber boots, ducks"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., politely, desperately, gently"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Sherlock Holmes, Darth Vader"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., rage, defeat, awe"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., cheered, applauded, sighed"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., smudged, triumphant, warm"
+      }
+    ],
+    "template": "With only {number_1} minutes left before the client presentation, the hallway printer sensed fear and chose chaos. That {adj_1} beige box blinked a tiny amber light that simply read \"PC LOAD NOPE\"—a message no manual ever explained. I grabbed a stray {object_1} to gently nudge the tray, and the machine responded with a furious {sound_1} followed by total silence.\n\nA crowd of coworkers formed behind me like spectators watching someone defuse a giant {food_1}. On my third retry, the rollers finally roared to life and spat out forty-two pages covered entirely in tiny black-and-white {plural_noun_1}. Thinking fast, I tried whispering encouragement {adverb_1} into the paper slot, which earned a sympathetic nod from finance and a stern look from someone dressed weirdly like {celeb_1}.\n\nJust when pure {emotion_1} threatened to overtake the copy room, the drawer slid open all by itself. Out glided one spotless, perfectly collated packet—still warm to the touch. The entire hallway {verb_past_1} as I jogged toward the boardroom clutching those {adj_2} handouts like an Olympic torch."
+  },
+  {
+    "id": "work_012",
+    "title": "Cafeteria Mystery Menu Tuesday",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., glowing, jiggly, savory"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., lasagna, waffle fries"
+      },
+      {
+        "key": "food_2",
+        "label": "Food",
+        "hint": "e.g., pineapple, mashed turnips"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., lemonade, gravy"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., garden trowel, tennis racket"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., curiosity, bravery, suspicion"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., sniffed, poked, saluted"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., SQUISH, PLOP, DING"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 7, 100, 3"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Iron Man, Mary Poppins"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Surprisingly edible!, Whoa!"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., crunchy, heroic, questionable"
+      }
+    ],
+    "template": "The laminated menu board normally promised tacos or pizza squares, so everyone stopped dead in line when Tuesday read \"Chef's {adj_1} Surprise.\" Beneath the sneeze guard steamed a casserole combining layers of {food_1}, diced {food_2}, and a shimmering drizzle of warm {liquid_1}. One lunch monitor served towering scoops with a utensil that closely resembled one giant {object_1}.\n\nAt table six, five hungry friends stared down at their plastic trays with equal parts dread and {emotion_1}. Nobody wanted to go first. Finally, the boldest kid in the band {verb_past_1} the top crust twice, tapped it with a plastic fork, and heard a gentle {sound_1} echo across the bowl.\n\nWe counted down from {number_1} and lifted our spoons together like explorers dining with {celeb_1}. Silence stretched across the lunchroom for three dramatic seconds before eyes widened and somebody yelled, \"{exclamation_1} Wait—why is this actually delicious?\"\n\nBy sixth period, the legend of Tuesday's {adj_2} casserole had swept every hallway, and rumors claimed the secret ingredient was simply double butter. Nobody got seconds, mostly because the marching band cleared out the tray before fifth lunch even began."
+  },
+  {
+    "id": "work_013",
+    "title": "Team-Building Retreat Gone Slightly Sideways",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., a muddy pine forest, Lake Mosquito"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., synergy coach, clipboard captain"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., khaki jumpsuit, rain poncho"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., cheerful, slippery, intense"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., hula hoops, logs, marshmallows"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., wobbling, humming, ducking"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., squirrel, duck, moose"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., SPLASH, THUD, OOF"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., knees, hair, shoelaces"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., optimistically, sideways, quickly"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., trail mix, s'more"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Trust the process!, Timber!"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., muddy, bonded, exhausted"
+      }
+    ],
+    "template": "Human Resources swore the outdoor retreat at {place_1} would \"unlock our inner champions.\" Waiting by the parking lot stood an energetic {job_1} dressed in a spotless {clothing_1} and wielding a megaphone. \"No phones, no excuses, just {adj_1} teamwork!\" they cheered, handing our accounting team three giant {plural_noun_1} and a tangled rope.\n\nOur very first challenge required crossing an obstacle beam while {verb_ing_1} and naming three company values out loud. Everything held together smoothly until a curious {animal_1} raced right underneath the bridge carrying half a sandwich. Startled, marketing leaned left, sales leaned right, and four grown adults toppled into the soft creek bank with a glorious {sound_1}.\n\nMud coated everyone's {body_part_1}, yet somehow nobody stopped laughing long enough to complain. Even the coach climbed down {adverb_1} to rescue a floating bag of {food_1} while shouting, \"{exclamation_1}\" at nobody in particular.\n\nOn the bus ride back to civilization, we smelled faintly of pine needles and looked hilariously {adj_2}. Still, Monday morning felt noticeably friendlier—mostly because it is impossible to act intimidating after falling into a puddle together."
+  },
+  {
+    "id": "work_014",
+    "title": "Pop Quiz on the Wrong Textbook",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., confidence, smugness, calm"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 4, 17, 99"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., baffled, squeaky, shiny"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., photosynthesis, turnip, banjo"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., volcanoes, triangles, penguins"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., scribbled, invented, sketched"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Albert Einstein, Pikachu"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., compass, paper airplane"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., dramatically, neatly, bravely"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., SCRATCH, TICK, SIGH"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., creative, puzzled, generous"
+      }
+    ],
+    "template": "I marched into third period radiating pure {emotion_1}, having memorized every single diagram in chapter {number_1} the night before. Then the teacher dropped a crisp packet onto my desk titled \"Pop Quiz: World Geography.\" My brain went completely {adj_1}—because I had stayed up studying {noun_1} in the wrong blue binder.\n\nWith zero backup plan, I squinted at question one about famous mountain ranges and confidently wrote three paragraphs comparing them to {plural_noun_1}. For the short-answer essay, I boldly {verb_past_1} a neat chart citing {celeb_1} as a renowned river explorer. When the blank map looked suspiciously upside down, I drew a tiny {object_1} in the ocean labeled \"Here Be Homework.\"\n\nThe clock ticked loud enough to echo while my pencil raced {adverb_1} across the back page with a steady {sound_1}. Two days later, the graded quizzes came back face down. Scrawled beside a giant red half-point sat one comment from a remarkably {adj_2} teacher: \"Wrong planet, wrong century—five bonus points for pure storytelling.\""
+  },
+  {
+    "id": "work_015",
+    "title": "Bring Your Pet to Work Day",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., fluffy, fearless, optimistic"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., corgi, parrot, miniature goat"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., bowtie, sunglasses, rain boots"
+      },
+      {
+        "key": "animal_2",
+        "label": "Animal",
+        "hint": "e.g., iguana, tabby cat, ferret"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., blueberry muffin, croissant"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., SQUAWK, BORK, CRASH"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., galloping, sliding, sniffing"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., rubber duck, stress ball"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., lanyards, sticky notes, slippers"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., security chief, reception guru"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Drop the bagel!, Oh crumbs!"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., joy, pandemonium, giggles"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., productive, adorable, wild"
+      }
+    ],
+    "template": "The CEO signed off on \"Bring Your Pet to Work Day\" imagining quiet naps beneath desks. By nine o'clock, our lobby resembled a delightfully {adj_1} petting zoo. Finance brought a chubby {animal_1} wearing a tiny {clothing_1}, while design strolled off the elevator carrying a surprisingly calm {animal_2} draped across their shoulder.\n\nEverything stayed civil until someone uncovered the complimentary tray stacked with warm {food_1}. One loud {sound_1} echoed down the hallway, and suddenly three tail-wagging visitors started {verb_ing_1} around the glass conference room chasing a rogue {object_1}. Along the way, they snagged two rolling chairs, four potted ferns, and a basket of spare {plural_noun_1}.\n\nEven our normally stern {job_1} dropped their clipboard to yell, \"{exclamation_1}\" while giggling behind a potted palm. Ten minutes later, every furry coworker sat patiently in a circle accepting belly rubs during the morning stand-up meeting.\n\nZero spreadsheets were updated before lunchtime, yet morale skyrocketed in a wave of pure {emotion_1}. Naturally, everyone voted to make it a monthly tradition—right after installing one slightly more {adj_2} latch on the pastry cabinet."
+  },
+  {
+    "id": "work_016",
+    "title": "Show and Tell Escalated Quickly",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sparkling, quiet, ordinary"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., seashell, plastic dinosaur"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., tarantula, duckling, frog"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 2, 11, 50"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., ZIP, RIBBIT, BOING"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., crayons, mittens, marshmallows"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., ear, sneaker, elbow"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., leaped, scrambled, gasped"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., the coat rack, the globe"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Freeze right there!, Incredible!"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., pride, panic, wonder"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., legendary, tiny, bouncy"
+      }
+    ],
+    "template": "Friday morning circle always started peacefully with {adj_1} presentations like a shiny rock or a favorite {object_1}. Then Leo dragged a vibrating backpack to the front rug and grinned proudly. \"Meet Captain Whiskers,\" he announced, carefully explaining that his cousin's prize-winning {animal_1} only escaped about {number_1} times a year.\n\nWith one dramatic {sound_1}, the zipper opened—and Captain Whiskers vanished straight into a bin of colorful {plural_noun_1}. Half the class scrambled onto their chairs pointing at their own {body_part_1} just in case. Even the classroom hamster froze mid-wheel while our teacher {verb_past_1} deftly over the reading beanbag holding a plastic mixing bowl.\n\nAfter a brisk lap around {place_1}, Leo gently cupped the runaway guest and cheered, \"{exclamation_1}\" to thunderous applause. The teacher exhaled slowly with mixed relief and {emotion_1}, gently taping a brand-new sign to the cubbies before recess: \"Next Friday, please stick to photos of anything {adj_2} and alive.\""
+  },
+  {
+    "id": "work_017",
+    "title": "The Cubicle Thermostat Standoff",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 61, 82, 68"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., parka, knit scarf, fingerless gloves"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., arctic, tropical, sneaky"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., desk fans, fuzzy blankets"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., climate peacemaker, night guard"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., stealthily, furiously, dramatically"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., salad bowl, clear plastic box"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., CLICK, WHOOSH, BEEP"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., iced coffee, hot cocoa"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., truce, triumph, shivering"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., cozy, ridiculous, brisk"
+      }
+    ],
+    "template": "The hallway thermostat was locked at {number_1} degrees, which neatly split the office into two rival climates. Half the room typed in mittens and a heavy {clothing_1}, claiming the vents blew straight from some {adj_1} glacier. Meanwhile, the sunny window row ran six tiny {plural_noun_1} at full blast and behaved like they were camping in the desert.\n\nEvery afternoon, our unsuspecting {job_1} pretended to walk past for water while {adverb_1} nudging the dial three clicks in the opposite direction. Eventually, facilities installed a locked shield shaped like a giant {object_1}. The battle merely shifted underground—people began holding warm mugs right underneath the sensor until it chimed with a suspicious {sound_1}.\n\nRumors swirled that someone taped a cup of steaming {liquid_1} to the wall just before lunch. Nobody ever confessed, though the temperature finally settled at a peaceful midpoint after a week of quiet {emotion_1}.\n\nNow everybody keeps both a mini fan and a sweater on their chair, looking wonderfully {adj_2} on video calls no matter what season it is outside."
+  },
+  {
+    "id": "work_018",
+    "title": "Fire Drill During Picture Day",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., spotless, goofy, sparkly"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., plaid bowtie, turtleneck"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., pocket comb, lint roller"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., BRRRING, HONK, BEEP"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 300, 42, 18"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., awkwardly, briskly, proudly"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., the football field, the bus loop"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., squinting, smoothing, giggling"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., squirrel, crow, golden retriever"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Say cheese!, Oh my hair!"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., embarrassment, pride, hysteria"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., windswept, iconic, blurry"
+      }
+    ],
+    "template": "Picture Day brings out two very rare sights: freshly brushed hair and suspiciously {adj_1} outfits. My homeroom stood in height order in front of the fake forest backdrop while I adjusted my itchy {clothing_1} and pocketed my lucky {object_1}. The photographer lifted the camera, whispered \"Tilt your chin,\"—and the hallway strobe flashed with a thunderous {sound_1}.\n\nAn unannounced fire drill marched all {number_1} students out the side doors {adverb_1}, blinking into a sudden breeze across {place_1}. Instantly, gelled curls flopped sideways, clip-on ties twisted backward, and everyone kept {verb_ing_1} while trying desperately not to ruin their shoes on the damp grass. Right beside the fence, a nosy {animal_1} trotted past wearing what looked like a shiny gold ribbon.\n\nWhen the all-clear horn finally blew, the photographer refused to miss a beat and shouted, \"{exclamation_1}\" right as our class rushed back onto the risers. Nobody had time to fix a single cowlick.\n\nTwo months later, the yearbook proof arrived and triggered immediate {emotion_1} across the cafeteria. Every face looked hilariously {adj_2}—and somehow, it ended up becoming the favorite class photo in school history."
+  },
+  {
+    "id": "work_019",
+    "title": "Intern's First Day at the Espresso Machine",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., eager, shiny, jittery"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 19, 6, 400"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., oat milk, maple syrup"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cinnamon toast, peppermint bark"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., HISS, WHOOSH, SPLUTTER"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., forehead, thumb, chin"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., mixing spoon, traffic cone"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., vibrating, blinking, jogging"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Sonic the Hedgehog, Chewbacca"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Taste the future!, Whoa Nelly!"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., energy, regret, awe"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., unstoppable, foamy, fearless"
+      }
+    ],
+    "template": "Wanting to make an unforgettable first impression, our {adj_1} summer intern volunteered to run the intimidating chrome espresso machine. It looked straightforward—just {number_1} blinking silver buttons, two steam wands, and zero instructions. One confident twist of the knob poured generous swirls of {liquid_1}, while a bold dash of crushed {food_1} floated cheerfully on top.\n\nThen the steam wand woke up with a ferocious {sound_1}, shooting fluffy clouds high above the breakroom cabinets and leaving a spotless mustache of foam across the intern's {body_part_1}. Using a nearby {object_1} to tame the mug, they somehow served six cups to the executive board without spilling a single drop onto the carpet.\n\nWithin five minutes, every director in the room was {verb_ing_1} slightly faster than humanly expected—talking at double speed like {celeb_1} on fast-forward. The CEO lifted a ceramic cup, gasped, and exclaimed, \"{exclamation_1} What exactly is inside this rocket fuel?\"\n\nPure caffeinated {emotion_1} powered the entire quarterly review in half the scheduled time. By Friday, our intern wasn't just hired—they got promoted to unofficial Head Barista, guarding the {adj_2} foam recipe like a state secret."
+  },
+  {
+    "id": "work_020",
+    "title": "Graduation Speech on the Wrong Notecards",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., shiny robe, tilted cap, sash"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., nerves, pride, goosebumps"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 500, 1200, 88"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., solemn, booming, hopeful"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., broccoli, frozen waffles"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., tube socks, dish sponges"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., GASP, CHUCKLE, FEEDBACK"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, smoothly, boldly"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., water, alphabetize, admire"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., goldfish, beagle, iguana"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., cordless vacuum, lawn chair"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., We made it!, Don't forget milk!"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., roared, wept, cheered"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., unforgettable, poetic, chaotic"
+      }
+    ],
+    "template": "The gymnasium smelled like floor wax and fresh flowers as I adjusted my {clothing_1} and climbed onto the stage. Fighting back sudden {emotion_1}, I gazed out at {number_1} beaming parents, waving grandmas, and sleepy siblings. I cleared my throat into the microphone, unfolded my first index card, and began in one remarkably {adj_1} voice: \"Remember, class of today—always buy the extra-large bag of {food_1} before it sells out.\"\n\nMy stomach dropped. Somehow, my inspirational graduation speech had been swapped with my mom's Saturday chore list. Card two solemnly instructed the graduating seniors to fold three loads of {plural_noun_1} and check behind the couch cushions. A faint ripple of laughter rolled across the bleachers right after a sharp microphone {sound_1}.\n\nInstead of fleeing offstage, I committed {adverb_1}. With dramatic pauses and sweeping gestures, I urged my classmates to boldly {verb_base_1} the neighbor's plants, cherish their slightly noisy {animal_1}, and never underestimate the power of a dependable {object_1} during adult life. For the grand finale, I raised both fists toward the rafters and shouted, \"{exclamation_1}\"\n\nThe entire auditorium {verb_past_1} to its feet in a standing ovation that shook the basketball hoops. Later, the superintendent shook my hand and whispered that it was the most strangely {adj_2} advice any graduating class had ever received."
+  },
+  {
+    "id": "work_021",
+    "title": "The Permanent Marker Incident",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., twelve, forty-eight, nine"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sparkly, frantic, heroic"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., rubber duck, leaf blower, ukulele"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., pickle juice, ranch dressing, cold brew"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., vibe inspector, stapler captain"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., moonwalking, yodeling, juggling"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Yikes, Sweet pickles, Great gravy"
+      }
+    ],
+    "template": "With exactly {number_1} minutes until the big client review, I proudly sketched our new flowchart across the glass conference wall using my favorite {adj_1} marker. It only took three dramatic arrows and one confident doodle of our mascot riding our office {object_1} to realize the ink was violently permanent.\n\nPanicking, we scrubbed the glass with paper towels, dry-erase cleaner, and a suspicious bottle of {liquid_1} from the breakroom fridge. Our {job_1} walked in early, caught the whole team furiously {verb_ing_1} in front of the glowing smudges, and simply whispered, \"{exclamation_1}, frame it and call it modern art.\""
+  },
+  {
+    "id": "work_022",
+    "title": "The Hall Pass Diplomacy",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., traffic cone, waffle iron, garden gnome"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., squeaky, solemn, neon"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., hallway sheriff, pencil auditor"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., spatula, accordion, bowling ball"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., four, nineteen, ninety-nine"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., stealthily, dramatically, politely"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., saluted, cartwheeled, tiptoed"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., triumph, confusion, mild panic"
+      }
+    ],
+    "template": "At our school, leaving class requires carrying the official hall pass: a giant {object_1} spray-painted neon gold and chained to my wrist with {adj_1} tape. Today I needed to visit the nurse, which meant clearing the checkpoint guarded by the legendary {job_1} outside Room 104.\n\nThey inspected my lanyard like it was a rare museum {noun_1} and asked why the trip would take more than {number_1} minutes. I nodded {adverb_1} and offered my solemn promise not to detour past the vending machines.\n\nOnce approved, I {verb_past_1} down the corridor while dodging locker doors and gym bags. I returned completely breathless, clutching my signed pass with pure {emotion_1} while the whole class applauded my safe return."
+  },
+  {
+    "id": "work_023",
+    "title": "Unmuted During the All-Hands",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., eighty, three hundred, fifty-two"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., SPLAT, HONK, KABOOM"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., alpaca, parrot, miniature dachshund"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., garlic bread, lasagna, jalapeño popper"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., gasped, apologized, vanished"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., left eyebrow, kneecap, elbow"
+      },
+      {
+        "key": "celebrity_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Gandalf, Gordon Ramsay, Scooby-Doo"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., legendary, awkward, unforgettable"
+      }
+    ],
+    "template": "There were {number_1} coworkers silently staring at quarterly bar charts when a thunderous {sound_1} echoed straight through everyone's headset. Forgetting my microphone was live, I passionately lectured my {animal_1} about stealing the last slice of {food_1} from the counter.\n\nThe slide presenter froze, everyone in chat simultaneously {verb_past_1}, and my {body_part_1} started twitching with instant regret. Before I could click mute, the CEO unmuted like {celebrity_1} delivering a courtroom verdict and gave our kitchen stand-off my most {adj_1} performance review yet."
+  },
+  {
+    "id": "work_024",
+    "title": "The Talent Show Stage Malfunction",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., glittering, chaotic, overconfident"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., cafeteria knight, recess announcer"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., feathered cape, neon track pants, tutu"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., kazoos, spatulas, bowling pins"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., tap-dance, juggle, levitate"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., six, forty-five, eleven"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., giant globe, trombone, foam finger"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., BOING, CRASH, WHOOSH"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., the lost-and-found bin, outer orbit, the band room"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., raccoon, flamingo, grumpy pug"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., breakdancing, kazoo-playing, sprint-walking"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., confetti soup, sparkling cider, glitter glue"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., curly fries, pineapple pizza, marshmallow"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Bravo, Whoa Nellie, Oh banana"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., majestically, frantically, triumphantly"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., cheered, fainted, moonwalked"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., pure glee, secondhand pride, stunned awe"
+      }
+    ],
+    "template": "Our spring talent show always starts tame, right up until the curtain rises on our {adj_1} grand finale. This year, the principal secretly recruited the school {job_1} to perform a mystery magic act while wearing a shiny {clothing_1} borrowed from the drama closet.\n\nBackstage, our crew nervously polished {plural_noun_1} and promised to help the act {verb_base_1} on cue. Everything ran smoothly for {number_1} glorious seconds before the spotlight jammed directly onto the squeaky {object_1} leaning beside the bleachers.\n\nSuddenly, a loud {sound_1} shook the microphone stand and launched three rubber props straight toward {place_1}. To everyone's disbelief, the school mascot—dressed as our favorite {animal_1}—burst onto the stage furiously {verb_ing_1} to keep the audience distracted while we scrambled with duct tape.\n\nThe fog machine coughed up a tiny puddle of {liquid_1}, and somebody tossed a victory basket of {food_1} into the front row. \"{exclamation_1}!\" shouted the music teacher from the sound booth, dropping the bass line {adverb_1} just as the spotlight finally snapped back to center stage.\n\nBy the final bow, the entire auditorium {verb_past_1} so loudly the trophy case rattled in the hallway. Nobody remembered how the magic trick was supposed to end, yet every judge held up perfect tens wrapped in {emotion_1}."
+  },
+  {
+    "id": "work_025",
+    "title": "The Spreadsheet That Took Over Friday",
+    "category": "School & Workplace",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., haunted, overworked, neon-colored"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., budget tracker, snack log, seating chart"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., forty-seven, nine hundred, thirteen"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., chief donut officer, intern wrangler"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., mashed, karate-chopped, blinked"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., BEEP-BOOP, DING, KA-CHUNK"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., flamingos, paperclips, burritos"
+      },
+      {
+        "key": "celebrity_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Captain Picard, Mary Poppins, Batman"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., the server closet, the roof deck, Atlantis"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., whisper, reboot, salsa-dance"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., swivel chair, barcode scanner, stress ball"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, suspiciously, furiously"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., lukewarm espresso, fizzy lemonade, hot sauce"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., wizard robe, yellow poncho, power blazer"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., thumb, forehead, pinky toe"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., stale pretzel, blueberry bagel, taco platter"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Eureka, Sweet motherboards, Unbelievable"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., peaceful, glorious, absurdly bright"
+      }
+    ],
+    "template": "It was 4:45 p.m. on Friday when our {adj_1} master {noun_1} quietly developed opinions of its own. Instead of calculating monthly expenses, row {number_1} auto-filled every department name with random motivational quotes and promoted our baffled {job_1} to Supreme Ruler of Snacks.\n\nI panicked and {verb_past_1} the undo shortcut twice, which only triggered a frantic {sound_1} from every laptop on the floor. Within seconds, calendar invites started raining down for emergency meetings titled \"Urgent Audit of {plural_noun_1}\" hosted by {celebrity_1} in {place_1}.\n\nThe IT lead rushed over, advising everyone to calmly {verb_base_1} before touching another formula. They rolled across the carpet on our squeakiest {object_1}, typing {adverb_1} while balancing a mug of {liquid_1} on one shoulder.\n\nCoworkers gathered behind cubicle walls wearing my spare {clothing_1} for moral support and watching the giant monitor like a rocket launch. With one trembling tap of my {body_part_1}, we finally bypassed the rogue macro and traded the error popup for an automatic order of {food_1} scheduled for Monday morning.\n\n\"{exclamation_1}!\" the whole floor roared, shutting laptops simultaneously before the clock even hit five. We never did figure out who wrote that cursed formula, though everyone agreed it gave us our most {adj_2} weekend send-off in company history."
+  }
+]

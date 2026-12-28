@@ -1,0 +1,1662 @@
+[
+  {
+    "id": "mystery_001",
+    "title": "The Velour Donut Caper",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., gloomy, velvety, suspicious"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., espresso, gravy, pickle juice"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., croissant sommelier, crossing guard"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cinnamon roll, lasagna, jalapeño"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., glittering, soggy, mischievous"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., raccoon, capybara, flamingo"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., trench coat, tutu, bowling shoe"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Sherlock Holmes, Shrek"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., moonwalking, yodeling, tiptoeing"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., squelch, ka-ching, trombone blast"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., dramatically, guiltily, sideways"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Great googly moogly, Busted"
+      }
+    ],
+    "template": "Rain tapped against my {adj_1} office window like unpaid parking tickets. I poured myself a mug of cold {liquid_1} and squinted at my newest client, a trembling {job_1} who clutched an empty pastry box. Somewhere between midnight and sunrise, the city's priceless, diamond-glazed {food_1} had vanished straight out of a locked display case. The only clue left behind was one {adj_2} crumb shaped suspiciously like a tiny mitten.\n\nI dusted the flour counter for prints and followed a trail of powdered sugar down three foggy alleys. Behind the jazz club, a notorious {animal_1} wearing a miniature {clothing_1} stood on an upside-down crate, whispering deals like the {celeb_1} of the pastry underworld. Two pigeon bodyguards stood nearby, {verb_ing_1} in tight formation to block the exit.\n\nI flipped on my flashlight and shouted, \"{exclamation_1}! Hand over the frosting before this gets flaky!\" With a loud {sound_1}, the ringleader gasped, kicked over a tower of sprinkles, and confessed {adverb_1}. Turns out nobody was trying to sell the treasure on the black market—they just really wanted to frame the bakery's grumpy sourdough starter."
+  },
+  {
+    "id": "mystery_002",
+    "title": "Heist at the Museum of Mildly Interesting Things",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 14, 99, 407"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., paperclip, waffle iron, pool noodle"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., average, sparkly, wobbly"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., James Bond, Dora the Explorer"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., sparkly cape, snorkel, cargo shorts"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., cartwheeled, waddled, ziplined"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., left pinky, elbow, eyebrow"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., bleep-bloop, honk, whirrr"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., kale smoothie, nacho cheese, pudding"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, clumsily, proudly"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., mild confusion, pure triumph, dread"
+      }
+    ],
+    "template": "For {number_1} long months, my elite crew mapped every air vent inside the Museum of Mildly Interesting Things. Our target sat under bulletproof acrylic: the world's most {adj_1} {object_1}, valued at roughly twelve dollars and massive bragging rights. Like a budget version of {celeb_1}, I lowered myself from the skylight wearing a sleek black {clothing_1} and squeaky sneakers.\n\nEverything went smoothly until I {verb_past_1} past the infrared laser grid. My {body_part_1} clipped a single beam, triggering a ferocious {sound_1} from the security booth. Instead of steel bars dropping down, six ceiling blenders roared to life and rained lukewarm {food_1} directly onto my helmet.\n\nDrenched but determined, I {adverb_1} swapped the pedestal treasure with a lukewarm potato and sprinted for the gift shop exit. Back in the getaway minivan, my team stared at the prize in {emotion_1}. We had pulled off the heist of the century, right up until the curator emailed us a polite receipt thanking us for our donation."
+  },
+  {
+    "id": "mystery_003",
+    "title": "The Cul-de-Sac Lawn Flamingo Syndicate",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Maple Street, Bermuda Triangle, Target"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 47, 12, 300"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., neon, bewildered, dramatic"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., flamingo, garden gnome, alpaca"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., leaf-blower captain, HOA treasurer"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., binoculars, spatulas, garden hoses"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., squinting, breakdancing, lurking"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., potato salad, marshmallows, tacos"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., stealthily, furiously, gracefully"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., splash, kaboom, sad kazoo"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., trophy, kazoo, lawn chair"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., By the mulch, Sweet sprinklers"
+      }
+    ],
+    "template": "Panic swept through {place_1} when residents woke up to find all {number_1} of the neighborhood's beloved {adj_1} plastic {animal_1} lawn ornaments completely missing. Not a single turf dent remained. Emergency snacks were distributed as the self-appointed {job_1} convened a midnight neighborhood watch armed with flashlights, walkie-talkies, and high-powered {plural_noun_1}.\n\nI spent two hours {verb_ing_1} behind a hydrangea bush until I caught the scent of suspiciously spiced {food_1}. Creeping along the cedar fence, I spotted tire tracks from a motorized wheelbarrow leading straight into the HOA president's backyard. Through a knothole, I gasped and shouted, \"{exclamation_1}!\"\n\nEvery missing bird stood arranged in a synchronized marching band formation inside an inflatable kiddie pool. The culprit stepped onto the patio deck, conducting them {adverb_1} with a glowing {noun_1} while a Bluetooth speaker blasted opera. One startled neighborhood dog barked, triggering a domino-style {sound_1} that soaked the entire committee—and earned the mastermind a lifetime ban from the summer block party."
+  },
+  {
+    "id": "mystery_004",
+    "title": "Murder of the Lasagna on the Snack Express",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., thunderous, velvety, suspicious"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., seven-layer lasagna, cheesecake, burrito"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Hercule Poirot, SpongeBob"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., bow tie, bathrobe, feathered hat"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., passengers, soup spoons, suitcases"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., mustard-stained, frantic, tiny"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., parrot, ferret, basset hound"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., interrogated, applauded, sniffed"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., marinara sauce, maple syrup, soda"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., dramatically, guiltily, briskly"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., shock, betrayal, mild hunger"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Mon dieu, Check please, Eureka"
+      }
+    ],
+    "template": "As the Midnight Snack Express thundered through a {adj_1} mountain blizzard, tragedy struck the dining car. The conductor's prized tray of {food_1} was brutally devoured, leaving nothing behind except a bent fork and three devastated crumbs. I adjusted my detective {clothing_1}, channeled my inner {celeb_1}, and locked the sliding doors.\n\n\"Nobody leaves this caboose!\" I announced to the trembling {plural_noun_1}. One by one, I {verb_past_1} the suspects: a countess with {adj_2} gloves, a sleeping accordion player, and a suspiciously full chef who claimed he was merely auditing the pantry. My eyes narrowed when a tiny drop of {liquid_1} fell squarely onto the carpet from the luggage rack overhead.\n\nI pulled back the velvet curtain and pointed {adverb_1} straight up. Perched atop a hatbox sat a chubby {animal_1} wearing a paper bib and humming with pure {emotion_1}. \"Well, {exclamation_1},\" the conductor sighed as the stowaway calmly burped a single oregano leaf and framed the pastry chef by dropping a rolling pin."
+  },
+  {
+    "id": "mystery_005",
+    "title": "Operation Silent Squeak",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., eccentric, inflatable, neon"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., bounce castle, treehouse, ski lodge"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., hamster, chihuahua, iguana"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., rubber duck, golden tiara, toaster"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., wool socks, flippers, pajamas"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., delicately, furiously, wobbly"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., bouncing, giggling, tiptoeing"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., squeak-honk, boing, kaboom"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., big toe, nose, kneecap"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Hold the air pump, Abort mission"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., sunflower seeds, gummy bears, celery"
+      }
+    ],
+    "template": "Breaking into a billionaire's {adj_1} {place_1} sounds easy until you learn the floor stays pumped to maximum trampoline bounce. Our mission was simple: swipe the solid-gold {object_1} without waking Lord Whiskers, the estate's ultra-light-sleeping {animal_1} butler. My partner and I taped extra-thick {clothing_1} to our boots to muffle every footstep.\n\nWe bounced {adverb_1} down the air-filled hallway, practically {verb_ing_1} in slow motion to avoid making ripples. One clumsy hop launched my partner sideways into a velvet air-pillar, where his {body_part_1} collided with a hidden squeaky toy. The ear-splitting {sound_1} echoed across three vinyl turrets.\n\nA tiny nightcap popped up from a satin hammock. \"{exclamation_1}!\" I whispered, diving behind a pillow mountain. Fortunately, Lord Whiskers did not hit the silent alarm—he simply glared at us, accepted a tactical bribe of organic {food_1}, and handed us the vault combination just so he could finally go back to sleep."
+  },
+  {
+    "id": "mystery_006",
+    "title": "The Phantom of the Library Book Drop",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 42, 75, 19"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., dusty, sparkling, theatrical"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., cape, sombrero, lampshade"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., sparkles, croutons, feathers"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., shushing, skateboarding, lurking"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., clunk, swoosh, dramatic organ chord"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., jellybean, waffle, pickle"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Batman, Gordon Ramsay"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., poetically, hastily, solemnly"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., awe, bewilderment, librarian rage"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., retired magician, school principal"
+      }
+    ],
+    "template": "For three weeks straight, someone had been jamming mysterious packages down the library's overnight book drop. Every morning I arrived to find {adj_1} hardcovers that were {number_1} years overdue, carefully dusted in iridescent {plural_noun_1} and paired with dramatic haikus taped to the spines. Determined to solve the riddle, I hid behind the encyclopedia shelf wearing a dark {noun_1} and quietly {verb_ing_1} my thermos.\n\nRight at 11:58 PM, the metal chute let out a booming {sound_1}. I flicked on my desk lamp and caught a hooded figure halfway through sliding a vintage cookbook scented like a freshly buttered {food_1}. The trespasser froze like {celeb_1} caught in a crosswalk, dropped three velvet bookmarks, and sighed {adverb_1}.\n\nWhen I finally pulled back the hood, my jaw dropped in total {emotion_1}. It was our town's famously strict {job_1}, wearing glowing reading glasses and whispering in a trembling voice, \"The late fees were astronomical, so I figured glitter might buy me a three-day extension.\""
+  },
+  {
+    "id": "mystery_007",
+    "title": "The Great Bingo Hall Blackout",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "day_1",
+        "label": "Day of the Week",
+        "hint": "e.g., Tuesday, Friday, Sunday"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., rowdy, glittery, suspenseful"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., golden dauber, megaphone, teacup"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., zzzap, ker-plunk, gasp"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., butterscotch candy, nachos, prune pie"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., knitted cardigan, bowler hat, slippers"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., retired spy, mall cop, baker"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., lunged, shuffled, interrogated"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., menacingly, politely, swiftly"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., poodle, squirrel, cockatoo"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., B-twelve my foot, Bingo bust"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 7, 84, 112"
+      }
+    ],
+    "template": "The {day_1} night championship was the most {adj_1} event at the senior community center. With one square left for a grand prize cruise coupon, the lights suddenly died with a crisp {sound_1}. For nine breathless seconds, the hall smelled only of peppermint and panicked {food_1}. When the fluorescent buzz flickered back on, Aunt Gertrude's lucky, jewel-encrusted {object_1} had completely vanished.\n\nEveryone braced for chaos, until eighty-year-old Clara—once a legendary {job_1}—rose from table four. She tightened her lilac {clothing_1}, {verb_past_1} straight past the raffle cage, and pointed {adverb_1} at the snack cart. \"Check under the doily,\" she murmured, eyes sharp as freshly sharpened pencils.\n\nSure enough, nestled beside {number_1} stacked paper cups sat a guilty little {animal_1} wearing a stolen visitor badge and ink-stained paws. \"{exclamation_1}!\" gasped the caller, nearly dropping his microphone. Turns out the tiny thief wasn't after the cruise at all—it just desperately wanted the squeaky stamp pad to approve its own imaginary winning card."
+  },
+  {
+    "id": "mystery_008",
+    "title": "Case File: Who Unplugged the Aquarium?",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., bubbly, soggy, perplexing"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., strawberry shampoo, maple syrup, milk"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., great white shark, pufferfish, crab"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., sheer confusion, delight, outrage"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., backstroking, sneezing, waltzing"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., rubber boots, wrenches, clipboards"
+      },
+      {
+        "key": "animal_2",
+        "label": "Animal",
+        "hint": "e.g., otters, penguins, llamas"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., safety vest, bandana, tuxedo"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., professionally, frantically, smugly"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., glug-glug, pop-fizz, siren wail"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., whistle, plunger, rubber duck"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Barnacles alive, Bubbles down"
+      }
+    ],
+    "template": "As a rookie marine detective, nothing prepared me for Monday morning's {adj_1} crime scene. The main shark tank had been unplugged from its filter, flooded with three gallons of foamy {liquid_1}, and transformed into a gigantic disco bubble bath. Inside, our fiercest {animal_1} floated near the glass in absolute {emotion_1}, clumsily {verb_ing_1} through pink suds.\n\n\"Check the night-vision tape!\" the director shouted, nearly tripping over two mop buckets and a pile of wet {plural_noun_1}. We hit play and gasped in unison. At exactly 2:14 AM, a remarkably organized syndicate of {animal_2} waddled out of the touch-pool exhibit, each sporting a stolen tiny {clothing_1}.\n\nWorking {adverb_1}, they formed a slippery ladder, pried open the control panel with a plastic {noun_1}, and celebrated the massive {sound_1} of swirling bubbles with synchronized belly flops. \"{exclamation_1},\" I sighed, scribbling my shortest police report ever: suspect team refuses to talk without extra clam chowder and a pool noodle."
+  },
+  {
+    "id": "mystery_009",
+    "title": "The Art Gallery Switcheroo",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., priceless, crooked, dazzling"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., pineapple, tractor, teapot"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Bob Ross, Da Vinci, Mr. Bean"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., mashed peas, ketchup, frosting"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., beret, turtleneck, sparkly socks"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., critics, pigeons, artichokes"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., wept, applauded, fainted"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., breathlessly, smugly, wildly"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., artistic rapture, envy, bewilderment"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., velvet rope, baguette, magnifying glass"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 42 million, 900, 3"
+      }
+    ],
+    "template": "Under cover of a jazz gala, an elite art burglar swapped the gallery's {adj_1} oil portrait of a lonely {noun_1} with a hastily painted forgery. The burglar had planned the switch like {celeb_1}, complete with magnetic gloves and a getaway scooter. Unfortunately, in the dark hallway, they accidentally grabbed a toddler's finger-painting smudged with bright green {food_1} instead of their polished fake.\n\nBy morning, nobody even noticed the theft. Thirty pretentious {plural_noun_1} adjusted their velvet {clothing_1} outfits, tilted their heads, and {verb_past_1} openly in front of the chaotic smears. \"Such raw honesty!\" one reviewer sobbed {adverb_1}, trembling with pure {emotion_1} as a buyer immediately offered {number_1} dollars for the masterpiece.\n\nWhen the guilt-ridden museum curator tried to sneak the original painting back onto the wall, security tackled him behind a golden {object_1}. Now the curator awaits trial for attempting to downgrade fine art, while a confused four-year-old has been named head of the modern wing and paid strictly in grape juice boxes."
+  },
+  {
+    "id": "mystery_010",
+    "title": "The Secret of the Singing Manhole Cover",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Main Street, Oakwood, Whispering Bay"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., echoing, mysterious, brassy"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., fa-la-la, boom-tish, yodel-ay-hee-hoo"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., night janitor, detective, tuba player"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., crowbar, stethoscope, soup ladle"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., shimmied, tumbled, tiptoed"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., mole, badger, toad"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., velvet tuxedo, monocle, tap shoes"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., mushrooms, glowsticks, pretzels"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., magnificently, nervously, loudly"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., nachos, popcorn, garlic bread"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., stunned silence, glee, pride"
+      }
+    ],
+    "template": "Every midnight in sleepy {place_1}, residents complained that the cast-iron manhole outside the laundromat hummed a {adj_1} tune that rattled their toothbrushes. Rumors of street ghosts multiplied whenever a thunderous {sound_1} drifted up through the fog. Determined to crack the case, I borrowed my cousin's {object_1} and stood guard like a dedicated {job_1}.\n\nWhen the iron lid popped ajar, I peeked over the curb and {verb_past_1} straight down an unexpectedly well-lit spiral staircase. At the bottom sat a sold-out underground theater decorated with twinkling {plural_noun_1} and tiny velvet booths. On center stage stood a dapper {animal_1} rocking a miniature {clothing_1}, belting out power ballads {adverb_1} into a thimble microphone.\n\nA row of earthworm judges wiped away tears and munched politely on buttered {food_1}. I stood frozen in {emotion_1} until the host bowed, handed me a backstage pass stamped in mud, and warned me to keep the venue secret—because ticket scalpers had already ruined the raccoon jazz club two blocks over."
+  },
+  {
+    "id": "mystery_011",
+    "title": "The Heist That Forgot the Escape Plan",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., five, eleven, forty"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., overconfident, dazzling, chaotic"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., tuba, bronze goose, chandelier"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., City Hall, the DMV, a pancake house"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., bypassed, karate-chopped, tickled"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., oom-pah, scrunch, clang"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., microscopic, rusty, lime-green"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, chin, left knee"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., shoving, crying, bargaining"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., olive oil, bubble solution, butter"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., hopelessly, politely, awkwardly"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Fold the seats, Abort tuba"
+      }
+    ],
+    "template": "We were {number_1} fiercely {adj_1} masterminds who spent a full year rehearsing the midnight theft of the mayor's giant ceremonial {noun_1} from {place_1}. We picked the locks effortlessly, {verb_past_1} every laser sensor, and slipped past two sleeping guards without waking a fly. Carrying the gleaming treasure down the marble steps felt legendary, aside from one booming {sound_1} when we clipped the umbrella stand.\n\nThen we reached the alley and stared at our getaway vehicle: a {adj_2} compact hatchback with a faulty trunk latch. Nobody had measured a single inch. My driver yelled, \"{exclamation_1}!\" while we spent twelve frantic minutes {verb_ing_1} the shiny monster sideways through the back window.\n\nSomeone greased the doorframe with emergency {liquid_1}, which only trapped my {body_part_1} firmly between the bumper and a streetlight. When the morning police cruiser rolled up with its sirens politely off, we simply waved {adverb_1} and asked if the officer happened to own a pickup truck—and maybe some band-aids."
+  },
+  {
+    "id": "mystery_012",
+    "title": "Mystery at the Millionaire's Potluck",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., eccentric, glittering, dramatic"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., tuna casserole, mac and cheese, chili"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., trophy, spoon, chandelier"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., cousins, eyebrows, croutons"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., tuxedo apron, bathrobe, tiara"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Nancy Drew, Gordon Ramsay"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., gasped, sniffed, accused"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., suspiciously, innocently, furiously"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., basset hound, llama, Persian cat"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., gravy, hot sauce, apple cider"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Stop the ladle, Heaven forbid"
+      }
+    ],
+    "template": "Uncle Barnaby, a wonderfully {adj_1} toaster-oven billionaire, invited the whole family to his mansion for the annual golden-napkin potluck. Seconds before judging began, the lights flashed and his legendary, secret-recipe {food_1} vanished right off the marble buffet. Nothing stayed behind except one tarnished serving {noun_1} and a very nervous room full of hungry {plural_noun_1}.\n\nI wiped my chin, smoothed my detective {clothing_1}, and paced the room like {celeb_1}. Cousin Brenda insisted she was only \"inspecting the garlic bread.\" Uncle Ted {verb_past_1} loudly and claimed the butler had an alibi near the punch bowl. Everybody lied {adverb_1}, yet nobody noticed the glistening trail of warm {liquid_1} curving beneath the banquet tablecloth.\n\n\"{exclamation_1}!\" I cried, yanking back the linen drape with flair. There curled Uncle Barnaby's pampered {animal_1}, blissfully snoring beside an utterly spotless baking dish and clutching the winning ribbon in its teeth. Without blinking, Barnaby awarded it first place and cut every single relative out of the dessert course."
+  },
+  {
+    "id": "mystery_013",
+    "title": "The Disappearing Left Sock Conspiracy",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 63, 214, 17"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., neon, polka-dot, fluffy"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., thumbtacks, yarn balls, sticky notes"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., corkboard, magnifying glass, flashlight"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., laundromat inspector, secret agent"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., humming, vibrating, spinning"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., fwump, ding, cackle"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., bowtie, trench coat, tiny visor"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., chipmunk, goblin, ferret"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., sternly, gleefully, briskly"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., stamp pad, lint roller, clipboard"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., peanut butter, pretzels, broccoli"
+      }
+    ],
+    "template": "After losing {number_1} separate left socks in one laundry season, I snapped. I turned my basement into a full-scale investigation HQ, covering an entire {noun_1} with red string, Polaroids, and furious {plural_noun_1}. My family begged me to sleep, claiming dryers simply eat {adj_1} cotton—classic cover-up chatter, just like a crooked {job_1} would feed you.\n\nAt midnight, I hid behind the detergent jug while the tumble cycle roared, steadily {verb_ing_1} away. Suddenly, the back vent flap swung open with a tiny metallic {sound_1}. A four-inch-tall {animal_1} wearing a crisp miniature {clothing_1} marched straight out, carrying a velvet satchel and a heavy official {object_1}.\n\nIt climbed into the drum, inspected my favorite striped pair {adverb_1}, and shouted in a squeaky voice, \"Section four lint tax! One left foot payable immediately!\" Before I could protest, it handed me a tiny receipt stamped in {food_1} grease and vanished back into the crawlspace—leaving my ankles mismatched but my sanity officially cleared."
+  },
+  {
+    "id": "mystery_014",
+    "title": "The Midnight Mini-Golf Sabotage",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., prestigious, soggy, chaotic"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Pirate's Cove, Dino Putt, Myrtle Beach"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 18, 9, 42"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cheese puffs, jalapeños, marshmallows"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., whizzz, honk, thwack"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., forehead, shin, ear"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., golf detective, turf expert, referee"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., goose, raccoon, peacock"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., plaid visor, tiny cape, golf glove"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., hissed, waddled, challenged"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., menacingly, smoothly, dramatically"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Fore-get about it, Par-don me"
+      }
+    ],
+    "template": "The {adj_1} mini-golf championship at {place_1} collapsed into utter mayhem on hole {number_1}. Just as the defending champion lined up a dramatic final putt, the bright blue windmill lurched backward with a violent {sound_1}. Instead of blocking the ball, its wooden blades began firing toasted {food_1} across the turf like a snack catapult.\n\nOne rogue puff bounced cleanly off the mayor's {body_part_1}, stopping play immediately. I stepped forward as the tournament's emergency {job_1} and inspected the hollow base of the windmill. Behind the rusty gear box crouched the course's most notorious troublemaker: an unapologetic {animal_1} rocking a borrowed plaid {clothing_1}.\n\nIt {verb_past_1} straight through the doorway, tapped a neon putter {adverb_1} against a tiny glowing ball, and glared toward the scoreboard. \"{exclamation_1},\" the umpire muttered as the crowd went hushed. Turns out the feathered mastermind wasn't trying to cancel the match—it just demanded a fair sudden-death playoff for the plastic trophy and bragging rights over the koi pond."
+  },
+  {
+    "id": "mystery_015",
+    "title": "The Vault of Forgotten Passwords",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., impenetrable, frosty, absurd"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Swiss Alps, volcano, basement"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., keyboards, headsets, energy drinks"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Hacker Neo, Tony Stark, Luigi"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., typing, backflipping, sweating"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 12, 999, 404"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., beep-boop, hiss, click-clack"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., sticky note, cassette tape, waffle"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., bowling alley, treehouse, bakery"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., triumphantly, mournfully, slowly"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., utter disbelief, giggles, exhaustion"
+      }
+    ],
+    "template": "Deep inside the {adj_1} granite cliffs of the {place_1} sat the world's most over-engineered titanium vault. Armed with glowing {plural_noun_1} and caffeine jitters, our cyber-heist team spent hours channeling {celeb_1}. My fingers flew, furiously {verb_ing_1} across {number_1} firewalls while laser alarms hummed three inches above our shoes.\n\nFinally, with one glorious {sound_1}, the twelve-ton blast door groaned open and spilled misty cold air across our knees. We tiptoed onto the spotless glass pedestal expecting diamond hard drives or royal blueprints. Instead, illuminated by a dramatic spotlight, sat a single curled yellow {object_1} protected inside three layers of laminating plastic.\n\nI leaned closer, adjusted my night-vision goggles, and read it aloud {adverb_1}: \"Guest Wi-Fi password for Dave's {noun_1}: BowlingIsLife99.\" My whole crew froze in {emotion_1}. Apparently we had cracked the wrong vault—and worst of all, the bowling alley had switched to a QR code two summers ago."
+  },
+  {
+    "id": "mystery_016",
+    "title": "Inspector Pickles and the Haunted Toaster",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., foggy, cobblestone, eerie"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., deerstalker hat, monocle, cape"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., duchess, chimney sweep, baker"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., chrome toaster, waffle maker, kettle"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., ka-pop, ding, creak"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., sourdough, raisin bagel, crumpet"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., grimly, cautiously, boldly"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., butter knives, ghosts, sardines"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., unscrewed, glared at, sniffed"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., squirrel, crow, guinea pig"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Elementary my crumb, Blast the jam"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., relief, indignation, hunger"
+      }
+    ],
+    "template": "On a damp, {adj_1} London evening, Inspector Pickles straightened his tweed {clothing_1} and marched into the drawing room of a frantic {job_1}. She swore her brand-new {object_1} was hopelessly haunted. Every single breakfast, it launched fresh slices of {food_1} upward with a terrifying {sound_1}—each piece scorched with cryptic prophecies like \"BUY MORE MILK\" and \"CHECK THE PIGEON.\"\n\nPickles crouched {adverb_1} beside the countertop, dismissing wild theories about Victorian ghosts or cursed {plural_noun_1}. With one crisp twist of his brass pocket wrench, he {verb_past_1} the crumb tray wide open and illuminated the interior with a tiny lantern. Two blinking eyes glared straight back from beneath the heating coils.\n\n\"{exclamation_1}!\" Pickles declared in triumph as a soot-covered {animal_1} scrambled out clutching a tiny brass engraving stamp. The household sighed in collective {emotion_1}, realizing the phantom wasn't predicting doom at all—it had simply gotten tired of eating unbuttered crusts while the family forgot to put oat cakes on the weekly grocery list."
+  },
+  {
+    "id": "mystery_017",
+    "title": "The Great Ice Cream Truck Diversion",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., dazzling, chaotic, sticky"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., waffle cones, sprinkles, fudge pops"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 500, 12, 88"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., mayor, parade marshal, dentist"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., giant scissors, ribbon, golden key"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., jingle-jangle, screech, kazoo blast"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., trench coat, clown shoes, bathrobe"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., tiptoeing, juggling, somersaulting"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., smoothly, suspiciously, guiltily"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., bystanders, toddlers, trumpets"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Hey mister, Brain freeze"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., hot fudge, rainbow syrup, lemonade"
+      }
+    ],
+    "template": "It was supposed to be a {adj_1} distraction worthy of a spy movie. Our plan called for parking a vintage ice cream truck beside the town ribbon-cutting and handing out {number_1} free scoops of {food_1}. The second the crowd stampeded toward the musical {sound_1}, our lead thief would swipe the ceremonial five-foot {object_1} right out of the distracted {job_1}'s velvet crate.\n\nEverything went like clockwork. Wearing a bright yellow {clothing_1}, I glided behind the podium, expertly {verb_ing_1} between two potted ferns while the band played off-key. I lifted the glittering prize {adverb_1}, tucked it under one elbow, and turned toward our getaway scooter past rows of grinning {plural_noun_1}.\n\nThen disaster struck in the form of one tiny five-year-old holding a double scoop dripping with {liquid_1}. She pointed directly at me and shrieked, \"{exclamation_1}! Why do you have giant scissors in your pajamas?\" Silence slammed the square, the parade band stopped mid-toot, and I quietly handed the prop back in exchange for one sympathy napkin."
+  },
+  {
+    "id": "mystery_018",
+    "title": "Who Stole the Brass Weathervane?",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Clam Harbor, Foggy Creek, Cape Cod"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., drizzly, cranky, salty"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., rooster, lobster, pelican"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., flagpole, telescope, frying pan"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., harbor detective, lighthouse keeper"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., clams, compasses, rain boots"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., squinted, stomped, drifted"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., cock-a-doodle-clank, splash, honk"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., yellow raincoat, captain's hat, scarf"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., majestically, nervously, sideways"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., astonishment, pride, seasickness"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., clam chowder, saltines, crab cakes"
+      }
+    ],
+    "template": "Nobody in peaceful {place_1} could believe it when a {adj_1} morning drizzle rolled in and left the town hall rooftop strangely bald. Someone had swiped the century-old solid-brass {animal_1} weathervane straight off its cast-iron {object_1}. Without it, half the fishermen refused to launch their boats, claiming they could no longer tell north from lunchtime.\n\nAs the town's sharpest {job_1}, I inspected the pier and found wet footsteps, three dropped {plural_noun_1}, and a faint smudge of metallic polish. I {verb_past_1} straight out toward the foggy breakwater just as a loud, echoing {sound_1} bounced across the waves. A retired captain wearing a crooked {clothing_1} cruised slowly back toward the dock.\n\nMounted {adverb_1} on the front nose of his neon pontoon boat shone our missing town landmark, proudly steering directly into the wind. My jaw dropped in total {emotion_1}. When confronted, the captain calmly offered everyone a bowl of hot {food_1} and argued that since nobody on land checked the forecast anyway, the statue deserved to see the ocean before retiring."
+  },
+  {
+    "id": "mystery_019",
+    "title": "The Case of the Suspiciously Polite Burglar",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., spotless, dazzling, bewildering"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., throw pillow, ceramic frog, toaster"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., dishes, shoes, remote controls"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., dusted, folded, alphabetized"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., ding-dong, sigh, rustle"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., chamomile tea, scone, pickles"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., thoughtfully, ruthlessly, gently"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., note, diploma, coupon"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Marie Kondo, Batman, Shrek"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., velvet gloves, apron, ski mask"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., deep gratitude, terror, confusion"
+      }
+    ],
+    "template": "The homeowners dialed 911 in a panic after discovering a pried-open kitchen window—yet when I stepped inside, it was the most {adj_1} crime scene of my entire career. Nothing valuable was missing. In fact, all of their dirty {plural_noun_1} had been washed, dried, and stacked neatly by circumference. Even the spice rack had been {verb_past_1} in strict alphabetical order.\n\nJust as my partner brushed for prints near the coffee maker, a soft {sound_1} came from the oven timer—someone had left a warm pot of {food_1} steeping under a knitted cozy. On the couch sat a slightly lopsided {object_1}, fluffed {adverb_1} and paired with a crisp calligraphy {noun_1} giving honest feedback on their clashing living room curtains.\n\nI scratched my chin, picturing a rogue version of {celeb_1} sneaking through suburbs wearing black {clothing_1} and armed with microfiber cloths. The victims stood trembling between panic and {emotion_1}, then immediately asked whether we could avoid arresting the culprit until after the garage and attic were tackled too."
+  },
+  {
+    "id": "mystery_020",
+    "title": "Showdown at the Annual Cheese Wheel Vault",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., legendary, pungent, golden"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Swiss Alps, Wisconsin, Moon Base"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 400, 12, 88"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., aged cheddar, brie, string cheese"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., bungee cords, spatulas, rollerblades"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Tom Cruise, Wallace & Gromit"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., lederhosen, sparkly visor, tuxedo"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., boing-thwack, swoosh, kaboom"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., dangling, spinning, arguing"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, wildly, heroically"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Sweet gouda, Drop the wedge"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., awe, sheer hunger, victory"
+      }
+    ],
+    "template": "High in the misty peaks of {place_1}, a {adj_1} treasure rested behind steel lasers: the colossal, {number_1}-pound wheel of prize-winning {food_1}. My crew rappelled straight through the skylight on high-tension {plural_noun_1}, swinging silently like {celeb_1} in sleek midnight {clothing_1}. We were ten inches from victory when a second skylight popped open right beside us.\n\nA rival heist syndicate dropped straight into our lane, colliding mid-air with an unforgettable {sound_1}. Suddenly eight panicked crooks were hopelessly {verb_ing_1} from tangled ropes, shouting insults while slowly twisting {adverb_1} above the gleaming dairy prize. \"{exclamation_1}!\" our getaway driver yelled as one slippery boot bumped the release lever.\n\nThe colossal wheel rolled smoothly down the loading ramp, smashed gently through a crate of gourmet crackers, and rolled straight into the annual village festival downstairs. The crowd erupted in pure {emotion_1} while both crews hung helplessly from the ceiling—eventually rescued by the town baker, who charged every single thief double for extra napkins."
+  },
+  {
+    "id": "mystery_021",
+    "title": "The Missing Trophy Spoon",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., shiny, spicy, suspicious"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., jalapeño chili, clam chowder, mac and cheese"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., raccoon, beagle, tuxedo cat"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., apron, top hat, raincoat"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., slurp, clank, dramatic gasp"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., guiltily, swiftly, awkwardly"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Drop the beans, Busted, Holy croutons"
+      }
+    ],
+    "template": "Panic struck the annual neighborhood cook-off five minutes before judging began. The prized golden ladle—polished to one {adj_1} sparkle—had vanished straight off the velvet podium beside the simmering pot of champion {food_1}. Every contestant pointed accusatory fingers while clutching a wooden stirrer like a medieval shield.\n\nI adjusted my detective badge, checked the floor, and spotted a trail of crimson drips leading straight behind the folding napkin table. There crouched a sneaky {animal_1} wearing a stolen paper {clothing_1}, letting out a satisfied little {sound_1} between licks. When my flashlight clicked on, the culprit froze {adverb_1}. I pointed toward the exit and shouted, \"{exclamation_1}! That trophy belongs to the beans!\""
+  },
+  {
+    "id": "mystery_022",
+    "title": "Midnight at the Cuckoo Clock Shop",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 13, 27, 99"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., cuckoo-boing, tick-tock, foghorn"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., brass, dusty, mischievous"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., monocle, teacup, compass"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., tiptoeing, juggling, tap-dancing"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., watchmaker, librarian, choir director"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., the bell tower, the attic, the sunroom"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., stunned, relieved, triumphant"
+      }
+    ],
+    "template": "Every clock in Barnaby's Antique Timepieces was built to behave itself—until Tuesday night, when the whole wall chimed {num_1} times in a row. Neighbors bolted upright as a massive echoing {sound_1} rolled down Maple Street. When the front door clicked open, the prized wooden bird from the royal Bavarian pendulum clock had vanished without a trace.\n\nOn the velvet counter sat one {adj_1} clue: a cracked silver {object_1} balanced on top of a folded receipt. Outside the frosted window, a suspicious silhouette was busy {verb_ing_1} across the alley bricks toward the corner bakery. The town's nervous {job_1} insisted nobody had touched the master key all week.\n\nFollowing a sprinkle of tiny sawdust flakes, I tracked the noise all the way up to {place_1}. There perched the missing wooden bird, peacefully guarding a freshly built nest made entirely of rubber bands and sticky notes. Even the grumpy shopkeeper looked utterly {emotion_1} when we gently tucked the feathery fugitive back behind its tiny carved door."
+  },
+  {
+    "id": "mystery_023",
+    "title": "The Subterranean Cookie Blueprint",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., knitted cardigan, trench coat, fuzzy socks"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., snickerdoodle, lemon bar, brownie"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 12, 500, 4"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sneaky, crisp, top-secret"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., distract, bamboozle, serenade"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., hot cocoa, vanilla extract, frosting"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., ding-dong, boom, kazoo buzz"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., knitting needles, teacups, sprinkles"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Operation Crumble is a go, Great molasses, Eureka"
+      }
+    ],
+    "template": "Around the basement folding table sat three fearless retired bakers, each wearing a sharp dark {clothing_1} over matching floral slippers. Their target stood right across the park: the rival bake-sale booth that had mysteriously swiped their grandmother's legendary {food_1} recipe. Pinned across the corkboard were {num_1} neon sticky notes outlining the boldest pastry recovery plan in county history.\n\nStage one called for one {adj_1} decoy team dressed as wandering judges to {verb_base_1} the rival booth captain near the punch bowl. While the captain eagerly spilled a sample ladle of warm {liquid_1} on his own clipboard, the lookout sounded a secret signal—one crisp {sound_1} from a pocket bicycle bell. In seconds, the infiltration crew slid right behind the folding banner armed with spare {plural_noun_1} and a clean index card.\n\nThree minutes later, the original recipe card rested safely back inside its tin box, and the rival captain never even paused his brag speech. The lead baker whispered, \"{exclamation_1}!\" and passed around celebratory mints before anyone noticed the extra plate of brownies mysteriously missing from their own tray."
+  },
+  {
+    "id": "mystery_024",
+    "title": "The Symphony Hall Kazoo Conspiracy",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., the Grand Philharmonic, the balcony box, tuba alley"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., velvet, dramatic, suspicious"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., baton, tuning fork, chandelier"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., bzzzz-toot, ka-pow, dramatic organ chord"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., kazoos, bowties, sheet music pages"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., percussionist, usher, ticket collector"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., horrified, baffled, weirdly impressed"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., tuxedo vest, sparkly cape, polka-dot tie"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., ear, left knee, nose"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., tiptoeing, juggling, conducting"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., sparkling cider, ink, throat tea"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 88, 5, 300"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., pigeon, ferret, theatrical goose"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Beethoven, Bugs Bunny, Carmen Sandiego"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., sheepishly, dramatically, swiftly"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., confessed, vaulted, applauded"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Encore cancelled, Great sharps and flats, Halt"
+      }
+    ],
+    "template": "Fog curled around the marble pillars of {place_1} as opening night ticked toward curtain call. Inside the conductor's {adj_1} dressing room, chaos had already struck: the priceless antique ivory {object_1} was gone! Even worse, when the violinists snapped open their cases during warm-ups, a loud chorus of buzzing {sound_1} echoed off the balcony because every bow had been swapped for neon plastic {plural_noun_1}.\n\nI flashed my notepad and interviewed the trembling {job_1} backstage, who looked both completely {emotion_1} and slightly amused. Tucked behind the kettle drums lay a stray sequined button torn from one fancy {clothing_1}, dusted lightly with chalk from the upper rafters. I tilted my {body_part_1} toward the catwalk, caught the faint squeak of rubber sneakers, and spotted a shadowy prankster busy {verb_ing_1} right beside the stage spotlight.\n\nCarefully, I edged past a velvet curtain and tipped over an open mug of warm {liquid_1} directly onto the floorboard crease. The culprit bolted down {num_1} winding marble stairs, tripping neatly over a plush mascot costume shaped like a royal {animal_1}. Out rolled the missing ivory baton, gleaming politely under the brass exit sign like a treasure waiting for a curtain bow.\n\nWhen the spotlight swung onto the hallway, everyone gasped. It was not some international art thief—it was the rival youth band director channeling the mischievous spirit of {celeb_1} just to spice up the finale! Lowering the stolen wand {adverb_1}, the mastermind finally {verb_past_1} to planting the prank instruments because the city orchestra had skipped the goofy polka encore three years running.\n\nI snapped my notebook shut, adjusted my hat, and shouted, \"{exclamation_1}!\" Instead of calling the police, the maestro grinned, lifted the rescued baton, and invited the whole crowd to hum along. It went down in local history as the only sold-out symphony finale performed entirely with buzzing harmony and zero dignified silence."
+  },
+  {
+    "id": "mystery_025",
+    "title": "Operation Marble Bust at the Botanical Conservatory",
+    "category": "Mystery & Heist",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., colossal, glossy, overconfident"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 4, 19, 300"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., the Glass Conservatory, fern canyon, tulip vault"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pumpkin, watermelon, artichoke"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., turtleneck, gardening glove, poncho"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., botanist, locksmith, acrobat"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., wheelbarrow, tape measure, plunger"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., hoist, swap, catapult"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., pssshhht, splat, gong"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., orchid mist, muddy rain, lemonade"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., iguana, flamingo, chubby squirrel"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, kneecap, ponytail"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., waddling, yodeling, balancing"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., pinecones, rubber boots, ferns"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Tom Cruise, Pavarotti, Inspector Gadget"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., horrified, relieved, weirdly proud"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, sideways, gracefully"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Abort the melon, Great compost, Bravo"
+      }
+    ],
+    "template": "The blueprint rolled across the greenhouse floor called for {adj_1} nerves and zero clumsiness. At exactly midnight, {num_1} wildly overqualified amateur pranksters slipped past the iron gate of {place_1}. Their mission was simple on paper: borrow the mayor's trophy-winning giant {food_1} before sunrise and leave an exact papier-mâché decoy in its place so the county fair judges would never guess a thing.\n\nEvery team member sported a tactical black {clothing_1} and carried one ridiculous specialty tool. The crew's self-proclaimed master {job_1} gripped a gleaming titanium {object_1}, ready to gently {verb_base_1} the prized harvest off its velvet cushion. For sixty glorious seconds, the switch went smoother than butter on a warm biscuit.\n\nThen the automated midnight sprinklers hissed awake with a thunderous {sound_1}, soaking the entire dome in chilly {liquid_1}. The cardboard decoy immediately sagged like a sleepy {animal_1} in the rain, tilting slowly toward my {body_part_1}. Before we could catch it, the whole squad was frantically {verb_ing_1} across slippery moss while clutching soaked paper {plural_noun_1} like priceless jewels.\n\nWorst of all, footsteps echoed down the brick walkway—the night watchman was arriving early, belting dramatic opera high notes loud enough to rival {celeb_1}! Feeling thoroughly {emotion_1}, we dove behind a hedge of oversized palms and watched the flashlight beam sweep inches past our boots. Amazingly, the watchman stopped dead in his tracks, squinted at the lumpy wet decoy, smiled warmly, and gave it two approving pats for looking so wonderfully glossy.\n\nThe moment his humming faded toward the lobby, we crept back {adverb_1}, gently traded the damp decoy back out, and returned the real champion harvest right where it belonged. As we scrambled over the back fence, our captain sighed and whispered, \"{exclamation_1}!\" Next morning, the mayor's entry won the blue ribbon anyway—and nobody ever figured out why three damp garden gnomes were wearing tiny black knit hats."
+  }
+]

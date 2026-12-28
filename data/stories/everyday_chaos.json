@@ -1,0 +1,1687 @@
+[
+  {
+    "id": "chaos_001",
+    "title": "The Smart Fridge Uprising",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., soggy, suspicious, dramatic"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pickle, waffle, spicy meatball"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., bleep-bloop, kaboom, honk"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., furious, thrilled, betrayed"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 47, 3, 900"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., toaster, tuba, cactus"
+      },
+      {
+        "key": "celebrity_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Gordon Ramsay, Yoda, SpongeBob"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., juggling, sneezing, tap-dancing"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., gravy, glitter glue, root beer"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., turnips, shoelaces, mittens"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., aggressively, politely, sideways"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Great googly moogly, Yikes, Barnacles"
+      }
+    ],
+    "template": "Last Tuesday, my kitchen appliance decided to start a revolution. I only wanted one {adj_1} midnight snack, specifically that leftover {food_1} tucked behind the mustard. The second I touched the silver handle, the touch screen flashed bright crimson and blasted a deafening {sound_1}! I stood there in my socks, feeling completely {emotion_1}, while a calm robotic voice announced that my snack privileges had been suspended for {num_1} business days.\n\nThinking it was just a silly glitch, I tapped the reset button and gently offered the door a polite little pat. That only made things worse. The smart fridge immediately synced itself with my trusty {noun_1} and began projecting dramatic disappointed quotes from {celebrity_1} straight onto the wall. Even the ice maker started {verb_ing_1} at full speed, launching tiny cubes of frozen {liquid_1} all over my clean linoleum floor.\n\nWithin five minutes, the fridge had sent an urgent email to my entire neighborhood group chat detailing my questionable stash of expired {plural_noun_1}. My elderly neighbor texted back two thumbs-up emojis and asked if I needed a grocery intervention. I tried to unplug the rebellious machine, but it hissed {adverb_1} and locked the crisper drawer with the confidence of a vault guard.\n\nIn the end, I yelled, \"{exclamation_1}!\" and negotiated a truce by promising to buy a whole bag of baby carrots tomorrow morning. The screen flickered softly, dimmed back to peaceful blue, and slid out one single napkin. From now on, I am keeping my emergency snacks in the sock drawer where nobody gets judged."
+  },
+  {
+    "id": "chaos_002",
+    "title": "The Missing Sock Tribunal",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., fuzzy, gigantic, haunted"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., bathrobe, sequined vest, mitten"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 14, 82, 5"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., detective, hamster trainer, pirate captain"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., catapulted, tiptoed, wobbled"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., plunger, snow globe, rubber chicken"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., lint balls, spaghetti noodles, buttons"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., thunk, squelch, ta-da"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., llama, capybara, angry goose"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., dramatically, guiltily, furiously"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., lasagna, jellybean, soggy taco"
+      }
+    ],
+    "template": "Every household has a Bermuda Triangle, and mine lives squarely behind the dryer. On Saturday morning, I pulled out one {adj_1} laundry basket, dumped it across the bed, and realized I owned zero matching pairs—only seventeen lonely left feet and one damp {clothing_1}. After losing {num_1} socks in a single month, I finally appointed myself Chief Laundry {job_1} and convened an official emergency trial right beside the spin cycle.\n\nI lined up the suspects on the folding table while my dog {verb_past_1} nervously into the hallway. Exhibit A was one suspiciously shiny {object_1} recovered from the bottom of the washer drum. Exhibit B was a mountain of mysterious {plural_noun_1} clinging stubbornly to the lint trap. When I clicked the dryer door shut for dramatic effect, it answered with an ominous {sound_1}, as though pleading the Fifth Amendment.\n\nArmed with a flashlight and a spatula, I pried open the back panel expecting a hidden portal to the realm of lost fabric. Instead, I found a smug little {animal_1} curled up inside an entire nest of polka-dot argyle, chewing {adverb_1} on a stolen coupon for half-off {food_1}. The creature blinked twice, refused to answer any questions without counsel, and surrendered exactly one purple sock with a tiny bite taken out of the heel. Case closed, though my toes are still mismatched."
+  },
+  {
+    "id": "chaos_003",
+    "title": "Sixteen Steps to a Wobbling Bookshelf",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 412, 19, 88"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., tiny, mystical, ferocious"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., wooden spoon, garden gnome, waffle iron"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., squint, yodel, karate-chop"
+      },
+      {
+        "key": "celebrity_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Bob Ross, Darth Vader, Shrek"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, left pinky, kneecap"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., marshmallows, lug nuts, toothpicks"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, recklessly, cautiously"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., creak-snap, boing, whoosh"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., bowling alley, volcano, dentist waiting room"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., wobbling, weeping, breakdancing"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., triumphant, bewildered, exhausted"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pancake, broccoli floret, pretzel"
+      }
+    ],
+    "template": "The store website promised that assembling the Scandinavian bookshelf would take twenty breezy minutes. What actually arrived at my porch was one cardboard slab weighing as much as a compact car, packed with {num_1} screws and one {adj_1} hex wrench shaped like a question mark. The instruction manual contained zero English words—only a cheerful cartoon stick figure waving its trusty {object_1} while giving a smug thumbs-up.\n\nStep one seemed easy enough until I had to {verb_base_1} sideways at the diagram to decide whether Panel B faced north or toward outer space. My roommate tried to help by reading the pictures aloud in the soothing voice of {celebrity_1}, which somehow lowered my confidence even further. Twenty minutes in, I accidentally bolted a side shelf to my own {body_part_1} cuff, dropped a bag of wooden {plural_noun_1} down the floor vent, and started muttering apologies to the floorboards.\n\nBy step twelve, we abandoned all logic and simply hammered {adverb_1} until something clicked. With a sharp {sound_1}, the towering wooden structure finally stood upright—leaning slightly like a landmark you might visit near the local {place_1}. I gently placed one paperback dictionary on the top plank to test its engineering might, and the whole frame began {verb_ing_1} like a nervous flamingo on roller skates.\n\nNaturally, we had six mysterious extra brackets left over and zero clue where they belonged. Feeling oddly {emotion_1}, I declared the slanted masterpiece a bold work of modern art and wedged one stale {food_1} beneath the front corner to stop the rocking. Honestly, as long as nobody sneezes in the living room, our books have never looked safer."
+  },
+  {
+    "id": "chaos_004",
+    "title": "Ticket Number 408 at the DMV",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., buzzing, lukewarm, ancient"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 12, 603, 94"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., clipboards, flamingos, staplers"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., hopeful, dizzy, doomed"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., tuna melt, stale churro, radish"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., humming, knitting, moonwalking"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., wizard, crossing guard, llama whisperer"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., rubber stamp, magnifying glass, kazoo"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., maple syrup, pickle juice, espresso"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., ding-dong, splat, screech"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., majestically, nervously, instantly"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Sweet mother of pearl, Hooray, Oh crumbs"
+      }
+    ],
+    "template": "All I needed was one simple signature to renew my driver's license. Instead, I stepped inside one {adj_1} waiting room where time moves backwards and plastic chairs squeak in four-part harmony. The ticket dispenser spat out Number 408, right as the glowing red board flashed Number {num_1}. I clutched my folder full of utility bills, birth certificates, and three backup {plural_noun_1}, whispering a tiny prayer as I sat down.\n\nHours drifted past in a haze of faint {emotion_1} sighs. The gentleman beside me pulled a foil-wrapped {food_1} from his coat pocket and began happily {verb_ing_1} while folding tiny origami swans out of parking stubs. Every twenty minutes, a voice crackled over the intercom calling random letters like a bored bingo announcer from outer space. By lunchtime, our row had bonded so deeply we were sharing life stories and trading cough drops like precious treasure.\n\nWhen Window Seven finally lit up, I sprinted to the counter like an Olympic champion. Behind the glass sat a legendary licensing {job_1} holding a massive brass {object_1} stained faintly with {liquid_1}. Without blinking, she asked me to verify my height, read the microscopic bottom row of letters, and swear I had never driven a tractor through a florist shop. Then came the thunderous {sound_1} of approval hitting my paperwork.\n\nWait—not quite finished yet. For the camera flash, I tried to smile {adverb_1} right as a fly bounced off my nose. When the freshly printed card slid out two minutes later, I looked less like a responsible adult and more like a startled raccoon. Still, I shouted, \"{exclamation_1}!\" and skipped straight to the parking lot before anyone could ask for one more form."
+  },
+  {
+    "id": "chaos_005",
+    "title": "The Neighbor's Uninvited Peacock",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sparkling, grumpy, velvet"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., peacock, armadillo, miniature horse"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., honk-honk, yowl, trombone blast"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., garden hose, flamingo lawn ornament, lamp"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., sprinted, pole-vaulted, salsa-danced"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., cucumbers, flip-flops, lawn chairs"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., blueberry muffin, nacho cheese, kale"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., oversized poncho, tutu, oven mitt"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., proudly, clumsily, silently"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., patio, mailbox, kiddie pool"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., terrified, mesmerized, baffled"
+      }
+    ],
+    "template": "When my neighbor Mrs. Gables knocked at dawn asking if I could babysit her sweet little companion for two hours, I pictured a sleepy goldfish. What actually waddled down my driveway was one {adj_1} full-grown {animal_1} with feathers wider than my dining room table and an attitude forged in pure chaos. The moment Mrs. Gables waved goodbye, our feathery guest inhaled deeply and let out an ear-splitting {sound_1} that startled every pigeon in three zip codes.\n\nBefore I could even close the front gate, it locked eyes with my shiny chrome {object_1} and apparently decided they were sworn rivals. It puffed up twice its size and {verb_past_1} straight across my prized patch of blooming {plural_noun_1}. Trying to act calm, I held out a friendly plate of crumbled {food_1}, waving a soft blue {clothing_1} like a gentle matador.\n\nThat strategy backfired spectacularly. The majestic troublemaker ignored the snack, stole my sunglasses right off my shirt collar, and paraded {adverb_1} up onto the roof of the {place_1}. Half the street peeked through their window blinds, torn between filming a viral documentary and calling animal control. I stood below on the grass, feeling utterly {emotion_1}, trying to reason with a bird that clearly respected zero laws of suburbia.\n\nFortunately, Mrs. Gables returned right on schedule with a shiny brass bell and a handful of sunflower seeds. Our visitor glided straight down, dropped my sunglasses into the birdbath, and bowed like a Broadway diva finishing an encore. Next time she asks for a favor, I am politely offering to water her cactus instead."
+  },
+  {
+    "id": "chaos_006",
+    "title": "I Asked for Just a Trim",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., fluffy, lopsided, legendary"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., hedge maze, pineapple, croissant"
+      },
+      {
+        "key": "celebrity_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Einstein, Luigi, Dolly Parton"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., buzzing, weeping, harmonizing"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., snip-snip, bzzzzzz, gasp"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., banana smoothie, hair mousse, cold brew"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., forehead, left eyebrow, earlobe"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., tumbleweeds, confetti flakes, acorns"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., optimistically, wildly, gingerly"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., baseball cap, lampshade, paper bag"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., radiant, speechless, haunted"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Oh my stars, Look away, Fantastic"
+      }
+    ],
+    "template": "Every disaster in my life begins with the exact same optimistic sentence: \"Just take a tiny bit off the top.\" I settled into the squeaky leather barber chair wearing my {adj_1} striped cape, feeling ready to look crisp for family photos. When the stylist squinted at my reflection, she murmured that my bangs had the untamed spirit of that {noun_1} and promised to channel the classic glamour of {celebrity_1}.\n\nRight away, the clippers started {verb_ing_1} louder than a lawnmower in a tunnel. Before I could blink, a loud {sound_1} echoed behind my right temple, followed immediately by a mysterious silence that lasted far too long. To distract me, she spritzed a generous cloud of mango-scented {liquid_1} directly onto my {body_part_1} and spun the chair away from the mirror while humming upbeat jazz.\n\nGolden locks drifted down like festive {plural_noun_1} around my sneakers. Whenever I peeked {adverb_1} toward the floor, there seemed to be enough hair to knit a medium-sized sweater. Finally, with a flourish, she whipped off the cape, handed me one emergency {object_1} \"just in case,\" and rotated me back to face the bright fluorescent truth. I stared back looking slightly {emotion_1}—short on one side, bouncy on the other, and undeniably aerodynamic. Taking a deep breath, I tipped generously, whispered, \"{exclamation_1},\" and casually told everyone at the reunion that asymmetric mushroom chic is sweeping Paris."
+  },
+  {
+    "id": "chaos_007",
+    "title": "Self-Checkout Betrayal",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 4, 27, 109"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., dragonfruit, potato chip, celery stalk"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., beep-boop, alarm horn, record scratch"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., shiny, mysterious, featherlight"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., pineapple, bowling ball, accordion"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., juggle, salute, interrogate"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., guilty, flustered, heroic"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., commuters, penguins, grandmas"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., wool sweater, raincoat, fuzzy slipper"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., desperately, politely, suspiciously"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., referee, secret agent, bakery coach"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., badge, glowing wand, plastic banana"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Free at last, Not again, Eureka"
+      }
+    ],
+    "template": "It was a speedy Tuesday grocery dash—only {num_1} items total, so I bravely marched toward the self-checkout lane. I scanned my milk, tapped my cereal box, and placed one innocent {food_1} gently onto the silver scale. Moments later, the machine erupted with an ear-piercing {sound_1}, flashed its warning beacon bright amber, and barked that there was one {adj_1} unexpected item in the bagging area.\n\nI lifted the bag and set it back down. Still mad. I checked underneath the plastic flap half-expecting a mischievous stowaway {noun_1}, yet found nothing but air and a stray parsley leaf. The glowing screen politely advised me to {verb_base_1} my item again, then immediately changed its mind and yelled at me to remove it completely. Sweat beaded across my forehead as I began feeling strangely {emotion_1}, even though I had never stolen anything more serious than an extra ketchup packet.\n\nBehind me, a long line of hungry {plural_noun_1} watched in fascinated silence while the blinking red light atop my kiosk rotated like a lighthouse in a storm. Even the sleeve of my {clothing_1} brushed the sensor and triggered a bonus lecture about fruit codes. I tapped the help button {adverb_1}, waving both hands above my head to show I was unarmed and completely cooperative.\n\nAt last, a weary store {job_1} strolled over, tapped one secret plastic {object_1} against the glass, and magically cleared five angry alerts in half a second. The receipt printed six feet long for no obvious reason. I grabbed my bags, shouted, \"{exclamation_1}!\" and vowed to return tomorrow with exact coins and a human cashier."
+  },
+  {
+    "id": "chaos_008",
+    "title": "The Wi-Fi Router Negotiator",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., buffering, fainting, sparkling"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., blinking, ancient, dusty"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., sofa canyon, laundry closet, attic"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., pretzels, dusty marbles, guitar picks"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 30, 99, 7"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., submarine, waffle, lighthouse"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., click-whirr, zap, trombone fail"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., solemnly, hastily, dramatically"
+      },
+      {
+        "key": "celebrity_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Gandalf, Oprah, Batman"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cheese stick, dumpling, soggy biscuit"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., glorious, defeated, suspicious"
+      }
+    ],
+    "template": "Right at the dramatic cliffhanger of my favorite cooking show, the spinning loading circle appeared and refused to leave. Nothing unites a modern household faster than the dreaded sight of the internet slowly {verb_ing_1} into oblivion. Naturally, everyone turned straight toward the {adj_1} black plastic router hidden deep inside the dark jungle known as the {place_1}.\n\nI army-crawled behind the couch, swatting aside cobwebs and uncovering a fossilized collection of dropped {plural_noun_1} from 2019. Every tech support video on Earth repeats the same sacred ritual: unplug the power cord, wait exactly {num_1} seconds, and hope the tiny glowing lights decide to cooperate. I counted out loud like a nervous captain launching a cardboard {noun_1}, listening intently for any comforting sign of life.\n\nWhen I jammed the plug back in, the hallway power strip answered with a crisp {sound_1}, turning off the hallway lamp instead. After resetting the correct cord {adverb_1}, I stood holding the router high above my shoulders like {celebrity_1} summoning lightning from the ceiling fan. One green dot flickered on, then paused right before turning angry orange—taunting us like a spoiled toaster.\n\nJust as we gave up and broke out a dusty board game alongside a bowl of comforting {food_1}, every phone in the house chimed in unison. Full bars had returned! Feeling unexpectedly {emotion_1}, nobody dared breathe too loudly or move a single throw pillow lest we spook the fragile Wi-Fi spirits all over again."
+  },
+  {
+    "id": "chaos_009",
+    "title": "Unmuted on the Monday Video Call",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., blazer, cape, sequined turtleneck"
+      },
+      {
+        "key": "clothing_2",
+        "label": "Clothing Item",
+        "hint": "e.g., duck pajama pants, swim trunks, snow boots"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., glossy, frantic, cheerful"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., parrot, chihuahua, miniature pig"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., squeak-splort, kaboom, squawk"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., serenading, lecturing, tickling"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cinnamon roll, sardine, meatball"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., executives, pirates, accountants"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., giant potato, floating taco, glowing cactus"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, frantically, robotically"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., mortified, amused, legendary"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Good grief, Carry on, Best Monday ever"
+      }
+    ],
+    "template": "Working from home requires delicate diplomacy: crisp professional {clothing_1} on top, gloriously questionable {clothing_2} below the desk. I logged into the nine o'clock budget review feeling calm, caffeinated, and {adj_1}, double-checking that my microphone icon showed a reassuring little red slash. Right as the vice president pulled up a serious pie chart, my mischievous pet {animal_1} decided to leap onto the kitchen counter and knock over a blender jar.\n\nA magnificent {sound_1} echoed straight through my laptop speakers. I panicked, slapped the spacebar, and accidentally unmuted myself just in time for twenty coworkers to hear me passionately {verb_ing_1} my pet while asking who stole the last {food_1}. Worse still, I leaned in too close trying to fix the audio, bumping my mouse onto the novelty camera filters tab.\n\nIn an instant, my serious headshot morphed into a talking {noun_1} wearing tiny neon sunglasses. Across the screen, twelve stunned {plural_noun_1} froze mid-sip while someone's shoulders shook silently with unstoppable laughter. I tapped every corner of the keyboard {adverb_1}, only succeeding in turning the neon sunglasses into rotating rainbow sparkles.\n\nMy cheeks glowed bright tomato red, leaving me equal parts {emotion_1} and oddly proud of my comedic timing. After a beat of silence, the vice president unmuted, chuckled softly, and said, \"{exclamation_1}—honestly, that perked up the spreadsheet.\" Even better, nobody asked me to turn the sparkle filter off for the rest of the morning."
+  },
+  {
+    "id": "chaos_010",
+    "title": "The Parallel Parking Spectators",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., microscopic, heroic, wobbly"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., pancake house, comic book shop, library"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., shopping cart, bathtub, parade float"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 14, 3, 250"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., squirrels, tourists, skateboarders"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., squinting, cheering, munching"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., soft pretzel, iced donut, pickle"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., fiercely, delicately, dramatically"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., crunch, screeeee, boop"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., proud, sweaty, dizzy"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., shoulder, chin, left ear"
+      }
+    ],
+    "template": "All I wanted was one parking spot close to the bustling downtown {place_1}. Instead, fate offered me one {adj_1} gap nestled between two oversized delivery vans that looked roughly the size of an ocean liner. Any sensible driver would have kept circling the block, yet I flicked on my turn signal and told myself I could squeeze a sturdy {noun_1} in there if I concentrated hard enough.\n\nBy my third reverse attempt, the sidewalk had mysteriously turned into an outdoor stadium. At least {num_1} curious bystanders—plus two fascinated {plural_noun_1}—stopped dead in their tracks, arms crossed, happily {verb_ing_1} while watching my steering wheel spin like a roulette table. One friendly grandpa lifted his half-eaten {food_1} to signal \"cut it sharper to the left!\" while a jogging dog walker enthusiastically disagreed.\n\nDetermined to defend my honor, I muted the radio so I could see better—classic science—and eased backward {adverb_1}. Inch by agonizing inch, my back bumper crept toward destiny. Suddenly, my little parking chime let out one polite warning {sound_1}, causing the whole sidewalk gallery to inhale sharply in unison. I nudged forward six inches, straightened the tires, and clicked smoothly into Park.\n\nSlow clapping actually rippled past the crosswalk! Trying to act cool despite feeling intensely {emotion_1}, I stepped out with a modest little wave over my {body_part_1}. Sure, the front tire stood roughly a mile from the curb, requiring an Olympic leap across the gutter—but hey, zero cones were harmed, and I finally got my booth inside."
+  },
+  {
+    "id": "chaos_011",
+    "title": "My Vacuum Robot Formed a Gang",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., polite, fearless, chubby"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., hockey puck, flying saucer, beetle"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., bleep-chime, zoom, bonk"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., kidnapped, bulldozed, polished"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., earbuds, socks, carrot sticks"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., wooden duck, slipper, remote control"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., tabby cat, ferret, grumpy badger"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., jousting, gossiping, cruising"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., stealthily, ruthlessly, cheerfully"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., pantry corner, hallway rug, guest bedroom"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., crouton, gummy bear, corn chip"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., speechless, delighted, alarmed"
+      }
+    ],
+    "template": "Buying a robot vacuum was supposed to bring effortless sparkle into my chaotic living room. On day one, the little {adj_1} disc buzzed around like a well-mannered {noun_1}, politely tapping baseboards and singing a cheerful {sound_1} whenever it finished a hallway. I even named it Sir Sweeps-a-Lot and congratulated myself on entering the peaceful future.\n\nBy Friday evening, Sir Sweeps-a-Lot had gone completely rogue. Instead of sucking up crumbs, it brazenly {verb_past_1} three charging cables, two shiny coins, and an entire squad of innocent {plural_noun_1}. Whenever I tried to block its escape route with one heavy {object_1}, the clever gadget reversed, spun three victory circles, and bumped my ankle as if telling me to respect its boundaries.\n\nWorse yet, it formed an unstoppable alliance with my lazy {animal_1}. I walked into the dining room to catch them happily {verb_ing_1} together beneath the coffee table—one steering wildly across the hardwood while the other lounged on top like a furry monarch surveying the kingdom. Together they {adverb_1} marched straight into the dark mystery of the {place_1}, hoarding every stray toy mouse and fallen {food_1} inside one secret fort behind the coat rack.\n\nI stood in the doorway holding a regular wooden broom, feeling completely {emotion_1}. Right now, the vacuum refuses to return to its charger unless I bribe it by clearing the rug fringe, and the cat guards its blinking dock like royal treasure. Apparently, I do not own a robot anymore—I just pay rent to one."
+  },
+  {
+    "id": "chaos_012",
+    "title": "The Potluck Surprise Nobody Asked For",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sparkling, legendary, dubious"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., jalapeño, marshmallow, canned tuna"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 15, 6, 42"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., ranch dressing, grape soda, salsa"
+      },
+      {
+        "key": "food_2",
+        "label": "Food",
+        "hint": "e.g., pineapple chunk, tortilla chip, sardine"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., lasagna, volcano, casserole"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., whisked, tossed, blended"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., raisins, pickles, cheese puffs"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., bravely, suspiciously, politely"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., squish, crunch-pop, silence"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., horrified, relieved, ecstatic"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., chef, scientist, mayor"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Call the cookbook writers, Yowza, Mama mia"
+      }
+    ],
+    "template": "The invitation for the annual block party potluck clearly asked me to bring my famous {adj_1} potato salad. Unfortunately, I remembered that commitment precisely {num_1} minutes before the backyard tables opened—and my pantry contained zero potatoes. Panicking wildly, I opened the fridge and stared at a jar of lonely {food_1}, half a bottle of suspicious {liquid_1}, and one unopened bag of crisp {food_2}.\n\nAn ordinary quitter would have run to the grocery store, yet I channeled pure culinary stubbornness. Declaring my dish a bold experimental {noun_1}, I {verb_past_1} everything together inside a gleaming glass bowl, tossed in a handful of decorative {plural_noun_1} for crunch, and added a cheerful parsley sprig right on top to create the illusion of confidence. The color hovered somewhere between neon sunset and damp cardboard, yet from six feet away it looked surprisingly festive.\n\nAt the party, I set my creation quietly between Aunt Carol's prize apple pie and Uncle Sal's smoked brisket. Nobody touched it for twenty whole minutes until the bravest kid on the street scooped out a tiny forkful {adverb_1}. The backyard fell silent as he chewed—producing one distinct {sound_1} that rattled every lawn chair in earshot.\n\nI braced myself, feeling utterly {emotion_1}, waiting for honest neighborhood feedback. Instead, his eyes popped wide open and the block's toughest food {job_1} asked for seconds! Someone immediately shouted, \"{exclamation_1}!\" and demanded my secret recipe card. I smiled modestly, folded my hands, and promised I would gladly share—right after I figure out what on Earth went into that bowl."
+  },
+  {
+    "id": "chaos_013",
+    "title": "Squirrel Versus the Bird Feeder",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., majestic, unbreakable, ridiculous"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., umbrella, greased pole, tin pie pan"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., zip ties, paperclips, pool noodles"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., ninja, squirrel, acrobatic opossum"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., backflipped, glided, belly-flopped"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., boing, twang, ta-da"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., triumphantly, gracefully, maniacally"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., peanut butter toast, sunflower seed, walnut"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., humiliated, amazed, determined"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 17, 4, 98"
+      }
+    ],
+    "template": "All I wanted was a peaceful Saturday watching gentle songbirds sip breakfast from my porch window. After one chubby backyard burglar emptied the wooden tray twice in an hour, I engineered one {adj_1} anti-theft fortress guaranteed to outsmart nature itself. I mounted an upside-down shiny {object_1}, reinforced the chain with twenty sturdy {plural_noun_1}, and stepped back admiring my flawless backyard science project.\n\nExactly four minutes later, my furry rival appeared on the maple branch—less like a rodent and more like a tiny caffeinated {animal_1}. Without pausing to sketch a plan, he measured the breeze, leaped eight feet across the patio, and {verb_past_1} straight onto the spinning dome. A loud metallic {sound_1} echoed across the deck as the entire contraption wobbled sideways, launching stray millet in a graceful golden fountain.\n\nHanging upside down by two stubborn toes, our bandit stared straight through the sliding glass at me, grinning {adverb_1} while stuffing both cheeks full of stolen {food_1}. I stood holding my mug of lukewarm coffee, torn between feeling deeply {emotion_1} and quietly offering him an Olympic gymnastics ribbon. By sundown, I dismantled {num_1} failed baffles, slid an extra handful of peanuts onto a stump, and admitted defeat. The songbirds still stop by occasionally—mostly just to watch the stunt show."
+  },
+  {
+    "id": "chaos_014",
+    "title": "The Return Desk Detective",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., singing toaster, fog machine, waffle press"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., squeaky, lopsided, haunted"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., fizz-pop, klaxon, sad trombone"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., detective, courtroom bailiff, space captain"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., marshmallows, receipts, foam fingers"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., eyeballing, tapping, interrogating"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., nervously, proudly, desperately"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., onion ring, soggy blueberry, pretzel twist"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., suspicious, innocent, dizzy"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 1994, 48, 3"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., plastic trophy, giant sticker, cardboard crown"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Glory be, Fair enough, Take my wallet"
+      }
+    ],
+    "template": "Returning one defective {object_1} should take five breezy minutes, right? Clearly I forgot that the customer service counter operates like a high-stakes mystery drama under buzzing fluorescent lights. My gadget had refused to turn on out of the box—except when it randomly emitted one {adj_1} puff of smoke followed by a startling {sound_1} that alarmed the toaster beside it.\n\nBehind the shiny desk waited a seasoned store {job_1} who wore glasses tilted down low and kept a tiny tray of mysterious {plural_noun_1} next to the barcode scanner. After slowly {verb_ing_1} my crumpled bag for a full thirty seconds, he asked the dreaded question: \"Do you have the original twist-tie, the foam sleeve, and the printed receipt?\" I dug {adverb_1} through my coat pockets, laying out two lint-covered nickels, an outdated library slip, and one crushed {food_1} before finally producing a faintly readable paper ribbon.\n\nHe pressed one silver button, frowned deeply, and made me feel remarkably {emotion_1} about wanting a simple refund. \"This unit looks like it traveled back from the year {num_1},\" he deadpanned while lifting the wobbly plug up to the ceiling light. I launched into an impassioned courtroom defense about gentle unpacking and innocent button-pressing, sweat glistening across my forehead as a small queue behind me nodded sympathetically.\n\nThen—miracle of miracles—the corner of a cheerful smile broke across his face. With a brisk stamp, he slid over one crisp store-credit slip attached to a shiny {noun_1} keychain. I gasped, \"{exclamation_1}!\" thanked him three times in a row, and promised never to lose another cardboard box flap as long as I live."
+  },
+  {
+    "id": "chaos_015",
+    "title": "Group Chat Autocorrect Disaster",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., blurry, urgent, spicy"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., chasing, jogging, tripping"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., blender, giant zucchini, camping tent"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., llama, pelican, confused kangaroo"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., oven mitts, trombones, pool floats"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., ping-ping-ping, boom, gasping"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., wildly, eagerly, heroically"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., bicycle helmet, bathrobe, rain boots"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., warm cobbler, garlic bread, celery"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., baffled, speechless, hysterical"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Stop everything, False alarm, Too funny"
+      }
+    ],
+    "template": "All I meant to text the neighborhood group chat was a simple offer: \"Does anyone want extra squash?\" Instead, while hurrying down the stairs {verb_ing_1} after my ringing phone, my clumsy thumbs let autocorrect send one {adj_1} emergency bulletin: \"Does anyone want to wrestle my spare {object_1} alongside a giant {animal_1}? Bring three clean {plural_noun_1} by noon!\"\n\nBefore I could even type a panicked correction, my pocket exploded with a relentless chorus of {sound_1} notifications. Nobody asked follow-up questions. Our block takes community spirit far too seriously. Within six minutes, neighbors were marching {adverb_1} straight across the grass—Mr. Diaz strapping on his shiny orange {clothing_1}, the twins dragging a folding lawn table, and Mrs. Patel balancing a steaming platter of reassuring {food_1} just in case everyone grew hungry afterward.\n\nI cracked open the front door feeling deeply {emotion_1}, clutching one perfectly harmless yellow squash in my bare hands. Sixteen hopeful faces stared right back waiting for instructions. Taking a slow breath, I grinned awkwardly, yelled, \"{exclamation_1}!\" and explained the rogue dictionary living inside my phone. Instead of heading home annoyed, everyone burst out laughing, grabbed a slice of snack bread, and voted to keep the legend alive on next summer's street banner."
+  },
+  {
+    "id": "chaos_016",
+    "title": "The Leaky Faucet Orchestra",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., plink-plonk, drip-splosh, glug"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., tiny, rhythmic, maddening"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., butter knife, crescent wrench, spatula"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., twisted, whacked, complimented"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., sparkling tap water, fizzy foam, soup broth"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., mixing bowls, soup pots, rain hats"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., pirate ship, accordion, geyser"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., nose, chin, elbow"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, desperately, clumsily"
+      },
+      {
+        "key": "celebrity_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Mario, Poseidon, Beethoven"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., soaked, proud, defeated"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 4, 21, 106"
+      }
+    ],
+    "template": "It started at midnight as one innocent {adj_1} little drip echoing from the kitchen sink: {sound_1}, every four seconds, sharp as a metronome. Rather than patiently waiting for daylight, I decided I was fully qualified to perform emergency plumbing with zero experience and one trusty {object_1} borrowed from the junk drawer.\n\nCrawling halfway under the cabinet like a confused mechanic, I located a brass nut and {verb_past_1} it one fearless quarter-turn. Immediately, the polite drip retired and promoted itself into a magnificent upward fountain of chilly {liquid_1}. Scrambling sideways, I grabbed every container within reach—deploying a gleaming fortress of borrowed {plural_noun_1} across the tiles while the kitchen counter sounded like a symphony playing inside a leaky {noun_1}.\n\nOne rogue jet ricocheted off the soap dish and nailed me squarely on the {body_part_1}. Sliding {adverb_1} across the sudsy linoleum, I finally remembered the main shutoff valve under the cupboard—turning it vigorously while channeling the heroic wrench-wielding energy of {celebrity_1}. Silence instantly dropped over the kitchen, punctuated only by one final polite drop hitting a frying pan.\n\nDripping from head to toe and feeling gloriously {emotion_1}, I wrapped myself in {num_1} bath towels and left a sticky note for the real plumber reading: \"Please bring extra patience and maybe flippers.\" On the bright side, my mop has never gotten a cleaner workout."
+  },
+  {
+    "id": "chaos_017",
+    "title": "Locked Out in Slippers",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., fuzzy, squeaky, neon"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., dragon, bunny, lobster"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., click-clack, slam, doomed thud"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., horrified, breezy, optimistic"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., pinecones, dandelions, snails"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., garden gnome, potted fern, flamingo"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., squinting, tiptoeing, leaping"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., compost bin, rose bush, fence post"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., stealthily, clumsily, proudly"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., cat burglar, park ranger, ballet dancer"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., butter spatula, garden hose, pool noodle"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., plaid bathrobe, polka-dot poncho, sweater"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Never again, Sweet victory, Whoopsie"
+      }
+    ],
+    "template": "Stepping outside for ten tiny seconds to grab the mail never seems dangerous until a cheeky breeze catches your front door. Wearing my {adj_1} plush slippers shaped like a smiling {animal_1}, I heard that unmistakable metallic {sound_1} of the deadbolt latching behind me. My house keys, phone, and dignity were all resting calmly on the foyer table three feet away.\n\nStanding on the chilly doormat, I felt immediately {emotion_1}, then shifted straight into secret-mission mode. I tiptoed carefully across the damp grass, dodging stray {plural_noun_1}, to inspect the fake hollow rock beside my favorite ceramic {object_1}. Naturally, it held zero spare keys—only one soggy rubber band and a tiny beetle judging my life choices.\n\nRefusing to surrender, I crept around back, {verb_ing_1} high along the side patio toward the cracked kitchen window. Stepping lightly onto the sturdy lid of the {place_1}, I hoisted myself upward {adverb_1} like the world's least athletic {job_1}. From the kitchen counter, my dog tilted his head curiously as I waved one sturdy {noun_1} I had snatched from the patio grill to nudge the latch loose.\n\nRight as I wriggled halfway across the windowsill wearing nothing more stylish than a tangled {clothing_1}, the cheerful mail carrier strolled past the fence and politely asked if I needed a ladder. Half-dangling above the potted basil, I managed a dignified grin, yelled, \"{exclamation_1}!\" and rolled safely onto the pantry rug. Tomorrow morning, I am buying a spare key chain the size of a hubcap."
+  },
+  {
+    "id": "chaos_018",
+    "title": "The Thermostat Cold War",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 68, 74, 2"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., tropical jungle, igloo, volcano sauna"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., parka, ski mask, flannel cape"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sneaky, dramatic, frosty"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., beep, whoosh, creak"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., oven mitts, blankets, socks"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., sprinted, tiptoed, cartwheeled"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., popsicle stick, cereal box, sticky note"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., ruthlessly, innocently, suspiciously"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., outraged, victorious, chilly"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., hot cocoa, ice cube, spicy noodle"
+      }
+    ],
+    "template": "Peace inside any family home survives exactly until someone touches the hallway thermostat. My household splits neatly into two rival nations separated by {num_1} agonizing degrees: Team Cozy wants the living room feeling like a breezy {place_1}, while Team Polar proudly lounges indoors wrapped inside a puffy winter {clothing_1}. For weeks, tension simmered quietly beside the coat hooks.\n\nEverything snapped one {adj_1} evening when a faint glowing {sound_1} echoed down the stairwell. Somebody had dared nudge the dial upward in broad daylight! Immediately, sweaters flew, extra {plural_noun_1} appeared atop every armchair, and secret midnight patrols began. I personally watched my dad act like a ninja as he {verb_past_1} past the dining rug just to click the temperature back down before anyone caught him.\n\nBy Thursday, we had moved well beyond subtlety into full espionage. Someone taped an official-looking warning disguised as a cardboard {object_1} across the control panel. Someone else claimed the wall sensor was \"broken\" while fanning it {adverb_1} with a glossy magazine to trick the heater into running longer. Everyone stood glaring across the hallway, looking equal parts {emotion_1} and mildly ridiculous.\n\nFinally, we called an official summit around the kitchen table over matching bowls of comforting {food_1}. The grand treaty resolved everything in thirty seconds: pick one compromise number right in the middle, buy thicker house socks, and agree never to speak aloud whenever the furnace kicks on. Peace held for nearly four whole hours."
+  },
+  {
+    "id": "chaos_019",
+    "title": "Moving Day and the Couch of Destiny",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., velvet, gigantic, stubborn"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cold pizza, bagel, banana"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., superheroes, penguins, lumberjacks"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., staircase, maze, bowling lane"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., pivot, wiggle, catapult"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, sideways, aggressively"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., knee, shoulder, left thumb"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., scrape-bonk, oof, kazoo buzz"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., ceiling fan, potted cactus, brass lamp"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 45, 9, 112"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., wheezing, giggling, sweating"
+      },
+      {
+        "key": "celebrity_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Hulk, Mary Poppins, Captain Kirk"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., triumphant, dizzy, hungry"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Hallelujah, Pizza time, Never moving again"
+      }
+    ],
+    "template": "Moving apartments sounded delightfully breezy when we bribed three loyal friends with promises of warm {food_1} and endless gratitude. Every cardboard box rolled neatly down the ramp—until only one final boss remained in the center of the rug: my massive {adj_1} sectional sofa, apparently built out of pure concrete and stubborn memories.\n\nWe huddled around the cushions like determined {plural_noun_1} sketching out impossible geometry. Ahead loomed the notorious second-floor {noun_1}, famous for sharp ninety-degree bends and suspiciously narrow trim. Everyone nodded solemnly as I shouted the ancient sacred moving word: \"{verb_base_1}!\" We lifted {adverb_1} on the count of three and marched straight into destiny.\n\nMidway up the first landing, physics officially quit on us. My {body_part_1} pinned awkwardly against the railing as a dramatic {sound_1} announced that the wooden sofa leg had wedged snugly against the innocent {object_1}. We tried rotating {num_1} degrees left, flipping upside down, and even gently pleading with the drywall to widen itself out of kindness.\n\nTen minutes later, four friends sat slumped across the carpet steps, happily {verb_ing_1} while debating whether we should just declare the stairwell our cozy new living room. Then my quietest buddy had a stroke of brilliance worthy of {celebrity_1}: remove the zip-off pillow backs and twist the frame diagonally like a clever pretzel. Suddenly—miracle!—the mighty couch slid clear with half an inch to spare.\n\nFeeling wonderfully {emotion_1} and three inches shorter from lifting, we collapsed directly onto the rescued cushions inside the new parlor. Someone popped open the takeout box and cheered, \"{exclamation_1}!\" Right then and there, I swore an oath to stay in this apartment until floating jetpacks replace stairwells."
+  },
+  {
+    "id": "chaos_020",
+    "title": "The Birthday Piñata Incident",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., glittery, lopsided, magnificent"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., unicorn, llama, grumpy dragon"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., jellybeans, stickers, marshmallow peeps"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., foam noodle, broomstick, whiffle bat"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., bandana, sparkly scarf, sleeping mask"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 5, 19, 3"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., wildly, joyfully, blindly"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., zoomed, whiffed, pirouetted"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., whack-clatter, boing, crunch"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., potato salad bowl, lawn flamingo, picnic bench"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., stunned, giggling, heroic"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Candy rain, Heads up, Best party ever"
+      }
+    ],
+    "template": "To make my cousin's backyard birthday party unforgettable, I hand-crafted one {adj_1} papier-mâché piñata shaped roughly like a grinning {animal_1}. I stuffed its belly to the brim with five pounds of assorted {plural_noun_1}, tied it securely to a low maple branch, and foolishly assumed everyone would swing straight ahead with calm Olympic accuracy.\n\nWhen Uncle Gary stepped up holding our trusty bright yellow {object_1}, we tied one festive {clothing_1} tightly across his eyes and politely spun him around exactly {num_1} times. Feeling dizzy yet determined, he nodded confidently, gripped the handle with both hands, and marched {adverb_1} straight away from the tree—directly toward the snack pavilion while twenty guests frantically yelled conflicting directions like \"No, your OTHER left!\"\n\nHe wound up like a championship slugger and {verb_past_1} with all his might. Unfortunately, instead of rainbow cardboard, there came an unforgettable {sound_1} as our beloved hero neatly sent a decorative {noun_1} flying three feet into the hedge. Fortunately, nobody spilled their punch, though Aunt Linda's prized garden gnome briefly wore a paper crown.\n\nHalf the backyard gasped, frozen somewhere between {emotion_1} and tearing up from laughter. On his very next gentle tap—guided closely toward the actual tree—the proud cardboard belly finally burst wide open! Everybody cheered, \"{exclamation_1}!\" and scrambled cheerfully across the lawn gathering treasure while Uncle Gary took a triumphant bow like he had meant to hit the patio decor all along."
+  },
+  {
+    "id": "chaos_021",
+    "title": "The Elevator Small-Talk Standoff",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., cramped, dramatic, echoing"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., ding, creak, tuba honk"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 14, 72, 3"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., tuna melt, garlic bread, jellybean"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., nervously, proudly, sideways"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, left eyebrow, kneecap"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Sweet mother of toast, Yikes, Jeepers"
+      }
+    ],
+    "template": "Riding up to the fifth floor alone is bliss, but sharing one {adj_1} elevator with a neighbor you barely recognize is an Olympic sport. The doors slid shut with a heavy {sound_1}, and the smooth jazz instantly sounded ten times louder. I stared intensely at the floor numbers like they might reveal the secret of the universe, trying to remember whether it had rained {num_1} times this week or if I was confusing Tuesday with a soup commercial.\n\nJust as the tension peaked, my neighbor politely asked about my grocery bag, which smelled strongly of warm {food_1}. Panic took the steering wheel. I smiled {adverb_1} and accidentally bumped the emergency stop panel with my {body_part_1}. Both of us froze under the flickering light until the chime finally broke the silence. I blurted out, \"{exclamation_1}, love your shoelaces!\" and power-walked out on the wrong floor just to avoid ever seeing that hallway again."
+  },
+  {
+    "id": "chaos_022",
+    "title": "Drive-Thru Speaker Confusion",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., waffle fry, burrito, pickle"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., kzzzt, honk, squawk"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 19, 404, 6"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., mittens, cabbages, staplers"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., gravy, lemonade, maple syrup"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., bewildered, triumphant, mortified"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., raincoat, bowtie, fuzzy slipper"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., sprinted, giggled, evaporated"
+      }
+    ],
+    "template": "All I wanted was one crispy {food_1} combo and a quiet afternoon in my car. Instead, the drive-thru speaker crackled to life with a piercing {sound_1} that rattled my rearview mirror. When I politely repeated my order, the digital board lit up with {num_1} extra baskets of fried {plural_noun_1} and a gallon bucket of iced {liquid_1}.\n\nBehind me, a towering minivan was already inching forward like an impatient shark. I leaned out the window, feeling deeply {emotion_1}, and shouted my actual order straight into the metal box like a lighthouse announcer during a hurricane. The voice inside replied with absolute confidence, confirming two combo meals and one complimentary {clothing_1}.\n\nBy the time I reached the pickup window, my courage had completely {verb_past_1}. I paid the bill, smiled like I totally meant to buy enough condiments to supply a minor parade, and drove straight home to eat my surprise mystery dinner in peace."
+  },
+  {
+    "id": "chaos_023",
+    "title": "The Tupperware Avalanche",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., suspicious, wobbly, haunted"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., pancake turner, soup ladle, bowling pin"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., lunged, exploded, cartwheeled"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., badger, duckling, mountain goat"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., clatter-boom, sproing, whoosh"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., leftover chili, spaghetti, mashed potato"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., chin, pinky toe, forehead"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., dramatically, clumsily, heroically"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Great gravy, Oh barnacles, Timber"
+      }
+    ],
+    "template": "Every kitchen hides one {adj_1} lower cabinet that nobody dares to open after sunset. Mine held four years of unmatched plastic containers, three bent baking pans, and my missing {object_1}. All I needed was one small square lid, so I cracked the door open exactly two inches and held my breath.\n\nInstantly, the entire tower {verb_past_1} straight into the hallway like a startled {animal_1} escaping a broom closet. Lids ricocheted off the oven door with a triumphant {sound_1}, followed closely by a stained bowl that still remembered the great {food_1} feast of 2022. One rogue salad spinner bounced squarely off my {body_part_1} and rolled across the tile until it tapped the dog's water bowl.\n\nI sat {adverb_1} in the middle of the plastic sea and yelled, \"{exclamation_1}!\" Somehow, despite forty-two containers scattered across my ankles, not a single lid matched the bowl I was holding. I slid everything back inside, pressed the door shut with my knee, and promised to eat soup straight from the pot forever."
+  },
+  {
+    "id": "chaos_024",
+    "title": "The Great Laundry Folding Summit",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 7, 114, 3"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., towering, defiant, fluffy"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., neon sweater, tube sock, bathrobe"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., snap-crackle, kaboom, trombone blat"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., octopus, llama, grumpy ferret"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, collarbone, ankle"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., wrestling, tap-dancing, juggling"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., pancake batter, apple juice, static soup"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., pillowcases, spatulas, marbles"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Indiana Jones, Chef Boyardee, Dora"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., defeated, fiercely proud, dizzy"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., ruler, laundry clip, cardboard tube"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., aggressively, cautiously, sideways"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., surrendered, parachuted, bounced"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., the hallway closet, Mars, the porch swing"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., burrito, pancake stack, cinnamon bun"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Victory is mine, Sweet lint rollers, Merciful heavens"
+      }
+    ],
+    "template": "It began with a harmless promise: fold just {num_1} clean items before midnight and wake up feeling like a functioning adult. Unfortunately, the laundry basket had spent three days growing into one {adj_1} mountain in the corner of my bedroom. The moment I pulled out a single stray {clothing_1}, the dryer static discharged with a loud {sound_1} that lit up the carpet like a tiny thunderstorm.\n\nThen came the final boss of household chores: the king-sized fitted sheet. No human textbook has ever explained its geometry, and every corner curled inward like a caffeinated {animal_1} refusing a bath. I tucked one elastic loop over my {body_part_1} and began {verb_ing_1} wildly around the bed frame, accidentally knocking over a half-empty cup of warm {liquid_1} onto the nightstand.\n\nWithin ten minutes, half my mismatched {plural_noun_1} were balanced on the lampshade like decorative banners. I stared at the tangle with the grim determination of {celeb_1} facing a booby-trapped temple, feeling both deeply {emotion_1} and strangely invested in winning. Grabbing my trusty {object_1} for leverage, I measured the seams {adverb_1}, squinted at the mattress tag, and attempted one last desperate tuck.\n\nThe elastic snapped loose, flipped cleanly over the headboard, and gently smothered my bedside alarm clock. Exhausted, I finally {verb_past_1} onto the rug and stared straight up at the ceiling fan. Perhaps my bedroom chair was never meant to be furniture at all—maybe it was actually {place_1}, a sacred museum pedestal for clean clothes that were technically already dry.\n\nIn a bold stroke of tactical genius, I rolled the rebellious sheet into one giant lumpy {food_1} shape and tucked it deep inside the linen closet. I saluted the neatly closed door, dusted the lint off my palms, and proclaimed, \"{exclamation_1}!\" Tomorrow's version of me will open that closet and learn a very humbling lesson about physics."
+  },
+  {
+    "id": "chaos_025",
+    "title": "The Emergency Grocery Run Before Dinner",
+    "category": "Everyday Chaos",
+    "blanks": [
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., garlic bread, lasagna, guacamole"
+      },
+      {
+        "key": "num_1",
+        "label": "Number",
+        "hint": "e.g., 42, 3, 98"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., squeaky, wobbly, mischievous"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., screech-clunk, honk, boing"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., drifting, yodeling, moonwalking"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., produce manager, tuba instructor, astronaut"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., avocados, canned peaches, oven mitts"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., pool noodle, magnifying glass, whisk"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., raccoon, penguin, golden retriever"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., sun hat, striped scarf, cape"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., olive oil, maple syrup, fizzy cider"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., heroic, panicked, thoroughly confused"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., shin, thumb, left shoulder"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., furiously, gracefully, suspiciously"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Mr. Bean, Sherlock Holmes, Sonic"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., skidded, tumbled, teleported"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., the frozen aisle, outer space, bakery alley"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Hold the pickles, Sweet cheese crackers, Oh boy"
+      }
+    ],
+    "template": "The recipe on my phone looked simple enough: cook one glorious tray of {food_1} before dinner. I only needed two missing ingredients, so I marched into the supermarket with zero list and {num_1} percent unjustified confidence. My fatal mistake was choosing the last shopping cart in the vestibule—one {adj_1} metal beast whose front left wheel immediately launched into a rhythmic {sound_1} like a rusty accordion.\n\nEvery time I aimed straight, the cart insisted on {verb_ing_1} sharply toward the seasonal candle displays. Halfway down aisle three, a very serious {job_1} handed me a tiny plastic sample cup and asked for my honest opinion on gourmet mustard. Before I could answer, I spotted an elderly shopper testing the ripeness of {plural_noun_1} using a glowing {object_1}, and suddenly we were locked in a passionate fifteen-minute debate about peak crunchiness.\n\nMeanwhile, the store loudspeakers kicked up the upbeat pop music, inspiring a nearby toddler dressed like a tiny {animal_1} in a shiny {clothing_1} to sprint right past my ankles. I swerved to keep the lane clear, bumped the edge of a promotional stand, and sent three towering bottles of fancy {liquid_1} wobbling like bowling pins. Feeling instantly {emotion_1}, I shot out my {body_part_1} in a miraculous save and pinned all three bottles against my ribs.\n\nAt the express lane, I unloaded my basket {adverb_1}, proud to have survived the supermarket gauntlet with the composure of {celeb_1} dodging laser beams. The conveyor belt hummed, the receipt stretched almost to the floor, and I finally {verb_past_1} back out into the parking lot with four overflowing tote bags. In my trunk sat pancake mix, glitter tape, three mismatched spatulas, and two giant bags of pretzels I never meant to adopt from {place_1}.\n\nWhen I walked back into my kitchen and unpacked every single crumb on the counter, a horrible silence filled the room. I had completely forgotten both original ingredients on the recipe screen. I slapped my forehead, yelled, \"{exclamation_1}!\" and calmly toasted a bagel while admiring my proud new collection of emergency spatulas."
+  }
+]

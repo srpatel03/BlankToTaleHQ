@@ -1,0 +1,497 @@
+[
+  {
+    "id": "pirate_001",
+    "title": "The Parrot's Performance Review",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., squeaky, majestic, overly dramatic" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Gordon Ramsay, Scooby-Doo" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., stale pretzels, banana bread" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 14, 900" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., tap-dancing, napping, yodeling" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., mortified, proud, bewildered" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., wooden spoon, tambourine" }
+    ],
+    "template": "Every Friday at noon, Barnaby the ship's parrot perched on the main mast and delivered the crew's weekly performance review in a voice that sounded far too {adj_1}. Wearing tiny spectacles clipped to his feathers, Barnaby squinted down at Captain {celeb_1} and tapped his clipboard twice. He announced that morale was dipping dangerously low because someone had replaced the emergency crackers with soggy {food_1} for {number_1} straight weeks in a row.\n\nInstead of arguing, the captain stood completely still, looking quietly {emotion_1} while two deckhands nervously stopped {verb_ing_1} behind the anchor winch. Barnaby wrapped up his critique by recommending shorter speeches, fluffier hammocks, and raising the golden {object_1} whenever anyone actually remembered which side was starboard. The crew applauded wildly and immediately voted to put the bird in charge of Tuesday meetings."
+  },
+  {
+    "id": "pirate_002",
+    "title": "Mutiny Over the Snack Locker",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "food_1", "label": "Food", "hint": "e.g., pickles, cinnamon rolls" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., mittens, harmonicas, turnips" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., clang, squelch, honk" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., suspicious, fuzzy, heroic" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Blistering barnacles, Oh fiddlesticks" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., ginger ale, gravy, lemonade" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., dramatically, clumsily, politely" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., crossing guard, muffin baker" }
+    ],
+    "template": "Peace lasted on board the Salty Turnip right until Tuesday breakfast, when First Mate Nora unlocked the pantry and realized all the {food_1} had been mysteriously replaced with neatly stacked {plural_noun_1}. The padlock slammed shut with a sharp {sound_1}, and within ten seconds half the crew gathered on deck waving ladles and looking thoroughly {adj_1}. One sailor leaped onto a barrel, shouted \"{exclamation_1}!\" and declared an official snack-based mutiny until proper provisions returned.\n\nBefore anyone could actually turn the ship around, the quartermaster marched up {adverb_1} holding two foaming mugs of {liquid_1} and a hastily scribbled truce agreement. After five minutes of passionate bargaining, everybody signed the treaty, appointing the cabin cat as temporary Chief Snack {job_1}. The mutiny ended right in time for second breakfast, which everybody agreed tasted much better with zero cannon fire."
+  },
+  {
+    "id": "pirate_003",
+    "title": "The Polite Kraken at Tea Time",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., splash, trombone, bloop" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., polka-dot scarf, raincoat" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., chamomile tea, maple syrup" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., shortbread cookies, onion rings" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., dazzling, grumpy, velvety" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., curtsied, moonwalked, sneezed" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., teapot, parasol, cactus" }
+    ],
+    "template": "Just as the afternoon breeze died down, eight enormous tentacles rose beside the starboard railing with a remarkably gentle {sound_1}. The terrified sailors grabbed their brooms, only to freeze when the giant kraken delicately adjusted its ruffled {clothing_1} and cleared its throat twice. In a soft, melodic baritone, it apologized for interrupting their drift and asked whether anyone aboard could spare two cups of warm {liquid_1}.\n\nThinking quickly, the ship's cook rushed out with the silver tray of {food_1} and offered the sea monster their finest porcelain mug. The kraken tasted one bite, beamed with pure joy, and pronounced the frosting surprisingly {adj_1} for open-ocean baking.\n\nTo say thank you, the giant visitor {verb_past_1} beneath the bow, leaving behind a floating wicker gift basket shaped like a giant {noun_1}. Ever since that afternoon, the crew refuses to sail past the reef without fresh napkins and polite manners."
+  },
+  {
+    "id": "pirate_004",
+    "title": "Message in a Wrong Bottle",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., crusty, sparkling, wobbly" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., left ear, kneecap, pinky toe" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., bath sponges, kale chips" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Ohio, the bowling alley" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., sneeze, yodel, skateboard" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Great gravy, Zoinks" }
+    ],
+    "template": "When the lookout fished up a corked bottle bobbing beside the rudder, everyone gathered around expecting coordinates to some legendary diamond cove. The captain pried open the soggy stopper using his {body_part_1}, unrolled the damp parchment, and squinted at the handwriting that looked remarkably {adj_1}. Instead of a buried-chest map, the ink read: \"Dear Neighbor, please stop leaving unwashed {plural_noun_1} near the lighthouse in {place_1}, or the seagulls will learn how to {verb_base_1} on your porch.\"\n\nSilence stretched across the deck until the bosun burst out laughing and yelled, \"{exclamation_1}!\" They dutifully scribbled \"Will try our best\" on the back, tucked the note right back into the glass, and tossed it gently over the rail. Nobody found treasure that morning, though the crew did clean their hammocks just in case."
+  },
+  {
+    "id": "pirate_005",
+    "title": "The Runaway Dinghy",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., llama, dachshund, pelican" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., broomstick, toaster, ukulele" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., vaulted, somersaulted, skidded" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., whoosh, quack, boing" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., frantically, gracefully, sideways" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 19, 300" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., bathrobe, sparkly tutu" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., furious, dazzling, soggy" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., triumphant, dizzy, relieved" }
+    ],
+    "template": "All deckhand Sam had to do was tie the wooden dinghy to the cleat before feeding the ship's pet {animal_1}. Unfortunately, Sam used a bowline knot invented during a nap, and the minute he reached for a stray {object_1}, the tiny rowboat drifted straight into the harbor current. Sam {verb_past_1} off the ladder just in time to land sideways inside the stern with a loud {sound_1}.\n\nPaddling {adverb_1} with one loose floorboard, he zipped right past {number_1} startled fisherman piers, waving wildly in his oversized {clothing_1}. The harbor patrol chased him around the buoy twice, looking simultaneously baffled and deeply {adj_1} at his unexpectedly tidy figure-eight turns.\n\nThe runaway dinghy finally glided softly onto the sandy public beach right next to an applauding volleyball tournament. Climbing out feeling equal parts soggy and {emotion_1}, Sam bowed to the cheering crowd and politely asked if anyone knew the fastest bus back to the marina."
+  },
+  {
+    "id": "pirate_006",
+    "title": "Sea Shanty Karaoke Night",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., glittery, questionable, booming" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., plunger, rolling pin, megaphone" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Elvis Presley, Shrek" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., screech, kazoo, ribbit" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., breakdancing, sobbing, juggling" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., clamshells, slippers, turnips" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., ecstatic, stunned, sleepy" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., garlic bread, jellybeans" }
+    ],
+    "template": "Every stormy Saturday night, the crew cleared the galley floor for their favorite tradition: {adj_1} sea shanty karaoke beside the lantern rack. The cabin boy held up the brass {object_1} like a concert microphone and boldly invited {celeb_1}—actually just the ship's bearded carpenter in sunglasses—to kick off the evening's ballad.\n\nThe opening note rang out like an enthusiastic {sound_1}, vibrating every soup bowl on the shelf while two sailors burst into synchronized {verb_ing_1} between the hammocks. Even the grumpy navigator began clapping along, tossing handfuls of celebratory {plural_noun_1} toward the makeshift stage like confetti.\n\nBy the final chorus, the entire crew felt completely {emotion_1} and demanded three encores before anybody noticed it was past midnight. Everyone finally called it a night over warm plates of {food_1}, already arguing over who got to sing the dolphin duet next weekend."
+  },
+  {
+    "id": "pirate_007",
+    "title": "Walk the Slippery Dock",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., thunderous, bouncy, suspicious" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., olive oil, pancake batter" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., cartwheeled, waltzed, slid" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., splat, yodel, boing" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., elbow, big toe, chin" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Sweet mackerel, Whoopsie" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., sea otter, walrus, duck" }
+    ],
+    "template": "Captain Grumblebeard wanted to look impossibly {adj_1} while marching an uninvited stowaway toward the wooden gangplank. What nobody bothered mentioning before his speech was that the deck swabber had accidentally polished every single board using leftover {liquid_1}. The captain took one dramatic step forward, waved his wooden spyglass, and immediately {verb_past_1} straight past the bewildered stowaway with a resounding {sound_1}.\n\nHe skidded neatly down the slope on his {body_part_1}, shouted \"{exclamation_1}!\" at the top of his lungs, and splashed gently into the shallow cove beside a surprised {animal_1}. The crew tried very hard to hold back their giggles, failed miserably, and tossed down a dry towel along with a polite suggestion to wear sneakers during future speeches."
+  },
+  {
+    "id": "pirate_008",
+    "title": "The Seagull Who Reads Maps",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., smug, ruffled, brilliant" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., french fries, cheddar biscuits" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., pecked, stamped, glared" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Atlantis, Toledo, the taco pier" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., bossily, gracefully, loudly" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., flip-flops, compasses, muffins" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., feather duster, kazoo" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 7, 420" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., impressed, confused, hungry" }
+    ],
+    "template": "After the compass fell overboard during a sudden squall, the crew had zero idea how to reach harbor—until one remarkably {adj_1} seagull landed right beside the binnacle. He accepted three bites of crispy {food_1} as a consulting fee, unrolled the soggy chart with both webbed feet, and {verb_past_1} decisively at the tiny bay just north of {place_1}.\n\nSquawking {adverb_1} from the bowsprit, the bird guided the vessel around hidden sandbars, floating crates of {plural_noun_1}, and one sleeping barge captain clutching a purple {object_1}. Whenever the helmsman hesitated, the gull simply tapped the wheel {number_1} times to correct course.\n\nBy sunset they glided safely into the exact harbor pier without a single scratch on the hull. The exhausted sailors looked deeply {emotion_1} and immediately named their new navigator Honorary Admiral Feathers, paid strictly in crispy snacks and window-seat privileges."
+  },
+  {
+    "id": "pirate_009",
+    "title": "The Sunken Snack Chest",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., 200, 17" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., rusty, glorious, lumpy" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., crowbar, soup ladle, tuba" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., creak, pop, trombone" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., cheese puffs, fruitcake" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., napkins, shiny spoons" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., root beer, pickle brine" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., suspiciously, proudly, carefully" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., hermit crab, poodle, eel" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., gasped, hiccuped, applauded" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., disappointed, delighted, puzzled" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Jumpin' jellyfish, Yowza" }
+    ],
+    "template": "After dragging sonar lines back and forth for {number_1} straight hours, the salvage crew finally hauled something heavy and intensely {adj_1} onto the wet wooden deck. Barnacles draped over brass hinges shaped like tiny anchors, convincing everyone they had located Captain Crumb's legendary treasure vault at last. The lead diver stepped forward wielding her trusty {object_1} to crack the stubborn latch.\n\nWith one mighty tug and a dramatic {sound_1}, the lid swung open—and everyone craned their necks expectantly. Inside rested zero gold doubloons, zero ruby necklaces, and zero ancient crowns. Instead, neatly tucked in wax paper sat an impressively well-preserved stash of vintage {food_1}, twelve monogrammed {plural_noun_1}, and two corked jugs labeled strictly as vintage {liquid_1}.\n\nThe crew stood {adverb_1} around the open chest while a startled {animal_1} scuttled out of the top drawer and waved a tiny brass spoon like a souvenir. Everyone collectively {verb_past_1} when they uncovered a waterproof note taped inside the lid reading: \"Do not touch, this is my Friday lunch—signed, the First Mate.\"\n\nInitially feeling somewhat {emotion_1}, the divers soon shouted \"{exclamation_1}!\" and decided history was way more relatable than they expected. They donated the antique lunchbox to the maritime museum, where it immediately became the most photographed exhibit on the entire waterfront."
+  },
+  {
+    "id": "pirate_010",
+    "title": "Karaoke Submarine Tour",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., bubbly, neon, suspiciously cheap" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Florida, the coral mall" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., accordion tutor, dog walker" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 85, 12" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., stingray, flamingo, goldfish" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., disco-dancing, knitting, burping" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., ping, kazoo, splash" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Taylor Swift, Yoda" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., tater tots, shrimp cocktail" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., neon vest, bowtie" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., thrilled, bashful, victorious" }
+    ],
+    "template": "When you book the budget underwater tour departing from {place_1}, you expect quiet coral reefs, not something painted {adj_1} yellow with disco balls bolted near the periscope. Even more surprising, the submarine captain used to work as a cruise-ship {job_1}, which explained why every passenger received laminated lyric sheets instead of life-vest brochures before diving {number_1} feet below the surface.\n\nJust past the sunken tugboat, a curious {animal_1} pressed its nose right against the curved porthole window to watch the passengers awkwardly {verb_ing_1} beside the sonar screen. Suddenly the hull gave a cheerful {sound_1}, the cabin lights dimmed purple, and the speakers announced it was time for the mandatory deep-sea ballad tribute to {celeb_1}.\n\nNobody wanted to go first until the snack steward offered free baskets of warm {food_1} to any brave soul willing to wear the captain's glittering {clothing_1}. Soon even the shyest tourists were belting power ballads at the startled reef fish, who hovered around the glowing glass like polite backup dancers.\n\nBy the time the submarine resurfaced at sunset, every passenger emerged grinning and thoroughly {emotion_1}. Nobody remembered the scientific names of any coral species, though the entire dock did leave singing a surprisingly catchy duet about barnacles."
+  },
+  {
+    "id": "pirate_011",
+    "title": "The Clumsy Crow's Nest Watch",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., wobbly, eagle-eyed, sleepy" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., kaleidoscope, salt shaker" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., marshmallows, umbrellas" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., awooga, clatter, squeak" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Shiver me timbers, Good grief" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., manatee, giraffe, hamster" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., heroically, sideways, nervously" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., tripped, yodeled, vaulted" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., waffle iron, blueberry muffin" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., eyebrows, left thumb, nose" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 6, 400" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., wool sweater, raincoat" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., sheepish, proud, exhausted" }
+    ],
+    "template": "Putting deckhand Toby in the crow's nest seemed harmless until everybody realized his backup glasses were actually a borrowed {object_1} from the gift shop. Perched high above the rolling waves, Toby felt wonderfully {adj_1} as he scanned the horizon for incoming trouble. Within ten minutes, he mistook three floating {plural_noun_1} for an invading battle fleet and rang the alarm bell with a deafening {sound_1}.\n\n\"{exclamation_1}!\" yelled Toby, pointing straight at what looked suspiciously like a giant swimming {animal_1} wearing a straw sunhat. Below decks, sailors scrambled {adverb_1} up the rigging, bumped elbows near the cannon hatch, and nearly {verb_past_1} straight over the cook's fresh tray of warm {food_1}.\n\nCaptain Rivera marched out shielding her {body_part_1} from the glare, raised the real brass spyglass, and stared silently for {number_1} long seconds. She calmly informed Toby that the terrifying monster was actually a stray beach raft tangled with somebody's striped {clothing_1}.\n\nFeeling deeply {emotion_1}, Toby slid down the rope pulley and offered to trade his lookout badge for permanent potato-peeling duty. The crew graciously accepted—mostly because the ship had never survived four false alarms before lunchtime and still had clean underwear."
+  },
+  {
+    "id": "pirate_012",
+    "title": "Barnacle Removal Spa Day",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., crusty, soothing, fancy" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., fiddler crab, seahorse, duck" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., cucumber water, melted butter" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., loofahs, bamboo brushes" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., humming, sparkling, gossiping" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., avocado toast, gummy bears" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., politely, aggressively, gently" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., fluffy robe, flip-flops" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., scrub-a-dub, ding, swoosh" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., pampered, spotless, stunned" }
+    ],
+    "template": "After six months at sea, the hull of the Jolly Pelican looked less like a warship and more like one extremely {adj_1} rock formation. Instead of hiring a dreary dry-dock crew, the captain steered straight into Coral Breeze Lagoon, an exclusive oceanfront spa managed by a meticulous {animal_1} wearing reading glasses. The moment the anchor dropped, attentive assistants began misting the mast with chilled {liquid_1} and arranging trays of oversized {plural_noun_1} along the pier.\n\nWhile the crew lounged on driftwood benches {verb_ing_1} and nibbling complimentary {food_1}, the scrubbing team went to work {adverb_1} scraping away months of stubborn shells. Even the ship's grumpy wooden figurehead received a seaweed facial and a neatly tied {clothing_1} to keep sea spray out of her carved eyes.\n\nThree hours and one sparkling {sound_1} later, the polished ship floated higher than it had in years, gleaming like a brand-new bath toy. The crew stepped back aboard feeling completely {emotion_1}, handed the crab manager a generous tip in shiny buttons, and swore they would book a follow-up exfoliation before autumn."
+  },
+  {
+    "id": "pirate_013",
+    "title": "Parallel Parking the Galleon",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., 42, 3" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Seaside Pier, Lake Wobegon" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., colossal, squeaky, crooked" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., cautiously, backwards, wildly" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., waltz, honk, panic" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., crunch, beep-beep, bonk" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., pool noodle, sofa cushion" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Batman, Martha Stewart" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., left knee, forehead, elbow" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., traffic cones, tourists" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Great anchors, Oh boy" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., relieved, dizzy, triumphant" }
+    ],
+    "template": "Sailing across stormy oceans takes nerve, yet nothing terrified Captain Vega more than squeezing into the very last parking slip at {place_1}. Her ship was nearly {number_1} yards long, slightly {adj_1} around the rudder, and flanked on both sides by gleaming yachts owned by people who definitely didn't enjoy accidental paint swaps. Trying to steer {adverb_1}, Vega told the lookout not to {verb_base_1} no matter how close the timber drifted.\n\nEvery time the stern swung left, the crew heard a gentle harbor {sound_1} and hurriedly shoved one emergency {object_1} between the hull and the wooden pilings. Watching intently from the pier cafe stood {celeb_1}, sipping iced coffee and holding up handwritten scorecards whenever the bow angled strangely.\n\nAfter seven tight turns, two tangled ropes, and one very tense pause where Vega bumped her own {body_part_1} against the ship's wheel, the vessel finally nudged squarely between the painted dock lines. A tiny line of cheerful {plural_noun_1} erupted into slow claps along the boardwalk.\n\n\"{exclamation_1}!\" cheered Vega, dropping the mooring line onto the iron bollard with theatrical flair. Feeling wildly {emotion_1}, the entire crew vowed they would stay parked right there for a full month rather than reverse back out into traffic."
+  },
+  {
+    "id": "pirate_014",
+    "title": "The Dolphin Traffic Stop",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., shiny, speeding, overly serious" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 18, 99" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., wee-woo, squeak, splash" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., neon vest, bow tie" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., hall monitor, lifeguard" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., clipboard, whistle, pretzel" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., lemonade, soy sauce" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., splashing, singing, daydreaming" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., fish tacos, corn dogs" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., politely, sheepishly, briskly" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., embarrassed, amused, polite" }
+    ],
+    "template": "The skiff was barely gliding at {number_1} knots past the kelp roundabout when something intensely {adj_1} flashed right beside the starboard pontoon. Before the skipper could cut the throttle, three synchronized dolphins leaped straight across the wake emitting a surprisingly realistic {sound_1}. Each mammal wore a neatly buckled {clothing_1} reminiscent of a very strict harbor {job_1}.\n\nTreading water upright near the helm, the lead dolphin balanced a waterproof {noun_1} on one flipper and tapped the side of the boat twice. He politely explained that reckless splashing had nearly tipped two pelican canoes and spilled a floating picnic basket full of {liquid_1}.\n\nThe skipper immediately insisted they had merely been {verb_ing_1} while rushing back before the harbor diner stopped serving warm {food_1}. Hearing that excuse, the dolphins exchanged brief amused clicks before handing over a soggy yellow warning slip stamped directly with a starfish seal.\n\nAccepting the citation {adverb_1}, the skipper promised to observe the calm-wake zone every morning from then on. Feeling both humbled and quietly {emotion_1}, the boat puttered peacefully past the buoy while the pod escorted them home like proud crossing guards."
+  },
+  {
+    "id": "pirate_015",
+    "title": "Eyepatch Fashion Emergency",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., 20, 45" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., sequins, velvet moths, mittens" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., horrified, dramatic, frazzled" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., coaster, waffle, compact mirror" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., sparkly, oversized, crooked" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., frantically, proudly, weirdly" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., pepperoni slice, pancake" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., feathered cape, tube sock" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Beyoncé, Darth Vader" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Fashion disaster, Marvelous" }
+    ],
+    "template": "With only {number_1} minutes left before the Annual Buccaneers' Gala, Captain Celeste opened her mahogany wardrobe drawer and discovered that hungry {plural_noun_1} had chewed straight through her signature silk eyepatch. She stared into the cabin mirror looking genuinely {emotion_1}, since every decent captain knew arriving bare-eyed ruined the whole nautical silhouette.\n\nHer first mate dashed {adverb_1} around the cabin assembling emergency replacements out of string, shiny tape, and a cork drink {object_1}. The initial prototype looked wildly {adj_1}, while option two—cleverly sculpted from a cold leftover {food_1}—slid straight down toward her mustache the moment she smiled.\n\nRefusing to cancel her entrance, Celeste paired a dazzling {clothing_1} with two clipped silver teaspoons and strode onto the red-carpet gangplank like {celeb_1} arriving at an awards show. Silence fell across the ballroom until the fashion judge clapped softly, cried \"{exclamation_1}!\" and declared her improvised look the trend of the season. By Tuesday, every gift shop on the island was sold out of decorative spoons."
+  },
+  {
+    "id": "pirate_016",
+    "title": "The Haunted Buoy",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., misty, gloomy, bouncy" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., dong, wheeze, honk" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 13, 300" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., sweaters, toothbrushes, tacos" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., eerily, cheerfully, bluntly" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., life coach, meteorologist" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., hydrate, nap, procrastinate" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., oatmeal, nacho cheese" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., spooked, motivated, baffled" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., sea lion, raccoon, pigeon" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., megaphone, walkie-talkie" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., blushed, giggled, fainted" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Bangor, the laundry room" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Spooky business, Ha-ha" }
+    ],
+    "template": "Fishermen swore the red channel buoy outside harbor was haunted because every time a thick, {adj_1} fog rolled in, its rusted bell rang with an eerie {sound_1}. Yet instead of ghostly moans, sailors heard calm whispered advice drifting across the water from nearly {number_1} yards away.\n\nLast Tuesday, the night ferry drifted past and caught the buoy reminding everyone {adverb_1} to fold their wet {plural_noun_1} before mildew struck. Sounding suspiciously like a tired harbor {job_1}, the voice added that captains ought to {verb_base_1} twice daily and stop surviving entirely on cold gas-station {food_1}.\n\nPassengers leaned over the railing feeling both mildly {emotion_1} and oddly thankful for the feedback. When the deck spotlight finally swept close enough to illuminate the iron cage, they spotted zero spirits—only a smug {animal_1} curled neatly atop the ladder clutching a stolen waterproof {object_1}.\n\nCaught red-handed, the culprit simply {verb_past_1}, slid cleanly off the buoy, and paddled toward the yacht club in {place_1}. The ferry captain shouted \"{exclamation_1}!\" and decided not to report the prank—after all, his crew had finally started drinking water on the night shift."
+  },
+  {
+    "id": "pirate_017",
+    "title": "Pirate Crew Cooking Show",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., wobbly, spicy, flamboyant" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., clam chowder, cinnamon toast" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., hot fudge, soy sauce" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., whisk, canoe paddle, spatula" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., octopus, bulldog, flamingo" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Julia Child, Kermit" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 5, 11" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., juggling, sliding, basting" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., sizzle, splat, tada" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., gracefully, accidentally, boldly" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., tall chef hat, apron" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., nervous, jubilant, impressed" }
+    ],
+    "template": "When boredom hit the open Pacific, the crew transformed the galley into an intensely {adj_1} cooking arena called Galley Wars. Three rival cooks had to invent a signature platter featuring canned {food_1} drizzled generously with lukewarm {liquid_1}, using nothing more sophisticated than one bent {object_1} each.\n\nSitting at the mahogany judging barrel was Captain Inkwell, a notoriously picky {animal_1} who wore glasses perched like {celeb_1} and gave zero mercy to soggy garnish. The kitchen timer dropped to {number_1} minutes just as a rogue ocean swell tilted the floor thirty degrees, sending two contestants {verb_ing_1} across the stove with a sizzling {sound_1}.\n\nThinking fast, the youngest cook flipped her pan {adverb_1}, caught the airborne omelet squarely atop her ruffled {clothing_1}, and presented it smoothly on a scrubbed seashell plate. Everyone held their breath looking terribly {emotion_1} as Inkwell tasted a tiny corner with two thoughtful tentacles.\n\nHe immediately raised all eight arms in approval and declared the sideways omelet the finest snack ever prepared under canvas. The runner-up graciously surrendered the golden pepper shaker—along with next Tuesday's dishwashing duty."
+  },
+  {
+    "id": "pirate_018",
+    "title": "Lost in the Seaweed Maze",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., pearl earrings, glow sticks" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., tangled, sparkly, stubborn" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., optimistically, sideways, slowly" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 4, 29" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., boing, squish, rustle" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., spaghetti, gummy worms" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., pair of scissors, compass" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., dizzy, exasperated, relieved" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., cheered, sneezed, paddled" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., sea turtle, squirrel, puffin" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Eureka, Finally" }
+    ],
+    "template": "Drawn by tavern rumors of glowing underwater {plural_noun_1}, the crew steered straight into the Emerald Kelp Forest without checking the tide chart. Within minutes, walls of towering, {adj_1} seaweed towered higher than the crow's nest and closed quietly behind the rudder like a revolving door.\n\nRowing {adverb_1} through every leafy corridor, the sailors kept passing the exact same barnacled boulder {number_1} times in a row. Whenever someone poked a hanging frond with an oar, it bounced back with a rubbery {sound_1} resembling a bowl of tangled {food_1}. Even the backup brass {object_1} seemed confused, spinning lazily like a carousel needle.\n\nGrowing slightly {emotion_1}, the crew finally stopped rowing and spotted a remarkably calm {animal_1} gliding smoothly down a hidden side tunnel marked with bright white pebbles. They followed quietly behind, holding their oars overhead until the canopy suddenly parted to reveal sunny blue water.\n\n\"{exclamation_1}!\" yelled the captain, while everybody {verb_past_1} in exhaustion and handed the helpful guide three extra cucumber slices. They sailed back to port with zero treasure—though they definitely earned bragging rights for surviving the ocean's sneakiest garden."
+  },
+  {
+    "id": "pirate_019",
+    "title": "The Lobster's Warranty Claim",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., furious, tiny, dapper" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., receipt, briefcase, spatula" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 30, 500" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., seashell, hot tub, gazebo" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., click-clack, ding, screech" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., sternly, politely, loudly" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., customer service manager, lawyer" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., pebbles, coupons, rubber bands" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., buttered rolls, shrimp dip" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., sighing, juggling, tapping" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., seltzer water, caramel" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., satisfied, startled, sympathetic" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Fair enough, Deal" }
+    ],
+    "template": "Nobody expected trouble while raising the anchor at dawn, until one remarkably {adj_1} lobster climbed straight up the iron chain waving a soggy paper {object_1} in his left claw. He tapped briskly across the deck with a crisp {sound_1}, stopped squarely beside the captain's boots, and cleared his throat like a veteran {job_1}.\n\nSpeaking {adverb_1}, the lobster explained that the ship's careless anchor had dented the front awning of his newly remodeled {noun_1} only {number_1} days after moving in. He unfolded a waterproof contract, pointed straight at the fine print covering accidental harbor drops, and requested immediate reimbursement in smooth {plural_noun_1}.\n\nThe stunned crew huddled near the helm, nervously {verb_ing_1} while debating whether maritime insurance covered tiny crustacean home repairs. Hoping to avoid an official reef lawsuit, the quartermaster thoughtfully brought over a fresh tray of warm {food_1} alongside a chilled dish of sparkling {liquid_1}.\n\nAfter inspecting the offer for two serious minutes, the lobster nodded looking modestly {emotion_1} and stamped \"PAID IN FULL\" onto the captain's shoelace. \"{exclamation_1}!\" chuckled the crew, waving goodbye as their smallest client marched back down the gangplank with his snacks tucked safely underneath one claw."
+  },
+  {
+    "id": "pirate_020",
+    "title": "The Grand Sea Monster Tea Party",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., embossed, sparkling, ominous" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Bermuda, the kiddie pool" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Mary Poppins, Shrek" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., satin gloves, trench coat" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 40, 6" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., beluga whale, poodle, squid" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., peppermint tea, gravy" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., cucumber sandwiches, tater tots" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., nervously, delicately, clumsily" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., pinky finger, chin, kneecap" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., clink, bloop, tromp" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., sneezed, catapulted, bowed" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., lampshade, chandelier, tuba" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., doilies, teacups, macarons" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., horrified, charmed, exhausted" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Jolly good, Merciful tide" },
+      { "key": "adj_2", "label": "Adjective", "hint": "e.g., unforgettable, soggy, posh" }
+    ],
+    "template": "When an invitation written in {adj_1} gold ink drifted aboard near {place_1}, the crew figured it was a harmless prank—until a towering sea serpent surfaced wearing a lacy bow tie reminiscent of {celeb_1}. Checking a pocket watch tethered to its fin, the host requested that every sailor don their finest {clothing_1} and descend cleanly to the sunken parlor exactly {number_1} fathoms down.\n\nInside a glowing bubble cavern furnished with giant clamshell sofas sat a polite {animal_1} pouring steaming pots of fragrant {liquid_1}. Three-tiered silver stands groaned beneath mountains of tiny {food_1}, while a string quartet of violin-playing octopuses tuned softly beside the chandelier. Captain Marigold reached {adverb_1} for a porcelain saucer, making sure to extend her {body_part_1} at precisely the textbook angle.\n\nEverything went splendidly until the ship's jumpiest cabin boy heard a sudden underwater {sound_1}, startled sideways, and accidentally {verb_past_1} straight against the banquet table. A towering platter bounced softly off the nearest brass {object_1}, showering floating {plural_noun_1} gracefully over every bewildered guest.\n\nMortified and feeling terribly {emotion_1}, the sailors braced for furious roaring—only for the enormous sea serpent to chuckle warmly, cry \"{exclamation_1}!\" and declare that nobody had shaken up Sunday tea so delightfully in three centuries. They spent two more hilarious hours swapping nautical riddles before floating gently back toward moonlight.\n\nWhen the crew finally dried off on deck, they discovered a tiny embossed thank-you card tucked neatly inside the captain's pocket. It promised them lifetime VIP seating for next spring's brunch—making it easily the most {adj_2} afternoon anyone had ever survived without raising a single sword."
+  },
+  {
+    "id": "pirate_021",
+    "title": "Tournament of the Soggy Sails",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., 5, 108" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., crooked, wildly optimistic, mossy" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., trophy, golden pineapple" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Barnacle Bay, Key West" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., bedsheets, picnic blankets" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., kaboom, honk, splash" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., giant marshmallows, meatballs" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., wildly, bravely, awkwardly" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., spinning, bailing, shouting" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., walrus, dachshund, duck" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Oprah Winfrey, Captain Hook" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., leaf blower, giant umbrella" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., neon swimsuit, tuxedo" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., ricocheted, floated, glided" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., jubilant, dizzy, confused" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Full steam ahead, Yahoo" }
+    ],
+    "template": "Once every summer, {number_1} gloriously unprepared pirate crews gathered outside {place_1} to compete in the Tournament of the Soggy Sails. The winning team took home a sparkling copper {noun_1}, free dock parking, and one year's bragging rights across every seaside diner. Our slightly {adj_1} crew proudly stitched their mainsail out of borrowed floral {plural_noun_1} and crossed every finger for decent wind.\n\nAt sunrise, the starting cannon fired with a cheerful {sound_1}, launching a harmless barrage of toasted {food_1} directly over the starting buoys. While three professional yachts surged smoothly forward, our ship immediately began drifting {adverb_1} in lazy circles as deckhands ran around {verb_ing_1} over tangled ropes.\n\nFrom the floating judge's barge sat Chief Referee {celeb_1} alongside an unbothered mascot {animal_1}, taking meticulous notes whenever a boat accidentally bumped the inflatable donut markers. Refusing to finish last, our resourceful engineer strapped a borrowed battery-powered {object_1} right beside the helm, accidentally inflating her own oversized {clothing_1} like a bright billowing kite.\n\nThat bizarre gust spun the rudder ninety degrees, and our humble vessel miraculously {verb_past_1} squarely past every tangled rival straight across the floating finish ribbon. Spectators leaped off the bleachers yelling \"{exclamation_1}!\" while photographers captured the team looking completely soaked yet wildly {emotion_1}.\n\nAt the awards ceremony, the judges presented us with First Place for Innovation, Best Improvised Sail, and Most Creative Use of Household Appliances. Nobody knew how we'd replicate the stunt next July, though the hardware store down on Harbor Street already ordered extra extensions just in case."
+  },
+  {
+    "id": "pirate_022",
+    "title": "The Island of Mild Inconveniences",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., squeaky, tropical, mildly damp" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 14, 300" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., warm limes, slightly stale pita" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., squeak, kazoo, pop" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., coconut crab, iguana, pigeon" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., shoelaces, spoons, coupons" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., hopping, squinting, grumbling" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., lukewarm tap water, syrup" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., wooden chair, stapler, sock" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., politely, stubbornly, faintly" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., cargo shorts, sunhat" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., mildly annoyed, bemused, tired" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., receptionist, park ranger" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., rolled, shrugged, applauded" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Cleveland, the gift shop" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Typical, Oh bother" },
+      { "key": "adj_2", "label": "Adjective", "hint": "e.g., oddly charming, lopsided, sunny" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., hammock, mailbox, umbrella" }
+    ],
+    "template": "Shipwrecks usually strand sailors among volcanic dragons or towering jungles, yet our unfortunate crew washed onto an uncharted stretch of sand that felt aggressively {adj_1}. Nothing on the beach was truly dangerous—instead, every tiny detail existed solely to test human patience across {number_1} long, sunny days.\n\nFirst, every palm tree dropped only slightly bruised {food_1} that emitted an annoying rubber {sound_1} the instant they rolled near your ankles. Next, a suspiciously organized {animal_1} crept silently out of the dunes each dawn, gently rearranging everyone's neatly stacked {plural_noun_1} by alphabetical height so sailors woke up {verb_ing_1} through the bushes.\n\nEven the crystal freshwater spring tasted vaguely like lukewarm {liquid_1} stored beside a forgotten wooden {object_1}. Whenever someone tied up a shade tarp, the afternoon breeze whispered {adverb_1} under one exact corner until their fluttering {clothing_1} flapped steadily against their ear.\n\nFeeling thoroughly {emotion_1}, the crew marched inland hoping to find dry firewood and bumped straight into a cheerful island {job_1} standing beside an ancient bamboo desk. He handed each visitor a laminated pamphlet explaining that the island ran on backwards tide clocks and politely {verb_past_1} whenever anyone asked for directions back toward {place_1}.\n\n\"{exclamation_1}!\" sighed the navigator, collapsing gently into a crooked rope {noun_1} that leaned three inches lower on the left side. By Thursday morning, the crew stopped fighting the quirks and invented mini-games judging who could balance the most fruit atop the wobbly signposts.\n\nWhen a passing cruise ship finally spotted their giant SOS spelled out in neatly mismatched shells, everybody actually felt slightly nostalgic waving goodbye. They sailed home agreeing it had been the most {adj_2} vacation they never meant to book—though nobody missed the whistling coconuts."
+  },
+  {
+    "id": "pirate_023",
+    "title": "Admiral Whiskers and the Pearl Heist",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., velvet, brilliant, whiskered" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., gold-trimmed coat, bowtie" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 4, 19" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., walrus, badger, ferret" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., chandelier, submarine, vault" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., locksmith, tap-dancer, chef" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., rubber chicken, fishing rod" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., silently, clumsily, dramatically" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., marshmallows, satin pillows" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., boing, tip-toe, snap" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., salmon puffs, cheddar crackers" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., vaulted, somersaulted, tiptoed" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., whiskers, left elbow, nose" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., warm milk, grape juice" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Sherlock Holmes, Garfield" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., triumphant, panicked, sleepy" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Purrfect timing, Great whiskers" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., sneaking, purring, cheering" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Pearl Harbor Town, Venice" }
+    ],
+    "template": "Across all seven sunlit coves, nobody pulled off smarter rescues than Admiral Whiskers, a notoriously {adj_1} ginger tabby who wore a miniature {clothing_1} and never missed naptime. When the town's treasured festival pearl vanished exactly {number_1} days before the harbor parade, every clue pointed straight toward Baron Flippers, a snoozing {animal_1} tycoon anchored inside a gilded floating {noun_1}.\n\nWhiskers assembled an eccentric task force featuring one sleepy otter, two gossiping sandpipers, and a former bakery {job_1} equipped solely with a collapsible {object_1}. Waiting until moonrise, the tiny crew rowed {adverb_1} beside the Baron's gleaming yacht, tying soft bundles of damp {plural_noun_1} around their shoes to muffle every creak.\n\nScaling the rope ladder without making a sound went brilliantly until the otter dropped a grappling hook with a bright {sound_1}, startling the guard parrot awake. Before a single alarm bell could chime, Whiskers tossed out two aromatic bites of fresh {food_1} and watched the bird happily forget its entire job description.\n\nInside the velvet lounge, the pearl glittered softly inside an unlocked glass bell jar right beside the Baron's twitching {body_part_1}. The tabby {verb_past_1} effortlessly onto the mahogany desk, swapped the orb for a chilled saucer of {liquid_1} just for style points, and signaled retreat like {celeb_1} closing a spotless file.\n\nBack aboard their getaway skiff, the team checked their prize feeling immensely {emotion_1} while the distant yacht remained blissfully peaceful. \"{exclamation_1}!\" purred Whiskers, steering gently between glowing buoys while his crew sat around {verb_ing_1} beneath crisp starlight.\n\nAt sunrise the entire waterfront of {place_1} erupted into brass-band celebration as the sparkling pearl returned to its parade pedestal. Naturally, Admiral Whiskers declined every medal, requesting only two sunbeams, zero bath appointments, and uninterrupted window seating on the main cabin bench."
+  },
+  {
+    "id": "pirate_024",
+    "title": "The Great Lighthouse Bulb Swap",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., blinding, stubborn, gigantic" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 240, 88" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., pelican, beagle, puffin" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., beach ball, microwave, pumpkin" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., carefully, awkwardly, bravely" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., left wrist, kneecap, forehead" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., pop, boing, flicker" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., fireflies, flashlights, candles" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., twisting, sweating, humming" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., buttered popcorn, peach cobbler" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., yellow raincoat, oven mitts" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., clicked, wobbled, cheered" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., proud, exhausted, dazzled" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Let there be shine, Woo-hoo" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Cape Cod, Foggy Cove" }
+    ],
+    "template": "On the foggiest autumn evening anyone remembered, rookie keeper Leo flipped the master switch at Gull Point Lighthouse and watched the giant beacon go completely dark. Changing one {adj_1} glass lamp sounded simple on paper—until Leo realized the only replacement bulb waited downstairs at the base of {number_1} narrow spiral steps. Worse still, his only assistant on duty was Pebbles, a helpful but easily distracted {animal_1}.\n\nTucking the enormous glass sphere—roughly the size of a ripe winter {object_1}—inside a padded canvas sling, Leo climbed {adverb_1} around every curving rail while Pebbles waddled cheerfully behind carrying spare fuses. Halfway up, Leo bumped his sore {body_part_1} against the brass handrail, triggering a sudden stairwell echo that sounded like an oversized {sound_1}. Outside, incoming ferryboats flickered their tiny deck {plural_noun_1} like nervous fireflies waiting for guidance.\n\nReaching the dizzying glass lantern room, Leo slipped on extra thick {clothing_1} and stood on his tiptoes {verb_ing_1} while Pebbles held a steadying wing against the metal ladder. Just before midnight, the threads finally {verb_past_1} securely into the copper socket. Leo rewarded himself with a quick bite of warm {food_1} before flipping the heavy bronze breaker back toward ON.\n\n\"{exclamation_1}!\" gasped Leo as golden beams swept smoothly across the mist of {place_1}, earning three joyful foghorn salutes from passing freighters below. Feeling completely {emotion_1}, both keeper and bird settled down by the window with mugs of cocoa, proud they had turned a quiet crisis into one glowing victory."
+  },
+  {
+    "id": "pirate_025",
+    "title": "The Voyage of the Cardboard Clipper",
+    "category": "Pirates & Ocean",
+    "blanks": [
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Bill Nye, SpongeBob" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., moving boxes, cereal cartons" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., duct-tape glue, beeswax, syrup" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., sturdy, hilariously flat, regal" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Puget Sound, Sunny Harbor" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., 47, 1200" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., origami instructor, accountant" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., corgi, sea otter, flamingo" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., waffle iron, hair dryer, kite" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., sparkling cape, rain boots" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., squish, ta-da, bloop" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., gracefully, cautiously, proudly" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., paddling, cheering, folding" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., corn muffins, watermelon slices" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., swooped, applauded, drifted" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., astonished, thrilled, soggy" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Unbelievable, Land ho" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., nose, right thumb, elbow" },
+      { "key": "adj_2", "label": "Adjective", "hint": "e.g., triumphant, wrinkly, heroic" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., parade float, museum display" }
+    ],
+    "template": "Everyone on the boardwalk laughed when backyard inventor {celeb_1} swore they could cross the calm bay inside a clipper ship built exclusively from recycled {plural_noun_1}. Armed with seven rolls of silver tape and gallons of waterproof {liquid_1}, the workshop team spent six rainy weekends folding something surprisingly {adj_1} right beside the marina ramp.\n\nOn launch morning, nearly {number_1} curious spectators crowded the concrete pier of {place_1} holding cameras and bets on how quickly the hull would fold like an accordion. Stepping proudly onto the deck stood our volunteer navigator—an optimistic retired {job_1}—joined by the ship's official morale officer, a tiny life-vested {animal_1}. Resting beside the mast sat one trusty backup {object_1} in case the breeze refused to cooperate.\n\nWith one dramatic wave of a glittering {clothing_1}, the inventor snipped the ceremonial ribbon, and the cardboard clipper slid cleanly into the tide with a cheerful {sound_1}. Against every engineering prediction, it glided {adverb_1} upright right past the buoy markers while passengers leaned over the rail happily {verb_ing_1} and waving tiny folded paper flags.\n\nMidway across the cove, someone tossed out snacks of celebratory {food_1} just as two curious harbor seals {verb_past_1} alongside the soggy bow like shiny escorts. Spectators lining the distant seawall stared completely {emotion_1}, lowering their binoculars and bursting into chants of \"{exclamation_1}!\" loud enough to rattle every lamppost.\n\nExactly forty minutes later, the damp-edged vessel nudged softly onto the opposite sandy pier—only wrinkling slightly near the captain's left {body_part_1}. The inventor climbed ashore beaming with {adj_2} satisfaction, accepting a homemade foil crown right beside the snack tent.\n\nRather than tossing their soggy masterpiece into recycling, the harbor museum dried it under patio fans and turned the hull into their centerpiece {noun_1}. Ever since, visitors have left polite sticky notes near the rudder reminding future dreamers that curiosity, teamwork, and ridiculous amounts of silver tape can carry almost anything across calm water."
+  }
+]

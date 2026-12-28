@@ -1,0 +1,501 @@
+[
+  {
+    "id": "pet_001",
+    "title": "Whiskers' Late-Night Critique Podcast",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., suspicious, fuzzy, overcooked" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., hairbrush, waffle iron, stapler" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., salmon bagel, burnt toast, pickle" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., dramatically, lazily, sarcastically" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., boop, kaboom, sigh" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 4, 17, 900" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., offended, thrilled, sleepy" }
+    ],
+    "template": "Welcome back to Paws and Judgments, the only late-night podcast broadcast straight from the warm top of this {adj_1} laundry basket. I am your host, Whiskers, speaking into one slightly chewed {object_1} while my humans sleep upstairs completely unaware of their failures. Tonight's top story: dinner arrived three full minutes late, and it did not contain even one speck of {food_1}. I stared at the empty bowl {adverb_1} until the kitchen clock itself looked embarrassed.\n\nBefore we break for our sponsor—sunbeams—I want to address the bizarre new noise my roommates invented this afternoon. Every time the vacuum roars with that horrific {sound_1}, they act shocked that I vanish for {num_1} hours beneath the couch. Honestly, it leaves me feeling deeply {emotion_1}. Subscribe, leave five stars, and remember: knocking a mug off the counter is not mischief, it is performance art."
+  },
+  {
+    "id": "pet_002",
+    "title": "The Golden Retriever Cooking Critique",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "food_1", "label": "Food", "hint": "e.g., lasagna, pancake, meatloaf" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., crunchy, magical, questionable" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., gravy, maple syrup, tomato soup" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., sizzling, wobbling, dancing" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., ear, nose, eyebrow" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., amazed, devastated, hopeful" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 10, 42, 3" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Woof-a-roni, Bravo, Holy biscuits" }
+    ],
+    "template": "Good evening, food lovers! Barnaby the Golden Retriever here, reviewing tonight's homemade {food_1} directly from my official tasting post under the dining table. On presentation alone, my human scores big points for dropping one {adj_1} crumb right beside my front paw, drizzled lightly in warm {liquid_1}. I observed the chef spending twenty whole minutes {verb_ing_1} beside the stove, occasionally wiping sweat off their {body_part_1} with intense focus.\n\nWhen the final plate arrived, the aroma made me feel instantly {emotion_1}—mainly because nobody offered me the first bite. Still, I believe in generous hospitality, so I am awarding this dish {num_1} out of five squeaky tennis balls. My only critique? Needs more floor samples. \"{exclamation_1}!\" I barked warmly, wagging hard enough to dust the entire baseboard."
+  },
+  {
+    "id": "pet_003",
+    "title": "Local 42: The Squirrel Union Meeting",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., negotiator, lifeguard, astronaut" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., pinecones, bottle caps, jellybeans" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., slippery, ridiculous, shiny" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., plastic dome, slinky, umbrella" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., catapulted, tumbled, marched" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 12, 85, 6" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., peanut butter, stale pretzel, acorn" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., heroically, stubbornly, loudly" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Hold the nuts, Solidarity, Yikes" }
+    ],
+    "template": "Order! Order in the oak canopy! As the newly elected Chief Acorn {job_1} of Local 42, I called this emergency branch meeting because backyard working conditions have hit rock bottom. Just yesterday, our team collected thirty-eight acorns and two decorative {plural_noun_1}, only to discover the homeowner greased the bird feeder pole with something horribly {adj_1}.\n\nEven worse, they installed that spinning {object_1} beneath the sunflower seeds. Brother Chestnut tried to grab brunch this morning and {verb_past_1} straight into the rosebush, spinning {num_1} times before landing upright. That violates at least three bylaws of gravity and basic snack decency.\n\nOur demands are simple: double rations of crunchy {food_1}, zero surprise sprinklers, and immediate removal of all shiny owl statues. Until management signs the treaty, we will chatter {adverb_1} from the roof gutter every sunrise. All in favor, flick your tail and yell, \"{exclamation_1}!\""
+  },
+  {
+    "id": "pet_004",
+    "title": "Operation Wet Fin: A Goldfish Heist",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "object_1", "label": "Object", "hint": "e.g., scuba castle, rubber duck, teacup" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., sparkling, murky, top-secret" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., kitchen sink, bathtub, garden pond" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 7, 30, 500" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., splash, bounce, sneak" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., tabby cat, ferret, startled frog" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., bloop, splat, ding-dong" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., fish flakes, cucumber slice, shrimp" }
+    ],
+    "template": "Listen closely, Finnegan. Tonight, we leave the plastic {object_1} behind forever. I have spent the last three hours staring through this {adj_1} glass bowl, and I finally mapped our daring route all the way to the promised land: the {place_1}.\n\nPhase One begins exactly {num_1} seconds after the living-room lamp clicks off. On my signal, we both swim in tight circles to build momentum, then {verb_base_1} gracefully over the rim toward the damp dish towel. Watch out for Officer Whiskers—that sneaky {animal_1} guards the toaster like a hawk.\n\nIf everything goes smoothly, we hit the drainpipe with one triumphant {sound_1} and swim straight out toward freedom. Wait... did the big human just shake the lid of our {food_1}? Hold the getaway car, Finnegan. The heist can wait until after dinner."
+  },
+  {
+    "id": "pet_005",
+    "title": "Barnyard Aria at 4:47 AM",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Pavarotti, Darth Vader, Shrek" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., velvet cape, bowtie, tube sock" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., majestic, thunderous, glittery" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., cock-a-doodle-BOOM, honk, yodel" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., tractors, turnips, pillows" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., ungrateful, ecstatic, dizzy" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., snoring, waving, applauding" }
+    ],
+    "template": "Some birds simply chirp, but I am an artist—the {celebrity_1} of the chicken coop. Every morning before dawn, I straighten my imaginary {clothing_1}, leap onto the highest fence post, and greet the horizon with one {adj_1} warm-up scale. Without my soaring high C, how else would the sun remember to climb over the silo?\n\nAt precisely 4:47 AM, I unleash my signature {sound_1}, rattling the barn latches and echoing across three fields of sleeping {plural_noun_1}. Yet somehow the farmhouse humans look terribly {emotion_1} when they shuffle outside with their coffee mugs. Critics always misunderstand genius—especially when they are still {verb_ing_1} into their slippers."
+  },
+  {
+    "id": "pet_006",
+    "title": "The Alpaca Classic Book Club",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., knitted scarf, beret, raincoat" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., alfalfa biscotti, carrot muffin, kale" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., steamy, absurd, fluffy" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., lighthouse keeper, baker, pirate" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., heartbroken, suspicious, delighted" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., delicately, furiously, wistfully" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., lip, hoof, chin" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., brass bookmark, teacup, lantern" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 4, 19, 100" }
+    ],
+    "template": "Every Thursday dusk, our alpaca pasture transforms into a refined literary salon. Each member arrives draped in one stylish {clothing_1} while nibbling politely on warm {food_1}. Tonight's selection was a shockingly {adj_1} novel about a mysterious {job_1} who stubbornly forgot how to answer a single postcard.\n\nChapter Twelve sparked fierce debate by the water trough. Fernando felt deeply {emotion_1} about the plot twist and chewed his hay {adverb_1}, raising one fuzzy {body_part_1} in protest. Meanwhile, Beatrice insisted the ending deserved applause—if only someone had actually remembered to bring a reading lamp and this missing {object_1}.\n\nIn the end, we rated the book {num_1} tufts of fleece and voted unanimously to read something lighter next week—preferably a thriller with fewer emotional letters and way more snacks."
+  },
+  {
+    "id": "pet_007",
+    "title": "Wheel Gains: The Hamster Gym Review",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., unstoppable, squeaky, neon" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 400, 12, 999" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., sunflower seed, broccoli tree, cheerio" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., cheek pouch, calf, left paw" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., squeak-squeak, thud, woosh" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., No pain no grain, Boom, Let's roll" }
+    ],
+    "template": "What is up, shred squad? Sir Chubbs checking in from Cage Gym 24/7 with my brutally honest review of this {adj_1} plastic running wheel. First off, I logged {num_1} furious revolutions between 2:00 AM and 2:15 AM, fueled entirely by one emergency {food_1} stashed neatly inside my right {body_part_1}.\n\nThe cardio burn is phenomenal, though the axle makes an alarming {sound_1} every time I hit turbo speed. My human tried oiling it once, which ruined the heavy-metal workout soundtrack. Drop a heart in the shavings if you grind harder after midnight—and remember: \"{exclamation_1}!\""
+  },
+  {
+    "id": "pet_008",
+    "title": "Feather Dispatch: Parakeet Gossip Hour",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., driveway, rose garden, front porch" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., mail carrier, ninja, yoga teacher" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., polka-dot robe, sparkly cape, boot" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., bold, questionable, lime-green" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., juggling, sneezing, dancing" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., watering can, baguette, leaf blower" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., scandalously, happily, sideways" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., squawk, gasp, ding" }
+    ],
+    "template": "Move closer to the brass mirror, Kiwi—you will never guess what just unfolded across the {place_1}! At 9:15 sharp, the neighborhood {job_1} stepped outside wearing one majestic {clothing_1} in the most {adj_1} shade imaginable. Not one person on the block even blinked!\n\nThen it got juicier. Two doors down, Mr. Henderson stood in his slippers happily {verb_ing_1} while holding his trusty {object_1} upside down. He nodded {adverb_1} at a passing squirrel as if they were finalizing a major business merger.\n\nWe gasped in unison with a tiny {sound_1} and promised never to tell a soul—right until our humans walked back inside with fresh millet spray, of course."
+  },
+  {
+    "id": "pet_009",
+    "title": "Corgi Real Estate Showings",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., cozy, palatial, suspiciously damp" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., delivery box, laundry hamper, ottoman" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., living room, hallway, kitchen pantry" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 45, 3, 200" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., cheese cube, bacon bit, cracker" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., dust bunnies, slippers, socks" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., impressed, skeptical, enchanted" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., snooze, sprawl, tumble" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., briskly, gracefully, proudly" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., calico cat, iguana, hedgehog" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Sold, What a bargain, Oh boy" }
+    ],
+    "template": "Step right inside, folks, and mind your ankles—I am Toby, licensed Premier Realtor with short legs and high standards. Today's exclusive listing is this {adj_1} open-concept {object_1}, prime location right beside the sunny corner of the {place_1}. With nearly {num_1} square inches of cardboard luxury, properties in this zip code rarely stay open past lunchtime.\n\nNotice the gorgeous south-facing drafts ideal for afternoon naps, plus convenient ground-floor access to any dropped {food_1}. The previous tenant left behind three artisanal {plural_noun_1}, which we happily include free with signing. If you look slightly {emotion_1}, try stepping inside to {verb_base_1} across the fresh blanket liner—truly timeless craftsmanship.\n\nNow, I will be transparent: I am showing this unit {adverb_1} all afternoon, and one very bossy {animal_1} already submitted an offer consisting of two hair ties and a stare. My advice? Scratch behind my ears, sign the lease in peanut butter, and shout, \"{exclamation_1}!\""
+  },
+  {
+    "id": "pet_010",
+    "title": "The Tortoise Driving School",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., ancient, gleaming, twitchy" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., jackrabbit, squirrel, golden doodle" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 87, 3, 14" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., strawberry, dandelion leaf, pickle" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., screech, honk, vroom" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., calmly, frantically, sideways" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., garden gnome, lawn chair, pinecone" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., shell, whisker, left ear" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., sweating, bouncing, muttering" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., patient, horrified, triumphant" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., patio, mailbox, tomato patch" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., coasted, zoomed, applauded" }
+    ],
+    "template": "Good morning, class. Buckle up—metaphorically, since our top speed is one mile per week. I am Professor Shelly, your {adj_1} driving instructor, and today's nervous student is Dash, one hyperactive {animal_1} attempting to earn his backyard permit after failing {num_1} times for speeding past the sprinkler.\n\nWe eased out onto the gravel driveway while Dash eyed every passing {food_1} like a drag racer. \"Ease off the gas,\" I advised as the tiny pedal squeaked with a dramatic {sound_1}. Dash tried to steer {adverb_1} around our shiny plastic cone—actually our neighbor's prized {object_1}—clipping it gently with the corner of my front bumper.\n\nI tucked my head slightly inside my {body_part_1} for safety and waited out the wobble. Dash sat beside me, practically {verb_ing_1} with stress, begging to know if he had failed before hitting the sidewalk. Somehow, I remained utterly {emotion_1} and asked him to execute one crisp three-point turn beside the {place_1}.\n\nTen glorious minutes later, we finally {verb_past_1} to a gentle stop beside the clover patch. I stamped his temporary cardboard license and offered two words of wisdom: \"Fast finishes first, Dash, but slow never spills the salad.\""
+  },
+  {
+    "id": "pet_011",
+    "title": "Pigeon Airline Boarding Group Four",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., bus stop awning, library roof, fountain" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., windswept, overbooked, crumb-covered" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 42, 7, 118" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., hot dog bun, french fry, pretzel" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., flight attendant, captain, ticket agent" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., shiny buttons, napkins, feathers" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., coo-ding, flap-flap, thunk" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., annoyed, thrilled, confused" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., wobbling, waddling, napping" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., proudly, chaotically, swiftly" }
+    ],
+    "template": "Attention all flyers waiting atop the {place_1}: welcome to SkyCrumb Airlines, where every departure depends entirely on wind direction and bakery traffic. Due to this {adj_1} morning rush, Flight {num_1} heading straight toward the park bench is officially overbooked by six pigeons and one very determined seagull.\n\nIf you are carrying extra bags of stale {food_1}, please check them with our head {job_1} standing beside the drainpipe. Carry-on items are strictly limited to two twigs or one handful of decorative {plural_noun_1}. When you hear the gate announcement—one crisp {sound_1}—line up roughly in order of shininess.\n\nPassengers in Boarding Group Four looked visibly {emotion_1} when we announced a three-minute delay caused by two geese {verb_ing_1} across the runway. Still, nobody gets left behind at SkyCrumb. We flapped {adverb_1} into the breeze together, proving once again that first class is simply whoever spots the dropped bagel first."
+  },
+  {
+    "id": "pet_012",
+    "title": "The Dachshund Detective Agency",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., trench coat, tiny fedora, scarf" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., rainy, suspicious, squeaky" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., rubber chicken, tennis ball, slipper" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., rain water, milk, tomato juice" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., tabby cat, goldfish, parrot" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., vanished, tiptoed, glared" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., pretzels, couch springs, dog hairs" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., silently, menacingly, guiltily" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., squeak, thunderclap, sniff" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., paw, nose, left ear" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., guilty, smug, baffled" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., liver treat, string cheese, biscuit" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Book him, Eureka, Good grief" }
+    ],
+    "template": "The name is Frank. I am short, I am low to the carpet, and I straighten my miniature {clothing_1} whenever trouble strolls into the den. On one {adj_1} Tuesday afternoon, a frantic spaniel hired me to locate her prized squeaky {object_1}, last seen near the baseboard smelling faintly of spilled {liquid_1}.\n\nNaturally, I started with the usual suspect: Duchess, our house's sneakiest {animal_1}. When I asked for her alibi, she merely {verb_past_1} atop the bookshelf and flicked her tail as though I were beneath her notice. Classic stall tactic. I sniffed along the rug fringe, dodging two stray {plural_noun_1} and creeping {adverb_1} behind the velvet recliner.\n\nJust as I started losing hope, the upholstery whispered back with one tiny, unmistakable {sound_1}. I pressed my trusty {body_part_1} straight between the cushions and stared down at a pair of gleaming green eyes. Caught red-pawed! Duchess looked mildly {emotion_1}, nudged the missing toy outward, and demanded one hush-money {food_1} to keep the hallway silent.\n\n\"You'll hear from my office,\" I muttered, yelling, \"{exclamation_1}!\" before waddling victoriously back into the sunlight. Another long case closed by an even longer dog."
+  },
+  {
+    "id": "pet_013",
+    "title": "Raccoon Tech Support Desk",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., back deck, alley fence, garage roof" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., blinking, stubborn, moonlight-powered" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., trash lid, Wi-Fi box, garden latch" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., click-clack, beep-boop, crash" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., unplug, wiggle, karate-chop" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., half-eaten bagel, grape, pizza crust" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 404, 15, 99" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., expertly, furiously, cautiously" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., proud, baffled, exhausted" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., extension cords, tin cans, mittens" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., engineer, wizard, night guard" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., soda, puddle water, melted ice cream" }
+    ],
+    "template": "Thank you for calling TrashPanda Help Desk, serving the entire {place_1} from midnight until dawn. My name is Bandito. Before we begin troubleshooting this {adj_1} porch contraption, I need to ask our standard first question: have you tried flipping the locking {object_1} off and back on again?\n\nI leaned over the wooden rail listening for that dreaded {sound_1}, which usually signals a firmware snack-block. \"Hold steady,\" I told my apprentice opossum. \"We simply need to {verb_base_1} the shiny latch while simultaneously fishing out that vintage {food_1} wedged near the hinge.\" Naturally, our customer placed us on hold for {num_1} frustrating seconds when the kitchen light flickered on.\n\nOnce darkness returned, I got back to work, tapping the rubber clasp {adverb_1} with both thumbs until the lid swung wide like magic. Honestly, I felt ridiculously {emotion_1}—especially after untangling three stray {plural_noun_1} blocking the snack cache.\n\nI stamped the service ticket resolved, reminded the neighborhood that every good IT {job_1} accepts tips in shiny wrappers, and toasted our victory with two sips of lukewarm {liquid_1}. Please stay on the line to complete a brief survey using your best hiss."
+  },
+  {
+    "id": "pet_014",
+    "title": "The Duck Pond HOA Board",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., crisp, grumpy, sparkly" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., treasurer, lifeguard, notary" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., swan, bullfrog, goose" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., splashing, singing, belly-flopping" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., lily pads, reeds, marshmallows" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 14, 300, 5" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., oat crumb, pea, watermelon seed" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., clipboard, brass whistle, gavel" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., quack-bam, sploosh, honk" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., sternly, dramatically, nervously" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., outraged, embarrassed, relieved" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., visor, necktie, bowtie" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., wooden dock, weeping willow, picnic table" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Motion denied, Good heavens, Quack yeah" }
+    ],
+    "template": "Good afternoon, waterfowl. Welcome to our monthly Duck Pond Homeowners Association meeting, brought to order on this {adj_1} Tuesday beside the cattails. I am Mallard Mike, your Acting President and unofficial Pond {job_1}, and sadly we must open with Citation #88.\n\nEarlier this morning, our newest resident—one flashy {animal_1}—was caught recklessly {verb_ing_1} through the quiet zone, sending ripples across twelve innocent {plural_noun_1}. Under Bylaw {num_1}, unauthorized wake-making carries a fine of six fresh {food_1} pieces payable before sunset.\n\nI raised my laminated {object_1} for silence, only for the accused to respond with an ear-splitting {sound_1} and glare {adverb_1} straight through my sunglasses. Three elderly turtles looked utterly {emotion_1}, while a tadpole quietly sank beneath his rock to avoid getting drafted onto a committee.\n\nTo keep the peace, I adjusted my soggy {clothing_1} and proposed a compromise: open splash hour runs from noon until two beside the {place_1}, as long as everybody waves politely at the toddlers throwing peas. The entire pond erupted—\"{exclamation_1}!\"—and we adjourned early to go float in circles."
+  },
+  {
+    "id": "pet_015",
+    "title": "Octopus Piano Recital Jitters",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., aquarium lobby, coral gift shop, breakroom" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., shiny, slippery, dazzling" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 8, 44, 12" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Mozart, SpongeBob, Beyoncé" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., plink-plonk, squelch, ta-da" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., jittery, confident, ecstatic" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., sparkly tuxedo, bowtie, mitten" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., starfish, clams, sea cucumbers" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., gracefully, furiously, shyly" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., crab cake, kelp chip, shrimp" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., cheering, swaying, clapping" }
+    ],
+    "template": "Every night after the aquarium security guard locks the front doors, I sneak out of Tank 9, slide across the tile toward the {place_1}, and take my seat at the grand piano. Most visitors assume an octopus only naps behind {adj_1} plastic coral, yet I have been perfecting {num_1}-handed jazz ballads inspired by {celebrity_1}.\n\nTonight was my big debut recital, though my suction cups trembled with one nervous {sound_1} against the white keys. Feeling terribly {emotion_1}, I straightened my imaginary {clothing_1} and nodded toward my packed audience of fascinated {plural_noun_1} pressed neatly against the neighboring glass.\n\nOnce the melody flowed, all eight arms danced {adverb_1} up and down the keyboard—even flipping the sheet music while simultaneously sneaking a bite of leftover {food_1}. By the final booming chord, even the grumpy moray eel was happily {verb_ing_1} in the corner. Not bad for a musician who technically has three hearts beating straight through the encore."
+  },
+  {
+    "id": "pet_016",
+    "title": "The Cautious Pug's Weather Report",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., ominous, mildly damp, terrifying" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., drizzle, sparkling water, pickle juice" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 3, 99, 45" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., yellow raincoat, fleece hoodie, bootie" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., backyard stoop, driveway, living-room rug" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., alarmed, cozy, betrayed" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., wrinkly forehead, tail, paw" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., snort, rumble, splish" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., hot potato, waffle, peanut butter toast" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., hastily, boldly, dramatically" }
+    ],
+    "template": "Breaking news from Window Sill Studio! I am Waffles the Pug, bringing you urgent coverage of this {adj_1} weather event currently threatening our neighborhood. Moments ago, radar—and my own damp nose—detected approximately seven microscopic drops of {liquid_1} drifting across the patio. Forecasters expect outdoor paws to remain mildly inconvenienced for the next {num_1} minutes.\n\nIf you absolutely must venture outside, authorities strongly recommend wearing one double-layered {clothing_1} and staying within two inches of the {place_1}. Personally, I stepped outside, felt deeply {emotion_1}, shook my {body_part_1} with one echoing {sound_1}, and immediately requested an emergency reschedule.\n\nTonight's official forecast calls for a 100% chance of fleece blankets, soft pillows, and dreaming warmly about {food_1}. Please curl up {adverb_1} near the nearest radiator and stay safe out there, folks."
+  },
+  {
+    "id": "pet_017",
+    "title": "Cat Café Performance Review",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., barista, pastry chef, floor manager" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., fluffy, underwhelmed, chaotic" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., oat milk latte, espresso, tuna broth" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 12, 4, 80" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., croissants, coasters, shoelaces" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., majestically, rudely, effortlessly" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., feather wand, cardboard tunnel, muffin tin" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., charmed, furious, sleepy" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., purr-thump, meow, clatter" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., sprinted, blinked, yawned" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., blueberry scone, salmon bit, donut" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., tail, whisker, chin" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Purr-fection, Unacceptable, Bravo" }
+    ],
+    "template": "Have a seat on the velvet cushion, Marmalade. As senior tuxedo manager of Bean & Purr Café, it is time for your ninety-day {job_1} review. First, let us discuss your greeting style: when customers enter looking {adj_1} and desperate for warm {liquid_1}, you nailed the classic slow blink. Unfortunately, you followed it by knocking {num_1} paper napkins and two innocent {plural_noun_1} straight onto the floor.\n\nOn the bright side, your ignoring-customers technique is developing {adverb_1}. Yesterday, a tourist waved that shiny {object_1} right in front of your nose for ten full minutes, and you simply closed your eyes until they felt deeply {emotion_1} and bought extra merch. That level of discipline deserves one solid {sound_1} of praise.\n\nYour main area for growth is break-room pacing. When the kitchen bell rang, you {verb_past_1} straight onto the counter eyeing a cooling {food_1}. Please remember our golden rule: never steal a pastry while guests can see your guilty {body_part_1}. Keep napping hard, stop chasing the Wi-Fi light, and you will earn a promotion to Head Sunbeam Inspector. \"{exclamation_1}!\" Now leave my office—it is 2:00 PM nap time."
+  },
+  {
+    "id": "pet_018",
+    "title": "The Hedgehog Life Coach",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "object_1", "label": "Object", "hint": "e.g., ceramic teacup, flower pot, mitten" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., prickly, overwhelmed, dramatic" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., emails, dandelions, laundry piles" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., wiggle, breathe, curl" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., stressed, fabulous, peaceful" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., mealworm, strawberry, crunchy toast" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., firmly, gently, unapologetically" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., golden retriever, squirrel, peacock" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 3, 20, 100" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., huff-puff, ding, sniffle" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., life coach, wizard, therapist" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Protect your peace, Ouch, Yes" }
+    ],
+    "template": "Take a deep breath and stop hovering over my favorite {object_1}. Yes, I am tiny, yes I look slightly {adj_1}, and yes I charge three snacks per session. Today's coaching topic is setting healthy boundaries—especially when life buries you beneath mountain-sized {plural_noun_1}.\n\nWhenever somebody asks for one extra favor after bedtime, remember my signature technique: politely {verb_base_1} directly into your blanket fort until the room gets the message. Feeling {emotion_1} does not mean you failed; it simply means you forgot to pause for water and one well-earned {food_1}.\n\nSay no {adverb_1}. Do not let an overly enthusiastic {animal_1} talk you into running laps before sunrise. Schedule at least {num_1} minutes of quiet brooding behind a pillow every evening, accompanied by one tiny, dignified {sound_1}.\n\nRemember, folks, this miniature {job_1} spent years learning the finest secret of happiness: soft belly inside, firm spikes outside. Repeat after me: \"{exclamation_1}!\" Now turn off the lamp—my office hours just rolled into a ball."
+  },
+  {
+    "id": "pet_019",
+    "title": "Midnight Ferret Band Rehearsal",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., basement stairs, laundry closet, garage" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., rebellious, velvety, out-of-tune" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., soup pot, empty shoebox, plunger" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., spoons, bottle caps, socks" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., clang-dook, boom, twang" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 3, 19, 80" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., headbanging, sliding, bouncing" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., bandana, sequined vest, mitten" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., wildly, rhythmically, sideways" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., raisin, peanut, marshmallow" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., stunned, ecstatic, sleepy" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Elvis, Taylor Swift, Kermit" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., scattered, applauded, vanished" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Rock on, Encores later, Uh oh" }
+    ],
+    "template": "Lights down, curtains up—and watch out for the spare tennis balls behind the {place_1}! We are Noodles and the Bandits, the fiercest {adj_1} garage-rock trio ever to escape an unlocked playpen. On drums, Ziggy pounds one overturned {object_1} using stolen kitchen {plural_noun_1} for maximum crunch.\n\nOur debut single, \"Who Took My Left Sock,\" kicks off with an explosive {sound_1} followed by {num_1} solid seconds of synchronized ferret bouncing. By the second chorus, our lead singer Pip was completely {verb_ing_1} across the linoleum wearing a miniature red {clothing_1} knotted like a rockstar cape.\n\nHalfway through the guitar solo—performed {adverb_1} on a rubber band stretched across an empty box—the back door creaked open. Our humans froze in fuzzy bathrobes clutching snacks of midnight {food_1}, looking totally {emotion_1} at the miniature concert unfolding beneath the staircase.\n\nWe struck one dramatic finale pose worthy of {celebrity_1}, took a speedy bow, and {verb_past_1} straight inside the dryer vent before anyone could grab a camera. Keep streaming our soundtrack at 3:00 AM, fans, and remember: \"{exclamation_1}!\""
+  },
+  {
+    "id": "pet_020",
+    "title": "The Great Couch Cushion Peace Summit",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., tense, furry, historic" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., living-room sofa, sunlit ottoman, hallway" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., bearded dragon, calico cat, beagle" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., diplomat, referee, mayor" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 4, 17, 92" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., throw pillows, kibble bits, feathers" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., furious, suspicious, relieved" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., fleece blanket, TV remote, chew rope" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., thump, hiss-woof, squeak" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., lettuce leaf, cheese cube, tuna flake" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., sternly, politely, clumsily" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., staring, snacking, sighing" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., bathrobe, tiny necktie, sock" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., ratified, sneezed, scrambled" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., tap water, gravy, chamomile tea" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Peace at last, Snack time, Order" }
+    ],
+    "template": "History will remember Friday afternoon as the most {adj_1} diplomatic negotiation ever held across the {place_1}. At 3:00 PM sharp, representatives from every household faction gathered around the coffee table: one dramatic tabby cat, one hopeful labrador, one opinionated guinea pig, and our calm mediator, Spike the {animal_1}. Appointed Chief Sunbeam {job_1}, Spike tapped the armrest twice to begin talks.\n\nBorder tensions had exploded after {num_1} unexplained territorial disputes involving missing {plural_noun_1} and unauthorized ear-licking. The guinea pig looked visibly {emotion_1} as she accused the labrador of breathing too loudly near her lettuce vault. Meanwhile, the tabby refused to surrender even one inch of the sacred heated {object_1}, punctuating every point with a sharp {sound_1}.\n\nNegotiations nearly collapsed twice over the thorny question of afternoon floor crumbs. Finally, Spike proposed a genius timeshare plan: morning sunbeam goes to the cat, midday snack patrol belongs to the dog, and any stray {food_1} rolling underneath the TV stand gets divided {adverb_1} by wheel size. Everyone paused, silently {verb_ing_1} while doing the snack math in their heads.\n\nThen the front key clicked inside the lock! Wearing her fuzzy blue {clothing_1}, Mom walked in hauling grocery bags. Instantly, all four rivals {verb_past_1} together into an Oscar-worthy pile of innocent cuddlers, drinking peacefully from the communal bowl of {liquid_1}.\n\n\"{exclamation_1}!\" Spike whispered behind the pillow as the treaty stayed safely tucked beneath the cushions—at least until tomorrow morning when somebody hogs the corner spot again."
+  },
+  {
+    "id": "pet_021",
+    "title": "Barnyard Shark Tank Pitch Night",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., hayloft, red barn, tractor shed" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., dazzling, mud-splattered, revolutionary" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., millionaire goose, alpaca, grumpy mule" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., inventor, venture capitalist, barista" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., automatic carrot peeler, tin bucket, bell" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 500, 12, 9000" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., corn cobs, mud boots, feathers" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., apple pie, oat cake, pickle" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., catapult, polish, serenade" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., ka-ching, boing, honk-honk" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., dramatically, hopelessly, confidently" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., buttermilk, apple cider, rainwater" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., skeptical, breathless, thrilled" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., velvet vest, monocle, rubber boot" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., pacing, nodding, giggling" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., wing, snout, hoof" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Elon Musk, Oprah, Bugs Bunny" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., I am out, Deal, Holy hay" }
+    ],
+    "template": "Welcome to Barnyard Tank, broadcasting live under string lights inside the {place_1}! Tonight, ambitious farm entrepreneurs present their most {adj_1} inventions to our toughest investor: Goldie, one intimidating {animal_1} with three barns and zero patience for fluff.\n\nFirst up was Gideon the Goat, chief {job_1} of ChewCorp. He whipped a tarp off his prototype—an oversized {object_1} allegedly worth {num_1} shiny ears of corn. \"Tired of stepping over muddy {plural_noun_1}?\" Gideon bleated, tossing a sample slice of {food_1} toward the panel. \"With one gentle tap, our device can {verb_base_1} any stray bucket straight across the pasture!\"\n\nWhen he pulled the wooden lever for the live demo, the machine rattled with a terrifying {sound_1}, spun {adverb_1}, and splashed lukewarm {liquid_1} directly onto the judge's podium. Goldie blinked slowly, looking remarkably {emotion_1}, and calmly wiped her shiny {clothing_1} with one dry napkin.\n\nNext, a trio of sheep paced nervously—practically {verb_ing_1} in place—before pitching wool-lined headphones designed for cows who hate thunder. Goldie tapped her chin with one steady {body_part_1}, channeled the boardroom intensity of {celebrity_1}, and leaned forward into the hay bale.\n\n\"Goats, I respect the hustle, but that demo nearly flattened my nest,\" Goldie announced. \"Sheep, however... I want forty percent equity and lifetime nap rights beside the heater. {exclamation_1}!\" Every pig in the rafters cheered while the tractor horn blasted the closing theme."
+  },
+  {
+    "id": "pet_022",
+    "title": "The Secret Veterinary Waiting Room Society",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., gleaming, suspicious, lemon-scented" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., waiting room, scale corner, reception desk" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., tuxedo cat, beagle, chinchilla" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., panicked, heroic, betrayed" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., plastic cone, stethoscope, clipboard" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 3, 19, 400" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., belly rubs, nail clippers, magazines" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., freeze, hide, vibrate" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., crinkle, click, rumble" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., liver biscuit, cheese spray, salmon bite" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., instantly, suspiciously, bravely" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., ear, nose, left paw" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., secret agent, nurse, wizard" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., gasped, trotted, melted" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Abort mission, Oh treats, Yikes" }
+    ],
+    "template": "The second those automatic doors hiss shut, we all know the truth: the promise of a scenic car ride was a trap. Inside this {adj_1} lobby near the {place_1}, strangers unite in the Secret Veterinary Waiting Room Society. On Bench One sat a dramatic dachshund whispering dire warnings to one wide-eyed {animal_1} peeking out through carrier bars.\n\n\"Stay calm, rookie,\" the dachshund murmured, looking deeply {emotion_1}. \"Avoid the cold metal table, never admire the clear {object_1}, and whatever you do, stay off the floor square that reports your weight.\" Around the room, pets nodded solemnly. One Persian cat swore she survived {num_1} checkups simply by turning into a heavy rug and refusing to look at any {plural_noun_1}.\n\nOur golden rule was simple: when the nurse opens Door B, immediately {verb_base_1} directly behind your human's knees. Yet just as our courage began crumbling, a legendary sound rippled from the exam hallway—one glorious, hypnotic {sound_1} of a rustling {food_1} pouch.\n\nEvery spine snapped upright {adverb_1}. Ears swiveled like radar dishes, noses twitched, and even the grumpy bulldog tilted his {body_part_1} with sudden optimism. Out stepped the friendliest {job_1} in scrubs, holding snacks like gold medals. Half our secret society instantly {verb_past_1} straight toward the scale crying, \"{exclamation_1}!\"—completely forgetting the rebellion until the ride home."
+  },
+  {
+    "id": "pet_023",
+    "title": "Otter River Cruise & Buffet",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., cruise captain, tour guide, pirate" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., sparkling, breezy, slightly soggy" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., cedar bend, pebble cove, waterfall" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 14, 60, 3" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., river rocks, daisies, floating twigs" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., captain's hat, life vest, bowtie" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., splish-toot, splash, clack" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., lucky pebble, megaphone, wooden paddle" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., clam chowder, shrimp, crunchy mussel" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., juggling, drifting, cheering" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., effortlessly, wildly, joyfully" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., sleepy beaver, heron, turtle" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., enchanted, dizzy, hungry" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., cool river water, lemonade, seaweed soup" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., tossed, applauded, cheered" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., tummy, whisker, front paw" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Bon voyage, Splash-tastic, Yum" }
+    ],
+    "template": "Ahoy, floaters! Welcome aboard Captain Splashy's Five-Star River Cruise, the finest wet-belly adventure ever hosted by an overly enthusiastic {job_1}. Push off smoothly on this {adj_1} morning current as we drift past historic {place_1}, where nearly {num_1} photogenic {plural_noun_1} line the sunny bank.\n\nPlease hold paws with your travel buddy so nobody floats backward into the reeds. I adjusted my imaginary {clothing_1}, gave the water one cheerful {sound_1}, and pulled my favorite {object_1} right out of my armpit pocket. Safety briefing complete!\n\nAt noon sharp, our floating buffet opens—featuring locally cracked {food_1} served straight off the chest while happily {verb_ing_1} downriver. Watch how I crack shells {adverb_1} without spilling a single crumb! On your left, wave politely to Bernard, our resident {animal_1}, who always looks vaguely {emotion_1} whenever my tour group sings sea shanties.\n\nTo wrap up the afternoon, everybody splashed two playful waves of {liquid_1} skyward while we {verb_past_1} past the mossy waterfall. I patted my full, floating {body_part_1}, winked at the shoreline ducks, and reminded my guests to leave shiny pebbles in the tip jar.\n\n\"Next tour departs right after my nap!\" I hollered. \"{exclamation_1}!\" Honestly, life beats walking when you can ride the whole afternoon upside down."
+  },
+  {
+    "id": "pet_024",
+    "title": "The Great Squirrel-Dog Backyard Treaty",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "num_1", "label": "Number", "hint": "e.g., 12, 400, 7" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., furious, velvety, legendary" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., oak fence, patio deck, garden shed" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., general, diplomat, park ranger" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., beagle, gray squirrel, bossy crow" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., acorns, tennis balls, dandelion puffs" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., arf-chatter, boom, boing" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., french fry, hot dog bite, pretzel" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., dramatically, cautiously, happily" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., garden trowel, white napkin, pinecone" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., staring, shivering, pacing" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., shocked, relieved, dignified" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., bandana, tiny cape, sock" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., signed, bounded, wagged" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., hose water, lemonade, puddle fizz" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., tail, ear, paw" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Sherlock Holmes, Yoda, George Washington" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., nap, share, snooze" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Huzzah, Snack truce, Finally" }
+    ],
+    "template": "For {num_1} unforgettable summers, the backyard had known only one constant: this {adj_1} rivalry spanning from the maple roots straight to the {place_1}. On the grass patrolled Rufus, a retired hound {job_1} with floppy ears and legendary stamina. Overhead reigned Princess Nutmeg, the swiftest {animal_1} ever to drop tactical {plural_noun_1} across a patio umbrella.\n\nEvery afternoon unfolded identically. Nutmeg would taunt from branch four with a piercing {sound_1}, Rufus would thunder across the clover, and nobody actually accomplished anything except flattening the tulips. Both sides knew the standoff couldn't last forever—especially after the picnic crisis of last Friday.\n\nRight beside the grill, a toddler dropped one priceless, golden {food_1} directly into neutral territory! Both rivals froze, inching {adverb_1} toward the shiny treasure until Nutmeg waved a folded {object_1} high above her head like a tiny flag of peace. Rufus sat down, quietly {verb_ing_1}, realizing how ridiculous chasing shadows looked in front of the neighborhood sparrows.\n\nFeeling strangely {emotion_1}, Nutmeg adjusted her leaf-green {clothing_1} and hopped down onto the flat garden stone. Together they split the snack cleanly down the middle—two crispy halves for history—and {verb_past_1} straight beside the kiddie pool for celebratory sips of {liquid_1}.\n\nNeither veteran lost their pride. They agreed to three simple terms: bark dramatically twice daily for appearances, never touch the prized squeaky bone, and keep one respectful {body_part_1} length apart during brunch. As wise historians like {celebrity_1} might agree, sometimes it is better to {verb_base_1} than to chase all afternoon.\n\nBoth leaders shook claws, gazed across the sunny grass, and sighed in unison, \"{exclamation_1}!\"—proving even the oldest backyard feuds melt quickly over salted potatoes."
+  },
+  {
+    "id": "pet_025",
+    "title": "The Annual Pet Oscar Awards",
+    "category": "Talking Pets & Animals",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., dazzling, velvety, fur-covered" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., hallway runner, dining room, back porch" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., crimson bowtie, sequined collar, cape" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Meryl Streep, Batman, Jimmy Fallon" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., tennis balls, catnip mice, treats" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., drama teacher, critic, stunt coordinator" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., misty-eyed, breathless, jealous" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., sigh-thump, meow-gasp, drumroll" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 14, 3, 200" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., bacon strip, rotisserie chicken, salmon" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., tragically, gracefully, shamelessly" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., corgi, tuxedo cat, parrot" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., front paw, whisker, eyelid" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., golden bone trophy, squeaky duck, envelope" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., weeping, wagging, applauding" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., bounded, tumbled, strutted" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., sparkling tap water, gravy, milk" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., thank, admire, boop" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., sofa, radiator, toaster" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Roll credits, Good boy, Encore" }
+    ],
+    "template": "Good evening, glamour lovers, and welcome to the most {adj_1} night in living-room entertainment: the Annual Golden Biscuit Awards, live along the red {place_1}! I am your host, Baxter the Beagle, adjusting my pressed {clothing_1} and bringing more charm than {celebrity_1} on a sunny afternoon.\n\nTonight's packed audience includes every diva on the block, clutching gift bags stuffed with gourmet {plural_noun_1}. Before handing out awards, let us applaud our tireless household {job_1} squad for convincing humans we have never once eaten dinner even thirty seconds after finishing dinner. Truly, that takes dedication that leaves me deeply {emotion_1}.\n\nFirst category: Best Dramatic Sigh After Hearing \"No More Snacks.\" Our judges listened to one haunting {sound_1} lasting {num_1} unbroken seconds as our nominee stared directly at a cooling {food_1} on the kitchen counter. The winner slumped {adverb_1} across the hardwood floor with the tragic flair of a true screen legend!\n\nNext came the fiercely contested prize for Best Fake Limp. One tiny {animal_1} held her innocent {body_part_1} midair for an entire morning—right until someone jingled the backyard leash. Ripping open the shiny {object_1}, I watched the whole row erupt, practically {verb_ing_1} over the couch armrest as the victor {verb_past_1} triumphantly onstage.\n\nRaising a ceremonial bowl of chilled {liquid_1}, our champion wiped one tear and promised to {verb_base_1} the trusty living-room {noun_1} for years of steady support. Then the orchestra barked loudly to play her off before she begged for seconds.\n\nThat wraps another unforgettable ceremony, folks! Stay fluffy, never apologize for shedding on black pants, and shout it with me: \"{exclamation_1}!\""
+  }
+]

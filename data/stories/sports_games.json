@@ -1,0 +1,498 @@
+[
+  {
+    "id": "sport_001",
+    "title": "The Three-Legged Race Alliance",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., sparkly, tangled, fearless" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., bathrobe belt, neon scarf, wool sock" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., thunk, boing, screech" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., gracefully, sideways, frantically" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., potato salad, waffle, jalapeño popper" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., cartwheeling, giggling, hopping" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Hold onto your hat, Zoinks, Timber" }
+    ],
+    "template": "At this year's block-party field day, my neighbor and I formed one {adj_1} three-legged racing partnership. We bound our ankles together using my spare {clothing_1}, bumped knuckles, and swore we would move in perfect military rhythm. The instant the starter whistle let out its sharp {sound_1}, my partner launched forward on the wrong foot and yanked us both straight into a synchronized hopping waltz.\n\nWe somehow zig-zagged {adverb_1} past three tangled pairs of cousins and narrowly missed the folding table holding grandma's prized {food_1}. Half the crowd started {verb_ing_1} while cheering us toward the chalk finish line. Five feet shy of glory, my shoelace caught a lawn gnome, I bellowed, \"{exclamation_1}!\" and we rolled across the tape like twin burritos to claim our plastic blue ribbons."
+  },
+  {
+    "id": "sport_002",
+    "title": "Penalty Box for Bad Puns",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., frosty, grumpy, caffeinated" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., librarian, rodeo clown, dentist" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., skated, wobbled, glided" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., dad jokes, elbow pads, whistles" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., mortified, proud, giggling" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., pretzel, warm gravy, coleslaw" }
+    ],
+    "template": "Our Tuesday rec-league hockey game took an unexpected turn when the usual ref called in sick and sent one {adj_1} backup official who worked weekdays as our neighborhood {job_1}. Midway through the first period, our center took a harmless tumble at the blue line and yelled, \"That was ice cold!\" The referee immediately {verb_past_1} to center ice, pointed two gloved fingers, and announced a two-minute minor for terrible {plural_noun_1}.\n\nSuddenly the entire rink went strangely silent except for squeaking blades. Our captain looked deeply {emotion_1} while serving time behind the glass, quietly eating a pocketful of emergency {food_1}. By the third period, both benches were passing polite note cards instead of chirping, and the scoreboard operator gave us the cleanest sportsmanship trophy in league history."
+  },
+  {
+    "id": "sport_003",
+    "title": "Checkmate on the Park Bench",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., confident, wobbly, theatrical" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 42, 7, 900" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., pigeon, raccoon, basset hound" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., teacup, pocketwatch, kazoo" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., blinked, gasped, squinted" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., lazily, menacingly, smugly" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., left eyebrow, nose, elbow" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., blueberry scone, pickle, sesame bagel" }
+    ],
+    "template": "I rolled up to the city park chess tables feeling remarkably {adj_1} after memorizing {num_1} classic grandmaster openings on the bus. The only open seat sat across from a retired baker tossing crumbs to a remarkably plump {animal_1} beside a worn wooden board.\n\nHe tapped the timer using a tarnished brass {object_1} and opened by pushing the weirdest corner pawn I had ever seen. While I {verb_past_1} at the board calculating twelve imaginary forks, he hummed {adverb_1} and adjusted the brim of his sunhat.\n\nFour moves later, my queen was trapped, my knights were confused, and my {body_part_1} was twitching in slow motion. He tipped my king politely with one thumb, nodded once, and offered me half of his toasted {food_1} as consolation. I am strictly sticking to checkers until spring."
+  },
+  {
+    "id": "sport_004",
+    "title": "The Bumper-Lane Miracle",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., shiny, mismatched, fluorescent" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., toaster, velvet cushion, bowling pin" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., clatter-boom, ping, kaboom" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., ricocheted, moonwalked, zoomed" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., bumper rails, arcade tokens, nachos" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Superman, Sherlock Holmes, Shrek" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., triumphant, dizzy, baffled" }
+    ],
+    "template": "In my defense, nobody told me Lane Nine still had the kiddie rails raised when I rented my {adj_1} red-and-green shoes. I gripped the heaviest twelve-pound ball like a priceless {object_1}, took four majestic gliding steps, and launched my curve shot with a dramatic {sound_1}.\n\nThe ball immediately veered left, {verb_past_1} furiously between both glowing {plural_noun_1}, and zig-zagged down the oiled wood like an indecisive pinball. It tapped the head pin with the gentle grace of {celebrity_1} tiptoeing past a sleeping cat—and somehow dropped all ten pins in slow motion. I turned around looking wildly {emotion_1} while the overhead screen played an animation of dancing disco turkeys."
+  },
+  {
+    "id": "sport_005",
+    "title": "Half-Court Shot for a Burrito",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "num_1", "label": "Number", "hint": "e.g., 500, 12, 88" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., fleece bathrobe, glittery sandal, raincoat" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., penguin, llama, grizzly bear" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., slippery, oversized, squeaky" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., breakdancing, hyperventilating, waving" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., wildly, miraculously, awkwardly" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., swish, bonk, whoosh" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., jumbo bean burrito, waffle stack, corndog" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Sweet victory, Holy guacamole, Bingo" }
+    ],
+    "template": "During halftime at the college basketball game, the announcer pulled my ticket number out of the bucket for a shot at {num_1} dollars' worth of free tacos. I jogged onto the polished court wearing my lucky {clothing_1} while the towering foam {animal_1} mascot handed me one noticeably {adj_1} leather basketball.\n\nFive thousand students stood up {verb_ing_1} foam fingers and banging plastic noise sticks. I squeezed my eyes shut, took three choppy skip steps, and flung a rainbow granny shot {adverb_1} toward the rafters.\n\nThe ball clipped the glowing orange shot clock, kissed the glass twice, and tumbled straight through the nylon with a crisp {sound_1}. The arena erupted like we had won the finals, confetti rained on my shoulders, and the sponsor handed me a golden voucher for one legendary {food_1}. I pumped both fists and yelled, \"{exclamation_1}!\" before tripping slightly over the baseline mic cord."
+  },
+  {
+    "id": "sport_006",
+    "title": "The Coin-Toss Indecision Crisis",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., solemn, sunburned, overeager" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., bottle cap, shiny quarter, waffle token" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., orange slices, grass blades, shin guards" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., squinted, gasped, argued" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., snack shack, parking lot, moon" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., exhausted, hungry, suspicious" }
+    ],
+    "template": "Saturday morning soccer was supposed to kick off sharply at nine, yet both teams spent twenty minutes watching one {adj_1} referee inspect the official flipping {object_1}. The visiting captain demanded heads because the wind blew straight past the pile of halftime {plural_noun_1}, while our captain counter-offered a best-of-three rock-paper-scissors summit.\n\nEvery parent on the folding-chair sideline {verb_past_1} loudly and checked their watches while the morning sun drifted past the roof of the {place_1}. By the time the coin finally spun once, hit a dandelion, and landed sideways in the mud, both goalies looked utterly {emotion_1}. We settled the matter democratically by letting the youngest midfielder pick whichever side looked closest to the shade trees."
+  },
+  {
+    "id": "sport_007",
+    "title": "Bunker Shot Into the Birdbath",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., peaceful, breezy, crooked" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., whisper, karate-chop, launch" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., flamingo lawn ornament, garden hose, broom" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., ploop, ker-splash, clink" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., robin, squirrel, grumpy duck" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., rainwater, pickle juice, melted popsicle" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., politely, guiltily, quickly" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., lemonade cookie, cucumber sandwich, muffin" }
+    ],
+    "template": "To sharpen my short game without paying greens fees, I turned our backyard patio into one {adj_1} practice par-three. The plan was simple: softly {verb_base_1} three dimpled foam balls from the mulch pile and land them neatly beside the upside-down {object_1} marking the pin.\n\nMy very first chip shot caught a mystery pebble, sailed cleanly over the hydrangea bush, and dropped straight across the cedar fence with an unmistakable {sound_1}. Two seconds later, one indignant neighborhood {animal_1} poked its head above the slats shaking tiny droplets of soapy {liquid_1} off its feathers.\n\nI froze behind the barbecue grill, hopped {adverb_1} over the compost bin to apologize, and offered my neighbor a peace-offering plate of homemade {food_1}. She smiled, handed back my soaked golf ball on a wooden spoon, and asked if I needed free putting lessons before Sunday."
+  },
+  {
+    "id": "sport_008",
+    "title": "Musical Chairs: Sudden Death",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., gymnasium, wedding reception, bakery" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., folding chairs, casseroles, mittens" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., ferocious, velvet, suspicious" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Beyoncé, Captain America, Kermit" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., shuffling, staring, power-walking" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., screech, buzz, dun-dun-dun" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., stealthily, ruthlessly, smoothly" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., right hip, left elbow, knee" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., stunned, ecstatic, breathless" }
+    ],
+    "template": "Nobody expects full Olympic tension during the birthday cleanup game at the neighborhood {place_1}, yet here we were staring down two final metal {plural_noun_1}. The DJ cranked up one {adj_1} accordion polka remix worthy of {celebrity_1} headlining an arena tour.\n\nMy cousin and my seventy-eight-year-old grandmother began {verb_ing_1} in razor-tight circles around the vinyl seat cushions, neither blinking once. Suddenly the music slammed to a dramatic {sound_1}, freezing the entire room in suspense.\n\nBefore my cousin could even bend her knees, Grandma pivoted {adverb_1}, executed a textbook decoy shimmy, and claimed ninety percent of the winning seat with her trusty {body_part_1}. Everyone burst into applause while my cousin collapsed onto the carpet looking completely {emotion_1}, clutching the runner-up coupon for free bowling shoes."
+  },
+  {
+    "id": "sport_009",
+    "title": "Overly Dramatic Bowling Night",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., legendary, glittery, squeaky" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., crimson cape, sequined glove, bowling shirt" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Batman, Napoleon, Taylor Swift" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., bowling ball, zucchini, teapot" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., whispered, saluted, bowed" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., pins, cheese fries, wristbands" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 17, 404, 3" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., rumble-crash, ping, ka-pow" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., majestically, sideways, nervously" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., root beer, gravy, glitter spray" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., breathless, horrified, proud" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Spare me the glory, Hot dog, Bravo" }
+    ],
+    "template": "Every Thursday night at Sunset Lanes, my buddy Trevor bowls as though the fate of western civilization rests on our league standings. Tonight he arrived wearing one {adj_1} custom {clothing_1} embroidered with fiery lightning bolts, acting less like a casual accountant and more like {celebrity_1} entering a championship arena. He pulled his favorite marble {noun_1} from its velvet rolling bag and buffed every millimeter with a microfiber towel.\n\nFacing a daunting seven-ten split in the final frame, Trevor stepped behind the foul line, silenced our entire booth, and {verb_past_1} softly to his equipment. He told the remaining white {plural_noun_1} that they had haunted his dreams for {num_1} straight winters. Even the lane clerk paused handing out cheesy pretzel bites to watch the theater unfold.\n\nTrevor inhaled deeply, swung backward like a grandfather clock, and released with a deafening {sound_1} that shook the neon ceiling signs. The glossy sphere glided {adverb_1} along the oil line, skipped past the glowing gutter, and clipped the rightmost pin at an impossible mathematical angle. One pin tumbled across the deck, knocking down its distant twin while Trevor spilled half his plastic cup of fizzy {liquid_1} over his lucky wrist brace.\n\nOur whole team leapt onto the vinyl bench feeling completely {emotion_1} while Trevor dropped to one knee and pointed skyward. He raised both fists, shouted, \"{exclamation_1}!\" and then politely apologized to Lane Four for yelling over their birthday song. Final score: a magnificent ninety-four."
+  },
+  {
+    "id": "sport_010",
+    "title": "The Rogue Mascot's Halftime Takeover",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., badger, llama, angry pelican" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., fuzzy, unstoppable, overly caffeinated" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., T-shirt cannon, megaphone, garden rake" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., tube socks, foam hands, burritos" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., moonwalking, kart-racing, juggling" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., toot-toot, boom, screech" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., marching band director, security guard, mayor" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., heroically, frantically, gracefully" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., giant plush ear, left shin, elbow" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., cotton candy, nacho platter, pickle" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., mesmerized, baffled, ecstatic" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 14, 99, 6" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Unleash the fuzz, Oh crumbs, Encore" }
+    ],
+    "template": "The stadium crowd assumed Barnaby the giant plush {animal_1} was just following normal halftime protocol when he cartwheeled past the marching tubas. Instead, our {adj_1} mascot broke clean off-script, confiscated the assistant announcer's pressurized {object_1}, and began launching rolled-up {plural_noun_1} straight into the press box window.\n\nBefore security could untangle the rope barrier, Barnaby started {verb_ing_1} down the fifty-yard line while mimicking the drum major's salute. The brass section tried to drown him out with one thunderous {sound_1}, which only inspired the mascot to lead a spontaneous conga line right around the scoreboard cart. Even the exasperated {job_1} had to pause mid-sprint because the choreography was genuinely impressive.\n\nChasers dove {adverb_1} across the turf and finally caught Barnaby's oversized {body_part_1} near the end-zone pylon—only to discover he had stopped cleanly to sign a child's sticky cone of {food_1}. The entire upper deck erupted, torn between feeling {emotion_1} and demanding double overtime purely for the entertainment value.\n\nThe referees tacked {num_1} extra seconds onto the halftime clock while grounds crew swept up stray glitter confetti. Barnaby struck one final dramatic bow, mouthed, \"{exclamation_1}!\" through his mesh grin, and jogged smoothly back into the tunnel as the most legendary performer of the season."
+  },
+  {
+    "id": "sport_011",
+    "title": "Treaty of the Red Rubber Ball",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., bouncy, dramatic, squeaky" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., blacktop, gymnasium, rooftop" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 19, 300, 4" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., deflected, sprinted, ducked" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., denim jacket, fuzzy mitten, raincoat" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., wooden clipboard, pool noodle, lunchbox" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., juice boxes, gummy worms, whistles" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., solemnly, nervously, loudly" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., pretzel stick, apple slice, cheese puff" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., skeptical, triumphant, relieved" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., boing, clack, huzzah" }
+    ],
+    "template": "Recess dodgeball started off innocently enough with one {adj_1} whistle blast echoing across the sunny {place_1}. Within three minutes, however, a blistering line drive clipped somebody's loose zipper after bouncing off {num_1} separate sneakers, sparking the fiercest playground debate since someone moved the four-square chalk.\n\nTeam Blue insisted our fastest sprinter {verb_past_1} safely behind the yellow cone, while Team Gold demanded an immediate replay reviewing his flapping {clothing_1}. Rather than risk another chaotic free-for-all, both captains called a ceasefire, dragged the equipment monitor's folding {object_1} to center court, and convened formal peace talks.\n\nDiplomats exchanged three boxes of emergency {plural_noun_1} and negotiated {adverb_1} over whether shoulder-graze rebounds counted as catches or honorary saves. Finally, they drafted the Official Compact on the back of a crumpled napkin smeared faintly with crushed {food_1}. Both sides agreed to play clean, shout \"safe\" honestly, and accept the monitor's judgment without sulking.\n\nFeeling strangely {emotion_1}, the captains shook hands, bumped elbows, and tossed the classic red ball skyward with a satisfying {sound_1}. Two seconds later, the bell rang for afternoon math—preserving the newly forged treaty completely undefeated."
+  },
+  {
+    "id": "sport_012",
+    "title": "Windmill Hole Eighteen Vendetta",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., crooked, glowing, haunted" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., brass putter, fiberglass shark, plastic skull" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 14, 72, 9" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., blue lagoon water, lemonade, pancake syrup" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., whirr-clunk, boing, plonk" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., furiously, cautiously, blindly" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., squinting, calculating, trembling" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Albert Einstein, Yoda, Tiger Woods" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., scorecards, rubber balls, paper umbrellas" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., left knee, forehead, pinkie finger" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., victorious, dizzy, humbled" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., soft-serve cone, garlic knot, waffle fry" }
+    ],
+    "template": "Family vacation bragging rights came down to the dreaded eighteenth green at Captain Barnacle's Mini-Golf: one {adj_1} wooden windmill guarded by a winking plaster lighthouse. I lined up my neon orange ball with a slightly bent {object_1}, tied with my older sister at {num_1} strokes apiece and zero mercy remaining in either heart.\n\nJust past the spinning blades waited a miniature waterfall bubbling with sparkling teal {liquid_1} and a narrow brick tunnel shaped like an open whale mouth. Every four seconds, the rusty motor groaned out a mechanical {sound_1}, slamming the painted slats straight across the carpet ramp. I watched my sister tap hers {adverb_1} and somehow bounce through untouched on her second try.\n\nNow the pressure sat squarely on my shoulders while three impatient toddlers stood behind me {verb_ing_1} through giant sunglasses. Channeling the calm laser focus of {celebrity_1}, I counted the wind rhythm, checked both paper {plural_noun_1} fluttering in the breeze, and nudged the ball forward with a whisper-light twitch of my {body_part_1}.\n\nIt grazed the turning wooden fin, shot straight up a faux volcano slope, looped behind a decorative plastic cactus, and dropped dead center into the glowing cup. Too stunned to speak, I raised my pencil in salute, feeling completely {emotion_1}, while my sister reluctantly paid for my celebratory swirl of {food_1}."
+  },
+  {
+    "id": "sport_013",
+    "title": "Board-Game Night: The Property Truce",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., stormy, competitive, cozy" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., top hat token, shiny thimble, ceramic frog" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 12, 850, 3" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., green houses, fake bills, pretzel bowls" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., landlord, courtroom judge, pirate captain" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., gasped, slid, slammed" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., cheesy nacho, licorice twist, brownie" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., ruthlessly, suspiciously, politely" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., betrayed, hilarious, panicked" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., ka-ching, thud, rattle-rattle" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., mortgage, hide, alphabetize" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., left eyebrow, nose, chin" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Judge Judy, Darth Vader, Mary Poppins" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Robber baron, Double sixes, Oh snap" }
+    ],
+    "template": "Rainy Friday evenings are supposed to soothe the soul, yet our living room carpet became a fierce financial courtroom within twenty minutes of setting up the real-estate board game. After one {adj_1} roll of the crooked dice, my tiny pewter {object_1} landed squarely on Uncle Greg's darkest purple square, complete with {num_1} imaginary dollars of rent owed.\n\nHe tapped his towering fortress of plastic {plural_noun_1} like a ruthless medieval {job_1} waiting for tax day. I {verb_past_1} loudly, slid my last dusty five-dollar bill beside the dip tray, and asked if he would accept a side-deal trade featuring one extra-crunchy {food_1} from the snack platter.\n\nMy sister immediately objected {adverb_1}, claiming the rulebook prohibited edible bribery during an active property dispute. Half the couch leaned in feeling genuinely {emotion_1} while my mom rattled the cardboard dice cup with an ominous {sound_1}, reminding everyone we still had to {verb_base_1} two imaginary railroads before midnight.\n\nUncle Greg raised one skeptical {body_part_1}, channeled the fierce authority of {celebrity_1}, and stamped my loan agreement Approved on a spare sticky note. Before anybody could cry, \"{exclamation_1}!\" the dog trotted cheerfully across the dining table, scattering half the tiny pink deed cards under the sofa and declaring victory for the canine party."
+  },
+  {
+    "id": "sport_014",
+    "title": "The Synchronized Cannonball Finals",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., community pool, lake dock, backyard oasis" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., sun-drenched, theatrical, soggy" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., plaid swim trunks, snorkel mask, giant visor" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., kickboards, pool noodles, sunscreen bottles" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., soaring, treading, giggling" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., symmetrically, explosively, dramatically" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., ka-sploosh, boom, bloop" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., sparkling pool water, lemonade, fruit punch" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 10, 47, 9" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., soggy, triumphant, speechless" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., rocket popsicle, watermelon wedge, churro" }
+    ],
+    "template": "Every August, the highlight of summer at our local {place_1} is the fiercely contested Synchronized Cannonball Open. Two fearless lifeguards sat atop the shade umbrella holding cardboard scorecards, dressed in matching {adj_1} whistle lanyards and oversized {clothing_1}. My cousin and I practiced all week off the low edge, stacking stray {plural_noun_1} as target markers while neighbors critiqued our tuck form.\n\nWhen the announcer finally called our team name, we jogged onto the warm diving board, locked elbows, and launched {verb_ing_1} into the bright afternoon sky. At the peak of our bounce, we curled into twin spheres, tucked tight, and plunged {adverb_1} straight toward the deep-end stripe.\n\nA colossal {sound_1} echoed off the chain-link fence, sending a sparkling geyser of cold {liquid_1} high enough to soak the front row of folding chairs and drench the clipboard score sheet. The head judge flashed a soaked cardboard {num_1}, everyone cheered until we emerged completely {emotion_1}, and we celebrated our golden plastic medal by splitting one drippy {food_1} on the sun-warmed concrete."
+  },
+  {
+    "id": "sport_015",
+    "title": "Refereeing on Three Hours of Sleep",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., bleary-eyed, striped, yawny" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., lukewarm espresso, pickle brine, energy tea" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., stumbled, drifted, shuffled" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., whistle, banana, stopwatch" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., sneakers, beach balls, travel brochures" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., tweet-snore, honk, screech" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Bahamas, dental office, bakery" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., dreamily, politely, loudly" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., tour guide, sleep doctor, mascot" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., baffled, supportive, giggly" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., blueberry muffin, bagel, pancake" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Good morning team, Time out, Nap alert" }
+    ],
+    "template": "Never accept an early Sunday basketball assignment after staying up until dawn binging baking documentaries. That morning, one {adj_1} referee stumbled onto the polished gym floor gripping a travel mug of lukewarm {liquid_1} and blinking slowly at the scoreboard. During the jump ball, he accidentally {verb_past_1} backwards two steps and blew furiously into his pocket {object_1}—which turned out to be the plastic cap of his highlighter.\n\nThree minutes in, a point guard took four hasty extra steps past the three-point line with squeaking {plural_noun_1}. The ref pierced the air with a confused {sound_1}, spun his forearms twice, and announced loudly, \"Traveling! Lovely choice—I recommend the {place_1} in November!\"\n\nBoth coaches stared {adverb_1} across the baseline while our mascot gently offered the official a quick chair like a concerned {job_1}. Even the opposing bench looked oddly {emotion_1} rather than angry, cheering warmly whenever the ref actually remembered which team shot toward the north hoop.\n\nAt halftime, the snack stand mom kindly handed him a double-sized {food_1} wrapped in foil. The instant the second half buzzer blared, he snapped upright, shouted, \"{exclamation_1}!\" and called the cleanest, sharpest twenty minutes of basketball anyone had seen all winter."
+  },
+  {
+    "id": "sport_016",
+    "title": "Curling Broom Choreography",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., frosty, zealous, wobbly" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., kitchen mops, wool mittens, teapots" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., granite stone, bowling pin, Dutch oven" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., vacuuming, tango-dancing, skating" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., whoosh-screech, thud, swoosh" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., frantically, rhythmically, clumsily" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Mary Poppins, Fred Astaire, SpongeBob" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., dizzy, proud, bewildered" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., fuzzy sweater, rubber slider, knit beanie" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., hot cocoa, maple syrup, soup broth" }
+    ],
+    "template": "Signing up for our town's beginner curling clinic sounded gloriously cozy until our {adj_1} foursome stepped onto an ice sheet as slick as a buttered frying pan. The instructor handed out lightweight sweeping brushes that looked suspiciously like upgraded {plural_noun_1} and demonstrated how to push the hefty forty-pound {object_1} cleanly toward the painted bullseye.\n\nThe moment our lead released her very first shot, the rest of us sprinted alongside it {verb_ing_1} wildly while hollering \"Hurry hard!\" like anxious housekeepers chasing crumbs before guests arrive. My sweeping stroke emitted an alarming {sound_1}, causing me to skid {adverb_1} forward until I accidentally invented a bold ice-ballet pose straight out of a movie starring {celebrity_1}.\n\nAmazingly, our wobbling red stone kissed the blue ring, knocked the opposing team's rock softly out of play, and parked dead center inside the house. All four of us stood blinking in {emotion_1} delight while dusting frost off my matching {clothing_1}, celebrating our accidental upset over steaming mugs of victory {liquid_1}."
+  },
+  {
+    "id": "sport_017",
+    "title": "The Ping-Pong Basement Rematch",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., wood-paneled basement, garage, attic" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., dusty, legendary, crooked" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 21, 9, 44" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., wooden paddle, spatula, clipboard" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., tick-tock, pow, blip" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., whipped, lunged, ducked" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., tabby cat, hamster, golden retriever" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., effortlessly, wildly, sneakily" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., elbow, left ear, shoulder" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., laundry baskets, ceiling tiles, water pipes" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., relentless, speechless, delighted" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., pepperoni slice, cold waffle, pickle" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Edge ball, Do-over, Top-spin baby" }
+    ],
+    "template": "Beneath the flickering fluorescent bulb of Grandma's {place_1} waited the sacred green table where my cousin and I have battled for {adj_1} supremacy every holiday since age ten. Tied at {num_1}-all in the deciding set, I tightened my grip on the peeling red rubber {object_1} while the room fell completely silent except for the furnace kicking on.\n\nOur rally blazed back and forth in a crisp hypnotic {sound_1} rhythm. I sliced low, he slammed high, and my cousin {verb_past_1} sideways near the upright freezer to rescue an impossible corner drop shot. Just then, the family {animal_1} hopped onto the far corner to supervise the proceedings, batting its tail {adverb_1} right beside the net clamp.\n\nRefusing to blink, I hammered a looping top-spin lob that brushed past my own {body_part_1}, ricocheted softly between two exposed basement {plural_noun_1}, and kissed the very outer white painted edge of my cousin's half. We both froze completely {emotion_1} while the tiny celluloid orb bounced cleanly into an open bag of leftover {food_1}.\n\nI pointed both fingers triumphantly and cried, \"{exclamation_1}!\" before reminding him that house rules strictly count heater-pipe bank shots as legal points until Thanksgiving."
+  },
+  {
+    "id": "sport_018",
+    "title": "Badminton in a Wind Advisory",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., breezy, dramatic, optimistic" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., shuttlecock, hammock, garden gnome" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., whoosh, fwip, twang" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., soared, spiraled, tumbled" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., gazebo roof, maple tree, patio umbrella" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., lawn chairs, rhododendrons, napkins" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., heroically, helplessly, sideways" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., flailing, lunging, squinting" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., amused, stubborn, exhausted" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., grilled skewer, watermelon slice, s'more" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 30, 8, 120" }
+    ],
+    "template": "Only the most {adj_1} backyard athletes leave a badminton net strung between two birch trees on a gusty Saturday afternoon. My first gentle serve launched our neon yellow {object_1} upward, where a mischievous crosswind snatched it with an audible {sound_1}. Instead of arching softly across the net, the feathered little missile {verb_past_1} ninety degrees straight over the edge of the neighbor's {place_1}.\n\nUndeterred, we deployed our emergency backup tube and started calculating windage like coastal sailors. My partner dove behind two tipped-over {plural_noun_1} and swung {adverb_1} at nothing while the birdie looped cheerfully backward like a tiny boomerang. Spectators sat beneath the deck awning {verb_ing_1} with laughter as every match point wandered off into fresh botanical hazards.\n\nFeeling wonderfully {emotion_1} and slightly out of breath, we finally called the match after one monumental overhead smash landed neatly inside an open cooler next to the leftover {food_1}. Total rallies completed: zero. Total giggles logged: at least {num_1}, plus one slightly bent racket rim."
+  },
+  {
+    "id": "sport_019",
+    "title": "The Bocce Ball Driveway Open",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., sunlit, fiercely serious, uneven" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., lawn chairs, garden hoses, clipboards" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., tape measure, magnifying glass, broom handle" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., focaccia, olive skewer, lemon bar" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., rolled, bumped, tiptoed" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., clack, thump, ding" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., dangerously, smoothly, proudly" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., kneecap, ankle, thumb" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., surveyor, opera singer, referee" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., solemn, jubilant, stunned" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 2, 16, 40" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Closer than a whisker, Bella, Oh my stars" }
+    ],
+    "template": "Every Sunday at four o'clock sharp, our cracked cul-de-sac transforms into the {adj_1} championship courts of the Maple Street Bocce Open. Three neighbors set up shaded viewing boxes out of striped {plural_noun_1}, draped a checkered towel across the recycling bin for official trophies, and tucked one yellow steel {object_1} into the belt of our volunteer umpire. Snacks consisted strictly of iced tea and Mr. Conti's prized rosemary {food_1}.\n\nIn the final round, my green sphere {verb_past_1} down the sloped asphalt curb, hopped softly across a stray pinecone, and kissed the tiny white target ball with a musical {sound_1}. Not to be outdone, Mrs. Alvarez bent low, squinted past the glare, and sent her crimson orb skimming {adverb_1} down the exact same gutter crack.\n\nBoth balls came to rest so impossibly tight that the entire neighborhood leaned down on every creaky {body_part_1} to inspect the gap. Summoned with the solemn dignity of a royal {job_1}, our umpire crept forward clutching the measuring tape while spectators held their breath in {emotion_1} silence.\n\nBy exactly {num_1} millimeters, Mrs. Alvarez clinched the golden plastic flamingo cup. She raised both sun-hatted arms, shouted, \"{exclamation_1}!\" and immediately challenged every loser on the block to a rematch right after watering the hydrangeas."
+  },
+  {
+    "id": "sport_020",
+    "title": "Chronicles of the Championship Kickball Rainout",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., stormy, heroic, waterlogged" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., city park, diamond field, mud pit" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., neon rain poncho, striped headband, tube sock" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., umbrellas, orange cones, soggy napkins" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., puddle water, Gatorade, chocolate milk" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., boom-thwack, squelch, ka-plash" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., skidded, cartwheeled, launched" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., recklessly, majestically, sideways" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., left cleat, rubber duck, scoreboard flip card" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., kneecap, nose, right elbow" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., duckling, otter, startled bullfrog" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., splashing, bellowing, sprinting" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Aquaman, Rocky, SpongeBob" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., fearless, drenched, jubilant" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Safe by a mile, Splashdown, We did it" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., soggy hot dog, warm chili bowl, pretzel" }
+    ],
+    "template": "The league rulebook promised clear skies, yet the autumn kickball championship kicked off beneath one {adj_1} blanket of swirling charcoal clouds above the muddy {place_1}. Our entire lineup refused to postpone, fastening every bright {clothing_1} tightly against the wind while both benches huddled under crooked {plural_noun_1} chanting fight songs.\n\nBy the bottom of the sixth inning, the pitcher's mound resembled a swirling moat of lukewarm {liquid_1}. I stepped into the chalkless batter's box, stared down a wobbling red ball dripping with rainwater, and swung my sneaker forward with a mighty {sound_1}. Instead of a monster home run, I produced the world's most awkward spinning bunt—yet it somehow died right inside a deep slippery puddle along the third-base line.\n\nI kicked up muddy roostertails as I {verb_past_1} past first base, rounding toward second {adverb_1} while the outfielder vanished briefly into knee-deep slush. Somewhere past the pitcher's circle, my beloved {object_1} popped cleanly off my foot, stayed glued inside the mud soup, and forced me to finish the basepath hobbling slightly on my bare sock. Mud clung straight to my {body_part_1} like battle paint while one curious neighborhood {animal_1} watched calmly from the dugout bench.\n\nTurning third base, I saw our coach {verb_ing_1} frantic windmills like a soaked lighthouse keeper. Channeling the fearless amphibious energy of {celebrity_1}, I dove headfirst into the shimmering lake surrounding home plate feeling utterly {emotion_1}, hydroplaning ten extra feet right past the surprised catcher's mitt.\n\nThe umpire paused, wiped mist from his glasses, pumped both arms skyward, and roared, \"{exclamation_1}!\" Both drenched rosters erupted in a giant muddy group hug, hauled the soggy cooler toward the pavilion, and celebrated our trophy victory with steaming trays of championship {food_1} before anybody even worried about dry socks."
+  },
+  {
+    "id": "sport_021",
+    "title": "The Great Cornhole State Invitational",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., sequined, breezy, unassuming" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., parking lot, fairground, cul-de-sac" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., glittering vest, satin bowling jacket, straw hat" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., beanbags, pocket calculators, wind socks" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., meteorologist, rocket scientist, announcer" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 21, 14, 300" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., carpenter's level, foam finger, golden trophy" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., laser-precisely, clumsily, dramatically" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., thwump, swoosh, clunk" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., glided, cartwheeled, bounced" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., right wrist, left ear, pinky toe" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., sweet iced tea, root beer, melted butter" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Clint Eastwood, Yoda, Beyoncé" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., fanning, whispering, gasping" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., awe-struck, giddy, stunned" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Nothing but wood, Hole in one, Yeehaw" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., funnel cake, pulled pork slider, corn cob" }
+    ],
+    "template": "My cousin Dale and I only entered the charity beanbag toss because registration included free lemonade. Somehow, six miraculous upsets later, our {adj_1} backyard duo stood blinking under television lights in the gravel {place_1} for the televised state semifinals. Facing us stood the defending legends—two brothers wearing matching flames emblazoned down each custom {clothing_1}.\n\nBefore throwing a single pouch, the champions lined up their waxed resin {plural_noun_1} by weight, consulted wind velocity charts like a seasoned {job_1}, and murmured secret trigonometry formulas about humidity. Every wooden board stood precisely {num_1} feet from the foul tape, verified twice by an official waving one polished brass {object_1}. Even the local barbecue smoke seemed to pause drifting in suspense.\n\nDale stepped up first, swinging his arm {adverb_1} like an old-fashioned screen door. His blue square smacked the painted plywood with a crisp {sound_1}, slid gently upward, and hung right across the glowing lip of the hole. Their lead shooter answered with a high spinning arc that {verb_past_1} straight past our blocker, dropping clean through the chute for three cold points.\n\nTie game, last bag of the tournament, and the sweaty crowd grew quiet enough to hear ice shifting inside every cup. I shook tension loose from my {body_part_1}, sipped one calming swallow of porch-style {liquid_1}, and narrowed my gaze with the serene grit of {celebrity_1}. Half the folding chairs leaned forward {verb_ing_1} softly while the drone camera hovered overhead.\n\nMy final lucky beanbag fluttered through a gentle gust, nicked Dale's blue corner cushion, and nudged both bags cleanly into the painted circle together. Feeling utterly {emotion_1}, I watched the official raise six fingers before yelling, \"{exclamation_1}!\" They crowned us champions with two foam novelty ribbons and an endless platter of carnival {food_1}—not bad for guys who usually aim at patio cushions."
+  },
+  {
+    "id": "sport_022",
+    "title": "Triple-Word Diplomacy at the Dining Table",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., fierce, dusty, unforgettable" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., pumpkin pie, gravy boat, turkey wing" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., wooden tiles, napkins, reading glasses" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 78, 12, 300" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., slammed, whispered, slid" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Shakespeare, Judge Judy, Sherlock Holmes" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., magnifying glass, velvet dictionary, gavel" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., dramatically, skeptically, triumphantly" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., forehead, eyebrow, chin" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., dictionary editor, courtroom lawyer, ref" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., thwack, gasp, ding-dong" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., sparkling cider, cranberry sauce, coffee" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., defending, squinting, shuffling" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., indignant, victorious, dizzy" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., knit cardigan, turkey apron, bowtie" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., ban, celebrate, cross-examine" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., hallway closet, bookshelf, kitchen island" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Challenge accepted, Objection, Bingo" }
+    ],
+    "template": "The second Aunt Miriam cleared the dinner dishes, our polite holiday gathering transformed into one {adj_1} tabletop word-game tournament with zero family forgiveness. Pushing aside the leftover slice of spiced {food_1}, four generations gathered around the spinning board clutching secret wooden racks stocked with freshly drawn {plural_noun_1}.\n\nFor two tense hours, scores climbed neck-and-neck until Uncle Lou laid down six suspicious letters linking straight across two crimson bonus corners for a staggering {num_1} points. He {verb_past_1} his fingertips onto the velvet cloth and declared himself the living heir of {celebrity_1}, already reaching smugly for the dry-erase tally board.\n\nMy sister immediately yelled, \"Hold everything!\" and retrieved the heavyweight family {object_1} from beneath the hall bench. Flipping pages {adverb_1}, everyone squinted hard enough to crease every {body_part_1} at the table while Cousin Ben acted as an overly official {job_1} demanding absolute courtroom quiet.\n\nWith one decisive {sound_1}, the ancient reference volume slapped open between two crystal goblets of chilled {liquid_1}. Lou spent five sweaty minutes {verb_ing_1} his questionable vowel choice, citing poetry from three fictional countries while the cat walked calmly across my blank letter tile.\n\nFeeling wonderfully {emotion_1}, Aunt Miriam adjusted her cozy quilted {clothing_1} and announced that the word was technically legal—provided Lou agreed to wash the roasting pan himself. Rather than {verb_base_1} our newly minted champion straight to the {place_1}, we raised our dessert forks and shouted, \"{exclamation_1}!\" before immediately starting round two."
+  },
+  {
+    "id": "sport_023",
+    "title": "Tour de Cul-de-Sac: Tricycle Grand Prix",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., shiny, over-engineered, squeaky" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., streamers, pool noodles, plastic cones" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., cycling helmet, reflective vest, feather boa" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 12, 500, 3" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., apple juice, iced coffee, pickle water" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., checkered bath towel, kazoo, kitchen timer" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., vroom-squeak, honk-honk, whoosh" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., pedaled, drifted, wobbled" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., left knee, chin, elbow" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., fiercely, hilariously, sideways" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., dachshund, squirrel, grumpy goose" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., cheering, spraying, leaping" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., winded, triumphant, giggly" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., banana muffin, pretzel rod, orange slice" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Pedal to the petal, Pit stop, Checkered flag" }
+    ],
+    "template": "When the neighborhood dads got bored watching televised bike races, they built one {adj_1} endurance circuit around our dead-end loop: the inaugural Adult Oversized Tricycle Grand Prix. Orange sidewalk chalk outlined treacherous hairpin turns beside the mailbox, accented with fluttering handlebar {plural_noun_1}. Every contestant wore aerodynamic sunglasses and an intensely bright {clothing_1} borrowed from the basement closet.\n\nThe official marathon consisted of {num_1} punishing laps past the compost corner, with mandatory pit stops at driveway number four for fresh cups of chilled {liquid_1} and quick tire squeak checks. Our next-door neighbor waved one freshly laundered {object_1} overhead, sounding the opening horn with a loud kazoo {sound_1} that sent six grown adults furiously off the line.\n\nMy handlebars rattled violently as I {verb_past_1} uphill with my {body_part_1} practically bumping the front bell. Passing Mrs. Gomez on the outside curb, I leaned {adverb_1} into the mulch chicane just as one excited little {animal_1} trotted across the finish zone chasing a loose leaf. Spectators packed the lawn furniture {verb_ing_1} foam noodles and misting tired riders with garden sprayers.\n\nSomehow crossing first with two seconds to spare, I collapsed gracefully onto the grass feeling gloriously {emotion_1} while someone handed me a cardboard crown taped next to a victory {food_1}. I wheezed out, \"{exclamation_1}!\" and solemnly announced my immediate retirement—at least until next Saturday's rematch."
+  },
+  {
+    "id": "sport_024",
+    "title": "The Overtime Trivia League Meltdown",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., neighborhood diner, bowling lounge, library hall" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., buzzing, ruthless, caffeinated" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., answer slips, glow sticks, cheesy fries" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 7, 94, 16" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., quizmaster, astronaut, park ranger" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., bzzzt, ding-ding, honk" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., wireless buzzer, rubber chicken, stapler" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., scribbled, whispered, slammed" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., rutabaga, curly fry, jalapeño popper" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., frantically, confidently, blindly" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Albert Einstein, Kermit, Oprah" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., panic-stricken, triumphant, relieved" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., lemon soda, gravy, iced espresso" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., right thumb, forehead, knee" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., sweating, bouncing, calculating" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., platypus, capybara, owl" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., tweed jacket, glittery visor, lucky scarf" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., verify, dance, celebrate" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Final answer, Eureka, Ring the bell" }
+    ],
+    "template": "Tuesday nights at the crowded corner {place_1} turn surprisingly scholarly the moment the tabletop trivia speaker crackles to life. Our loyal quartet—The Mildly Educated—arrived in {adj_1} spirits, clutching lucky stubs of golf pencil and enough blank {plural_noun_1} to write a miniature encyclopedia.\n\nThrough {num_1} brutal categories ranging from medieval cheeses to nineties cartoons, we stayed locked in a dead-heat tie against the reigning champions. The tuxedo-wearing {job_1} mopped his brow, cleared his throat into the echoing microphone, and announced one sudden-death lightning round powered strictly by tabletop buzzers.\n\nUnfortunately, the cheap red circuit box emitted a chaotic {sound_1} every time someone breathed too near our plastic {object_1}. With ten seconds ticking down, our rival table {verb_past_1} furiously over an obscure botany question about the exact country that invented pickled {food_1}. I scribbled three wild guesses {adverb_1} across the napkin while trying to recall any documentary ever narrated by {celebrity_1}.\n\nEveryone froze in our booth looking deeply {emotion_1} as someone knocked over a tiny glass of fizzy {liquid_1} directly beside the buzzer mat. Just as zero flashed red, my teammate slapped down her {body_part_1} right on the dry corner, triggering a booming green lock-in light. Across the room, forty diners leaned in {verb_ing_1} silently while our captain blurted out the strangest fact she remembered about a nocturnal {animal_1}.\n\nThe quizmaster raised one eyebrow beneath his vintage {clothing_1}, stepped toward the folding podium to {verb_base_1} the card twice, and gave two giant thumbs up. We leaped from our vinyl stools, bellowed, \"{exclamation_1}!\" and proudly carried home our gleaming grand prize: a laminated gift certificate worth forty glorious dollars in mozzarella sticks."
+  },
+  {
+    "id": "sport_025",
+    "title": "Cupcake Cup: The Fantasy Draft Fiasco",
+    "category": "Sports & Games",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., over-produced, chaotic, sparkling" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., sunporch, living room, backyard garage" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., spreadsheets, foam fingers, stickers" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., rotating pie chart, spinning wheel, whiteboard" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., frosted cupcake, wing platter, taco bar" },
+      { "key": "job_1", "label": "Job Title", "hint": "e.g., commissioner, weather forecaster, referee" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., dial-up screech, bonk, whoosh" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., root beer, salsa, melted queso" },
+      { "key": "num_1", "label": "Number", "hint": "e.g., 1998, 42, 7" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., slammed, spun, panicked" },
+      { "key": "celebrity_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Shrek, Gordon Ramsay, Einstein" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., wildly, loyally, accidentally" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., blazer, jersey, bathrobe" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., chin, left elbow, nose" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., groaning, laughing, scrambling" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., golden retriever, ferret, parrot" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., horrified, hilarious, hopeful" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., trade, reboot, negotiate" },
+      { "key": "noun_1", "label": "Noun", "hint": "e.g., waffle iron, trophy, garden gnome" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Auto-draft strike, Sleeper pick, Touchdown" }
+    ],
+    "template": "Every August, twelve neighbors gather for our wonderfully {adj_1} fantasy sports draft party inside Steve's screened-in {place_1}. Normally, managers show up lugging color-coded {plural_noun_1} and acting like pro scouts dissecting game film. This season, however, our creative league host replaced the draft board with a giant glittering cardboard {object_1} balanced beside an extravagant triple-tier {food_1} display.\n\nPlaying the role of supreme {job_1}, Steve struck the plastic airhorn just as a rolling thunderstorm knocked out the Wi-Fi router with a tragic {sound_1}. Laptops froze, phones blinked offline, and three frantic cousins accidentally dripped warm {liquid_1} directly onto their cheat sheets. Instead of postponing, Steve declared the league strictly analog until the clock hit midnight.\n\nChaos immediately broke loose during round {num_1}. My uncle blindly {verb_past_1} the cardboard spinner, pointed dramatically like {celebrity_1} calling a play, and {adverb_1} selected a legendary punter who had actually retired back when flip phones were brand new. Meanwhile, my sister zipped up her oversized team {clothing_1}, rested her {body_part_1} confidently against the dip bowl, and insisted her sleeper defense would dominate purely on good vibes.\n\nBy round nine, half the couches were {verb_ing_1} tears of pure disbelief while the family {animal_1} trotted through clutching a stolen sticky note bearing our top quarterback's name. Every manager looked equally {emotion_1} trying to remember which names had already been called aloud versus scribbled behind the lemonade pitcher.\n\nExhausted but refusing to quit, we tried to {verb_base_1} two mismatched backup kickers for a shiny plastic last-place {noun_1} and signed a binding handshake pact over leftover frosting. Steve banged the serving spoon, shouted, \"{exclamation_1}!\" and promised next year we would just spin the wheel blindly from the very beginning—because honestly, our terrible roster somehow went undefeated straight to Thanksgiving."
+  }
+]

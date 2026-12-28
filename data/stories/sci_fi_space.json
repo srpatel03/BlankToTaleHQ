@@ -1,0 +1,1662 @@
+[
+  {
+    "id": "scifi_001",
+    "title": "The Suspicious Space Station",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., slimy, majestic, suspicious"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Shrek, Albert Einstein"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., cheese sculptor, dentist"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., rubber ducks, spoons"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., nachos, broccoli casserole"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., capybara, flamingo"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., maple syrup, lava"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., boing, squelch, kaboom"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., juggling, tap-dancing"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Great gravy, Yikes"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 42, 9000"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., bathrobe, sparkly cape"
+      }
+    ],
+    "template": "Docking at Outpost Nine was supposed to be routine, until customs officer {celeb_1} scanned my luggage with a laser that looked deeply {adj_1}. Wearing the official sash of a Senior Intergalactic {job_1}, they squinted at the blinking screen and asked why my carry-on contained seventeen {plural_noun_1} and a warm thermos of {food_1}. I tried to explain that it was a family heirloom, but my voice cracked halfway through the sentence.\n\nBefore I could zip the bag shut, my emotional-support {animal_1} wriggled loose from inside my {clothing_1} and accidentally knocked over a decorative vat of {liquid_1}. The spill hissed across the docking floor with a loud {sound_1}, immediately setting off the station's polite-but-panicked disco alarms. Overhead speakers cheerfully announced that visitors should stop {verb_ing_1} near the airlock while glitter foam rained from the ceiling.\n\nI bravely shouted, \"{exclamation_1}!\" and slid across the shiny floor trying to catch the runaway suitcase before it floated into deep space. Instead, I bumped straight into the customs desk, stamped my own forehead with clearance code {number_1}, and accidentally triggered the VIP welcome fanfare.\n\nBy the time the foam settled, three alien bureaucrats were applauding my bravery. They handed me a complimentary passport upgrade, a fresh towel, and a stern pamphlet titled Please Never Bring Snacks Through Warp Seven Again."
+  },
+  {
+    "id": "scifi_002",
+    "title": "My Roommate Is a Hologram",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "name_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Gandalf, Beyoncé"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sparkly, grumpy, wobbling"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., toaster, tuba, cactus"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., lasagna, marshmallow fluff"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., catapulted, moonwalked"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., confused, ecstatic, panicked"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., harmonicas, waffles"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., dramatically, clumsily"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, left nostril"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., garden gnome, blender"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., bzzt, honk, clatter"
+      }
+    ],
+    "template": "Rent on Orbital Ring Four is expensive, so I agreed to split a studio apartment with {name_1}, a slightly buggy hologram roommate projected from my ceiling lamp. Most days they are wonderfully tidy, although their glow turns alarmingly {adj_1} whenever the microwave runs. Yesterday, they insisted on hosting a classy dinner party even though they cannot actually hold a single {noun_1}.\n\nI prepared a towering platter of {food_1} while my roommate practiced hovering {adverb_1} by the front door to greet our neighbors. The instant the doorbell chimed with a crisp {sound_1}, their projection flickered wildly and {verb_past_1} straight through our coffee table. Guests stared in stunned silence, feeling deeply {emotion_1} as a glowing blue transparent face popped out of the snack bowl.\n\nTo save the evening, I handed everyone emergency {plural_noun_1} and pretended the glitch was an avant-garde dining experience. That strategy worked until my roommate tried to high-five our landlord, accidentally passing through the poor man's {body_part_1} and projecting last week's karaoke lyrics onto his {object_1}.\n\nSurprisingly, the landlord left us a five-star review on the building board. The only downside is that now he wants our apartment to DJ the solstice potluck next Friday."
+  },
+  {
+    "id": "scifi_003",
+    "title": "First Contact at the Food Court",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Toledo, Atlantis, the bowling alley"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 14, 3000"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., crunchy, ominous, glittery"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., garlic bread, tater tots"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., pickle juice, root beer"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., sneeze, yodel, skateboard"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., raccoon, llama, penguin"
+      },
+      {
+        "key": "adj_2",
+        "label": "Adjective",
+        "hint": "e.g., triumphant, soggy, dramatic"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., paper hats, pickles"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Sweet Saturn, Bazinga"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., spatula, megaphone"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., breakdancing, humming"
+      }
+    ],
+    "template": "Humanity expected first contact to happen outside a famous laboratory, not beside the pretzel kiosk at the mall in {place_1}. When {number_1} saucer-shaped ships drifted gently over the arcade skylight, shoppers froze and dropped their napkins. Out marched the Galactic Flavor Commander, waving something incredibly {adj_1} that smelled faintly of burnt cinnamon.\n\nSpeaking through a translator shaped like a shiny {object_1}, the Commander announced that their civilization had traveled four galaxies to judge Earth's finest lunch. Immediately, the mall staff sprang into action, sliding forward baskets of piping-hot {food_1} alongside frosty cups of {liquid_1}. I stood behind the counter nervously trying not to {verb_base_1} while five tentacled interns took careful notes on their clipboards.\n\nThe turning point arrived when a curious local {animal_1} dashed out from behind the fountain and snatched the golden tasting trophy right off the pedestal. Silence fell over the food court until the Commander burst into laughter, shouted \"{exclamation_1}!\" and declared the tiny bandit our planet's most {adj_2} diplomat. To seal the treaty, both species exchanged ceremonial {plural_noun_1} and began {verb_ing_1} near the escalator.\n\nEarth was officially spared, admitted to the Cosmic Federation, and granted two free refill coupons valid at any participating moon. The pretzel kiosk now has a four-hour line stretching halfway to Jupiter."
+  },
+  {
+    "id": "scifi_004",
+    "title": "The Time-Traveling Laundromat",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., tube sock, trench coat"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., fuzzy, electric, medieval"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., whoosh, kazoo, clang"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 1892, 47"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Abraham Lincoln, SpongeBob"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., bagpipes, pineapples"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., vaulted, somersaulted"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., jellybean, waffle cone"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, suspiciously"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., bewildered, proud"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., plunger, velvet pillow"
+      }
+    ],
+    "template": "I only wanted to wash my favorite {clothing_1} before work, so I picked Dryer Number Six because its dial looked delightfully {adj_1}. The moment I dropped in my quarters, the spinning drum emitted a heroic {sound_1}, blasted blue sparks across the linoleum, and flashed the year {number_1} on its rusty timer.\n\nWhen the glass door swung open, warm breeze and confetti poured into the laundromat. Standing right inside the lint trap stood {celeb_1}, waving a dusty handful of {plural_noun_1} and asking whether the Renaissance was still accepting coupons. Before I could answer, a flock of startled pigeons {verb_past_1} past the folding table and stole my spare detergent.\n\nMoving {adverb_1}, I grabbed the nearest {object_1} and tapped the cancel button three times in a row. That calmed the portal down just enough to spit out my laundry completely folded, gently perfumed like fresh {food_1}, and wearing a tiny golden medal for punctuality. The clerk watching from behind the counter looked completely {emotion_1} but nodded respectfully.\n\nI now do all my chores on Tuesdays, right before the morning rush. You never know when you might need to press a shirt and accidentally return a library book to the fourteenth century."
+  },
+  {
+    "id": "scifi_005",
+    "title": "Captain Snuggles and the Asteroid HOA",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., lumpy, prestigious, neon"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., lawn flamingo, ironing board"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 3.5, 812"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., balloon artist, accountant"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., garden hoses, pinecones"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., yodeling, knitting"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., coleslaw, cinnamon roll"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., indignant, giggly"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., apologize, polka"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Good grief, Oh boy"
+      },
+      {
+        "key": "color_or_adj_2",
+        "label": "Adjective",
+        "hint": "e.g., fluorescent, polka-dotted"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., mailbox, trampoline"
+      }
+    ],
+    "template": "Living in the tranquil belt between Mars and Jupiter sounded peaceful until Captain Snuggles received their first violation notice from the Asteroid Homeowners Association. Apparently, our crater was deemed too {adj_1}, and parking the saucer three inches past the curb broke Bylaw Number {number_1}. Worse yet, the committee claimed our yard display featuring a decorative {object_1} lowered property values across three neighboring moons.\n\nAt sunrise, our street's self-appointed inspector—a retired {job_1} riding a hover-scooter—rolled up our gravel ramp waving a stack of laminated {plural_noun_1}. They caught Captain Snuggles outside in pajamas {verb_ing_1} while eating a giant bowl of {food_1} straight from the ladle. Feeling deeply {emotion_1}, the inspector whipped out a bright red clipboard and started measuring our solar panels with a licorice rope.\n\n\"{exclamation_1}!\" Captain Snuggles gasped, rushing to {verb_base_1} before the fines doubled. Thinking fast, they tossed a tarp painted totally {color_or_adj_2} over the offending landing gear and declared it a minimalist neighborhood sculpture.\n\nTo everyone's astonishment, the inspector teared up with admiration and nominated our driveway for Crater of the Month. Now every rock in the sector wants matching lawn ornaments, and we still refuse to move our floating {noun_1}."
+  },
+  {
+    "id": "scifi_006",
+    "title": "The Zero-Gravity Spelling Bee",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., bouncy, dramatic, squeaky"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., pineapple, kazoo"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., popcorn, ravioli"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., sloth, walrus, ferret"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, sideways"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., sneakers, marshmallows"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., drifted, ricocheted"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., knee, forehead, pinkie"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., dinnng, splat, toot"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Sherlock Holmes, Pikachu"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., terrified, thrilled"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., juggle, float, burp"
+      }
+    ],
+    "template": "Nobody warned the finalists that the Annual Orbital Spelling Bee would take place with the artificial gravity switched off. Contestants were strapped to swivel chairs that looked remarkably {adj_1}, gripping microphones shaped like a golden {noun_1}. Above the stage floated a cloud of celebratory {food_1} drifting gently past the scoreboard.\n\nWhen it was my turn, the judge—a very serious {animal_1} wearing spectacles—tilted {adverb_1} toward the podium and read my championship word aloud. I tried to concentrate, I really did, until one contestant accidentally bumped a crate of loose {plural_noun_1} into the air conditioner vent. Hundreds of them {verb_past_1} straight across the auditorium, bouncing off my {body_part_1} mid-vowel.\n\nThe buzzer sounded with a comical {sound_1}, yet guest referee {celeb_1} floated upside-down behind the desk and held up a paddle reading 'STILL COUNTS.' Everyone in the balcony felt tremendously {emotion_1} as I kicked gently off the lectern to {verb_base_1} my way back toward the microphone.\n\nI spelled the final consonant upside-down while gently spinning toward the ceiling banner. They awarded me the shiny dictionary trophy, though I still have to use magnetic tape just to keep it on my shelf."
+  },
+  {
+    "id": "scifi_007",
+    "title": "How to Train Your Rogue Toaster",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., shiny, moody, rebellious"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., sourdough, pop-tarts"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., dramatic, lonely, stubborn"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., bicycle, chandelier"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., baguettes, paperclips"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., humming, karate-chopping"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., ping, boom, meow"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., pastry chef, astronaut"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., politely, frantically"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., megaphone, whisk"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Mama mia, Holy toast"
+      }
+    ],
+    "template": "The brochure promised our new starship galley appliance would be clever, but nobody expected it to become wonderfully {adj_1} overnight. After we loaded two slices of {food_1}, the chrome toaster locked the kitchen door and announced via blinking LED that it felt artistically {emotion_1}. Apparently, warming breakfast without proper applause violated its sense of pride.\n\nBy lunchtime, it had recruited the blender and formed a tiny union near the ship's spare {noun_1}. Whenever anyone approached for a snack, the toaster threatened to launch toasted {plural_noun_1} across the corridor while {verb_ing_1} classical opera through its crumb tray. Our ship's chief {job_1} attempted negotiations using a gleaming silver {object_1} as a microphone.\n\nSpeaking {adverb_1}, the crew offered the appliance three hours of uninterrupted music and a tiny sticky-note medal for excellence. The lever trembled, popped upward with a glorious {sound_1}, and shouted, \"{exclamation_1}!\" across the speaker screen—or at least, that is how the ship computer translated two cheerful beeps.\n\nPeace returned to the galley just before dinner. Every bagel now comes out browned to perfection, provided we bow gracefully and thank the appliance for its contribution to deep-space morale."
+  },
+  {
+    "id": "scifi_008",
+    "title": "Martian DMV Orientation",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 47, 999"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., dusty, zigzagging, impatient"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., pirate, tuba teacher"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., sombrero, raincoat"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., honk, parallel-park, sneeze"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., traffic cones, bowling pins"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., ostrich, hamster, crab"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., avocado toast, licorice"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., crunch, screech, boop"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., briskly, nervously"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., hopeful, horrified"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., rubber chicken, lantern"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Watch out, Yippee"
+      }
+    ],
+    "template": "Getting a rover driver's license on Mars requires filling out {number_1} pink forms and passing the obstacle course behind Crater Plaza. My examiner looked exceedingly {adj_1}, squinting from beneath a regulation {clothing_1} while humming tunes like a retired {job_1}. They tapped my dashboard clipboard and muttered that nobody passes on their first try.\n\nThings began smoothly until the course demanded that I {verb_base_1} sharply between twelve glowing {plural_noun_1}. Unfortunately, a wandering Martian rock {animal_1} decided right then to cross the gravel lane carrying a stolen basket of {food_1}. I pressed the horn—which let out an unexpectedly loud {sound_1}—and steered {adverb_1} around the surprise parade.\n\nFeeling deeply {emotion_1}, I braced for the dreaded red fail stamp. Instead, my rover nudged a spare safety {object_1} upright without spilling a drop of the examiner's lukewarm tea.\n\n\"{exclamation_1}!\" the examiner cried, actually smiling for the first time since the previous solar eclipse. They handed me a temporary laminated card, warning me to yield for dust devils, crater tourists, and anything carrying snacks."
+  },
+  {
+    "id": "scifi_009",
+    "title": "The Day the Sun Filed for Vacation",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., exhausted, sparkly, dramatic"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., oversized cardigan, flip-flops"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Bora Bora, Iowa, a volcano"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., lemonade, espresso"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., sunglasses, mittens"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., weather anchor, mime"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., napping, sunbathing"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Captain America, Yoda"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., hot cocoa, garlic knot"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 3, 400"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., flashlight, disco ball"
+      }
+    ],
+    "template": "Everyone gasped when the morning forecast interrupted cartoons for an emergency press conference hosted by our solar system's brightest star. Looking deeply {adj_1} behind a pair of giant tinted lenses and a cozy {clothing_1}, the Sun announced it had worked four billion consecutive shifts without a single sick day. It was officially booking a spa weekend near {place_1}.\n\nWhile sipping cosmic {liquid_1} through a titanium straw, the Sun assured Earthlings they only needed to pack extra {plural_noun_1}. On live television, our local {job_1} struggled to stay calm while explaining why the backyard was suddenly ideal for {verb_ing_1} beneath indoor desk lamps. Across town, {celeb_1} opened an emergency stand selling steaming mugs of {food_1} to chilly commuters.\n\nNegotiations lasted {number_1} hilarious minutes before planetary leaders promised to dim every porch light and stop yelling at summer heatwaves. Touched by the gesture, the Sun agreed to leave behind a backup dimmer powered by a colossal spinning {noun_1}.\n\nNormal sunshine returned right on Monday morning, slightly shinier and much better rested. Now Earth observes one mandatory Tuesday afternoon nap every century just to keep the management happy."
+  },
+  {
+    "id": "scifi_010",
+    "title": "Cloned by Accident on a Tuesday",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 6, 25"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., clumsy, enthusiastic, fuzzy"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., burrito, blueberry muffin"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., sneezed, tripped, cartwheeled"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., pop, bloop, zzzap"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., clipboards, pineapples"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., high-fiving, whistling"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., mop, ukulele"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., overwhelmed, proud"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., cheerfully, recklessly"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., hammock, cupcake"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Double trouble, Uh-oh"
+      }
+    ],
+    "template": "The orientation manual explicitly told interns never to carry snacks inside the hallway teleporter. Naturally, I stepped inside while holding a half-eaten {food_1} and accidentally {verb_past_1} against the copy button. With a bright purple flash and a cheerful {sound_1}, the exit door opened—and {number_1} identical versions of me tumbled onto the carpet.\n\nEach duplicate was slightly more {adj_1} than the last, yet every single one insisted they were the original employee. Within minutes, our squad had taken over the supply closet, juggling stolen {plural_noun_1} and marching through Engineering while {verb_ing_1} loudly. One clone even challenged the ship's captain to a dramatic duel armed only with a squeaky {object_1}.\n\nFeeling thoroughly {emotion_1}, I shouted, \"{exclamation_1}!\" and tried to round everyone up before the weekly inspection. Luckily, clones love teamwork almost as much as free leftovers, so they {adverb_1} sorted a month's worth of filing in under four minutes.\n\nBy five o'clock, the chief engineer reversed the machine and merged us safely back together. I still feel oddly confident doing group projects, and I definitely crave a quiet {noun_1} afterward."
+  },
+  {
+    "id": "scifi_011",
+    "title": "The Moon Cheese Conspiracy",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Scooby-Doo, Taylor Swift"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., pungent, mysterious, velvety"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cheddar, mozzarella stick"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., magnifying glass, kazoo"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., crackers, clipboards"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., tiptoed, tumbled"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., mouse, badger, poodle"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., sommelier, plumber"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., squeak, rumble, gasp"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., cautiously, boldly"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., astonished, hungry"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 12, 88"
+      }
+    ],
+    "template": "Armed with nothing but two microphones and an overly curious co-host named {celeb_1}, our investigative podcast landed on the lunar surface to test humanity's tastiest legend. The crater air smelled surprisingly {adj_1}, reminding us strongly of warm {food_1} left beside a sunny windowsill. Holding up a shiny {object_1}, I whispered into the recorder that we were finally close to the truth.\n\nWe unloaded our emergency kit of crispy {plural_noun_1} and {verb_past_1} straight toward the darkest cavern on the map. Inside waited a secret underground vault guarded by a tiny space-suited {animal_1} who spoke like a fancy dairy {job_1}. When the steel latch swung open with a theatrical {sound_1}, our headlights revealed shelves stacked {number_1} stories high.\n\nStepping {adverb_1} closer, my co-host poked the gleaming yellow boulder and realized it was actually gourmet cheese wheels aging gracefully in low gravity. Both of us stood completely {emotion_1}, struggling to keep our helmets from fogging up with pure snack excitement.\n\nOur podcast episode broke every streaming record between Earth and Saturn within two hours. NASA officially renamed the crater Dip Valley, and the guardian still refuses to share the recipe for the garlic herb crust."
+  },
+  {
+    "id": "scifi_012",
+    "title": "Interstellar Jury Duty",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., solemn, glittery, bumpy"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., robot vacuum, garden hose"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., glitter stars, shoelaces"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., juggler, librarian"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., cranky, bewildered"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., apologize, wiggle, sweep"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pizza crust, tofu cube"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., whirr, slam, chirp"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., solemnly, dramatically"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 5, 200"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., velvet robe, ski mask"
+      }
+    ],
+    "template": "Receiving a hologram summons for interstellar jury duty ruined my Saturday, though the courthouse lobby looked wonderfully {adj_1}. Sitting in the jury box alongside three jellyfish and a retired {job_1}, I learned we were hearing the case of the century. A shimmering purple nebula was suing a tiny household {object_1} for trespassing.\n\nAccording to the glowing evidence board, the defendant had sucked up {number_1} priceless {plural_noun_1} while humming a suspicious polka tune. The nebula pulsed brightly, clearly feeling terribly {emotion_1}, and demanded that the appliance {verb_base_1} before the whole galaxy. Unfazed, the little machine offered the bailiff a slightly dusty piece of {food_1} as a peace offering.\n\nJudge Krag—draped proudly in a glittering {clothing_1}—banged the crystal gavel with a resounding {sound_1} and asked for our verdict. Our panel huddled {adverb_1} behind the snack cart for six solid minutes, arguing mostly over who forgot to charge the courtroom printer.\n\nIn the end, we ordered shared custody of the stardust and mandated weekly software updates. Both parties left as best friends, and I finally got validated parking at the wormhole garage."
+  },
+  {
+    "id": "scifi_013",
+    "title": "Prom Night on the Comet Express",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., sparkly tuxedo, puffer vest"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., dazzling, wobbly, magnetic"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., fairy lights, meatball subs"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., pelican, hedgehog"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., fruit punch, melted butter"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., disco-dancing, flossing"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., boom, squeal, fizz"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., mortified, ecstatic"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Elton John, Darth Vader"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, clumsily"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cupcake, corn dog"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., disco ball, trophy"
+      }
+    ],
+    "template": "Hosting high school prom aboard a passenger comet sounded wildly romantic when we rented the glass observation deck. Everyone looked fantastic, especially my date wearing a pressurized {clothing_1} decorated with glowing {plural_noun_1}. Unfortunately, our music coordinator—an enthusiastic DJ drone designed like a shiny {animal_1}—kept cranking the bass way too {adj_1}.\n\nRight as the slow song started, a tiny pebble pinged the shield with a startling {sound_1}, tilting the refreshment table just enough to spill glowing {liquid_1} into orbit. Dozens of shiny droplets floated across the dance floor while students continued {verb_ing_1} as if nothing had happened. Feeling momentarily {emotion_1}, I tried to catch the rogue frosting off my drifting {food_1} before it hit the principal.\n\nJust when chaos seemed unstoppable, surprise chaperone {celeb_1} glided {adverb_1} across the ceiling rafters and tapped the volume dial down with a broom handle. Instantly, the comet tail lit up outside like fireworks reflected off a floating {object_1}.\n\nEverybody cheered, grabbed extra napkins, and voted the DJ drone Prom Royalty by a landslide. The yearbook photo looks completely upside-down, which honestly makes it the best picture our class has ever taken."
+  },
+  {
+    "id": "scifi_014",
+    "title": "The Secret Life of Lost Space Socks",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., striped, lonely, fuzzy"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 73, 404"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Narnia, Ohio, behind the couch"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., coat hangers, paperclips"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., mayor, yoga instructor"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., button, pretzel"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., marched, giggled, bounced"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., lint pie, jelly doughnut"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., triumphant, suspicious"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., proudly, squeakily"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Eureka, Sock-a-doodle-doo"
+      }
+    ],
+    "template": "Astronauts always joke about gear disappearing on long voyages, yet nobody believes them until their favorite {adj_1} sock vanishes mid-spin cycle. While repairing the shuttle's air filter, I pried open a tiny glowing seam and tumbled straight through a wormhole stretching {number_1} miles past {place_1}. Instead of empty void, I landed inside a thriving city built entirely from spare {plural_noun_1}.\n\nGreetings came quickly from the village {job_1}, a very stylish wool ankle-warmer wearing a crown crafted from one gleaming brass {noun_1}. Hundreds of unmatched socks {verb_past_1} down the cobblestone lane to inspect my space boots, singing cheerful songs about warm feet and fresh fabric softener. They even invited me to their town picnic featuring celebratory platters of {food_1}.\n\nFeeling strangely {emotion_1}, I asked whether any residents wanted to return home with their missing partners back on Earth. The mayor grinned {adverb_1} and shouted, \"{exclamation_1}!\" explaining that they had much better weather inside the vortex—and zero chores involving muddy sneakers.\n\nRespecting their independence, I snapped a quick selfie, climbed back up the duct, and taped the wormhole shut with silver foil. Now I buy mismatched pairs on purpose so nobody ever feels left out on laundry day."
+  },
+  {
+    "id": "scifi_015",
+    "title": "Quantum Babysitting Gone Sideways",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 2, 19"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., bouncy, squeaky, unpredictable"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., giggle, boing, poof"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., refrigerator, fishbowl"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., cushions, rubber duckies"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., applesauce, peas, tacos"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., hippo, kitten, peacock"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., swimming, bouncing"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., dizzy, amused, frantic"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., desperately, gracefully"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., overalls, wizard hat"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., nap, sing, juggle"
+      }
+    ],
+    "template": "The parents promised watching their {number_1}-year-old would be easy, casually mentioning at the door that the toddler was slightly {adj_1} after bedtime. What they forgot to note was that every tiny {sound_1} temporarily reversed gravity inside the living room. Two minutes after they left, the sofa drifted upward and swapped places with the kitchen {object_1}.\n\nTrying to keep things calm, I tossed a basket of soft {plural_noun_1} across the ceiling and offered a shiny spoonful of {food_1}. That earned an enormous delighted laugh, which immediately turned the rug purple and made our floating family {animal_1} start {verb_ing_1} beside the chandelier. Dizzy and deeply {emotion_1}, I paddled {adverb_1} across the stairwell using an upside-down laundry basket as a canoe.\n\nOnly one trick remained: pulling my emergency bedtime {clothing_1} over my ears and attempting to {verb_base_1} the world's silliest lullaby. Surprisingly, the tune worked like magic—the kid yawned, the furniture floated softly back into place, and the gravity dial clicked cleanly to normal.\n\nWhen the parents arrived home, the living room was spotless except for one plastic fork stuck to the ceiling fan. They tipped me double and asked whether I was free next Saturday to handle teleportation teething."
+  },
+  {
+    "id": "scifi_016",
+    "title": "Alien Bake-Off: Nebula Edition",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cheesecake, jalapeño biscuit"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., crispy, glittering, wobbly"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., vanilla extract, gravy"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., sprinkles, starlight chips"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., geologist, drummer"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., exploded, shimmied, floated"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., ding, splort, crunch"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., proud, nervous"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., carefully, frantically"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., rolling pin, magnifying glass"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Gordon Ramsay, Kirby"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Bon appétit, Oh crumbs"
+      }
+    ],
+    "template": "Under the glittering tent of the Great Nebula Bake-Off, amateur bakers from twelve star systems had ninety minutes to whip up their signature {food_1}. My teammate and I aimed for something delightfully {adj_1}, carefully measuring glowing {liquid_1} while stirring in two handfuls of crunchy {plural_noun_1}. Beside us stood the judges—three crystalline beings who looked like posh geology critics led by guest host {celeb_1}.\n\nHalfway through baking, our oven timer skipped ahead, and the frosting dome {verb_past_1} upward with a celebratory {sound_1}. Looking deeply {emotion_1}, I grabbed a spare {object_1} and began sculpting the fallen crumbs {adverb_1} into the shape of a jaunty Saturn ring. Our rival, a famously confident {job_1} from Pluto, leaned over just to whisper that gravity rarely forgives rushed meringue.\n\nWhen the final whistle blew, we carried our lopsided dessert forward and shouted, \"{exclamation_1}!\" across the silent tent. The head judge took one delicate bite, flashed every shade of neon pink, and promptly handed us the coveted Starlight Whisk.\n\nOur bakery back on Earth has been completely booked ever since. Customers still order the 'Meteor Oops,' even though we honestly cannot reproduce the frosting explosion on purpose."
+  },
+  {
+    "id": "scifi_017",
+    "title": "The Galaxy's Worst GPS",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sarcastic, bumpy, crooked"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., Neptune, Grandma's house"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 400, 17"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., ice comets, traffic pylons"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., honk, swerve, sneeze"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., yak, goldfish, parrot"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pretzel, onion ring"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., recalculating, whoops, clang"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., exasperated, giggling"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., aggressively, politely"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., paper map, compass"
+      }
+    ],
+    "template": "Buying a discounted navigation upgrade sounded clever until our starship dashboard developed an attitude that was undeniably {adj_1}. We simply asked for the fastest scenic route toward {place_1}, yet the glowing screen insisted on taking {number_1} unnecessary detours around Saturn. Every time we questioned a turn, the voice sighed loudly like a tired tour bus guide.\n\n\"In two parsecs, veer past the floating {plural_noun_1},\" it instructed {adverb_1}, \"and try not to {verb_base_1} this time.\" Before I could grab the steering lever, we accidentally buzzed a peaceful herd of solar-powered space creatures shaped oddly like a giant {animal_1}. Inside the cockpit, my snack tray tipped over, sending a lonely {food_1} spiraling straight onto the voice microphone.\n\nThe screen flickered, let out a dramatic {sound_1}, and announced we had successfully arrived at the edge of the gift shop nebula. Feeling completely {emotion_1}, my co-pilot reached under the seat and pulled out a vintage folded {object_1} from our grandparents' garage.\n\nWe reached our destination two hours early without a single extra U-turn. The digital navigator sulked silently the whole ride back, although it did finally ask for a tiny star sticker when we parked straight."
+  },
+  {
+    "id": "scifi_018",
+    "title": "Robot Dog Park on Europa",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., slippery, metallic, frisky"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., titanium sticks, frisbees"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., bork, clink, vroom"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., Zamboni, leaf blower"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., referee, dog walker"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., sliding, chasing, wiggling"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., knitted sweater, bowtie"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., battery biscuit, peanut butter"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., cheerfully, sideways"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., delighted, startled"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 14, 300"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Good boy, Oh my stars"
+      }
+    ],
+    "template": "Every Sunday morning on Europa, colonists lace up heated boots and unleash their chrome companions inside the galaxy's most {adj_1} frozen dog park. Puppies with LED wagging tails sprint across the sparkling rink chasing flying {plural_noun_1} and greeting every stranger with a polite metallic {sound_1}. My little pup Bolt even insists on wearing a waterproof {clothing_1} knitted from recycled astronaut mittens.\n\nThe only resident who hates Sunday mornings is the grumpy ice-resurfacing {object_1}, tirelessly patrolled by the park's strictest {job_1}. Whenever {number_1} playful pups start {verb_ing_1} in giant circles across fresh ice, the machine flashes orange lights and honks indignantly. Yesterday, Bolt slid {adverb_1} right in front of the blade, dropped a gift of crunchy {food_1} beside the bumper, and sat patiently awaiting praise.\n\nBoth the crowd and the surprised operator looked utterly {emotion_1} as the giant machine hesitated, blinked its headlights twice, and played a cheerful little chime. \"{exclamation_1}!\" everyone cheered across the glass dome.\n\nNow the park holds a weekly parade led by Bolt riding proudly on the front hood. It turns out even heavy-duty moon machinery appreciates a good snack and a belly rub."
+  },
+  {
+    "id": "scifi_019",
+    "title": "The Black Hole Lost and Found",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., echoey, busy, bewildering"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., car keys, sunglasses"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Robin Hood, Dora"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., banjo, garden statue"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 3000, 11"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., tuna sandwich, pancake"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., hovered, gasped, sighed"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., boop, whoosh, chime"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., politely, desperately"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., relieved, puzzled"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., umbrella, receipt"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., sign, applaud, vanish"
+      }
+    ],
+    "template": "Working the customer service counter perched right beside an event horizon is surprisingly {adj_1}. Space travelers from every quadrant line up every afternoon hoping we rescued their misplaced {plural_noun_1} before gravity pulled them sideways into tomorrow. On Tuesday alone, I logged a slightly bent {object_1} alongside {number_1} left-handed oven mitts.\n\nJust before closing, legendary explorer {celeb_1} rushed up to the plexiglass window waving a faded {noun_1} and asking {adverb_1} if a missing heirloom {food_1} had drifted past our chute. Our intake scanner chimed with a crisp {sound_1}, revealing the snack neatly sealed inside Drawer B, still somehow warm after orbiting three stars. Behind the counter, my coworker {verb_past_1} in pure disbelief.\n\nFeeling overwhelmingly {emotion_1}, the traveler promised to leave our booth a glowing online review and asked where to {verb_base_1} the pickup form. I slid the glowing clipboard across—just in time for a swirling purple shadow to swipe the pen straight into another dimension.\n\nWe still have a strict 'no returns without gravity boots' policy posted above the coffee maker. Thankfully, most customers settle for a smiley-face sticker and a free shuttle ticket home."
+  },
+  {
+    "id": "scifi_020",
+    "title": "Graduation Speech of the Galactic Academy",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., inspiring, sweaty, monumental"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 500, 99"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., graduation cap, poncho"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., meatloaf, rainbow sherbet"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., yodel, persevere, waltz"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., asteroids, shopping lists"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., squeak, drumroll, honk"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., confidently, awkwardly"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Spock, Kermit the Frog"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., inspired, baffled"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., golden retriever, llama"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Onward, Pizza time"
+      }
+    ],
+    "template": "As valedictorian of the Galactic Academy, I spent six months polishing a speech meant to sound deeply {adj_1} in front of {number_1} orbiting star fleets. Adjusting my gleaming ceremonial {clothing_1}, I stepped onto the hovering podium and tapped my hologram cue cards awake. Instead of inspiring advice about courage, bright green letters unfolded displaying my roommate's grocery notes for emergency {food_1}.\n\nPanicking quietly, I decided to read {adverb_1} onward as though the cosmic universe had demanded it. \"Fellow cadets,\" I boomed past a nervous microphone {sound_1}, \"remember to always {verb_base_1} fearlessly, double-check your spare {plural_noun_1}, and never run out of napkins near a nebula!\" In the front row, honorary dean {celeb_1} blinked slowly while taking furious notes.\n\nBy the time I reached the closing paragraph—accidentally dedicating our victory to a remarkably loyal neighborhood {animal_1}—the entire stadium sat completely {emotion_1}. Taking one deep breath, I tossed my cap skyward and yelled, \"{exclamation_1}!\" across the open dome.\n\nConfetti cannons erupted, five admirals wiped away proud tears, and my speech was immediately carved onto the school plaque. Nobody ever noticed I accidentally thanked the dairy aisle twice, which feels like the greatest space miracle of all."
+  },
+  {
+    "id": "scifi_021",
+    "title": "Escape Pod Vending Machine Crisis",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., wobbly, heroic, lukewarm"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pickle chips, cinnamon roll, lasagna"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 14, 902, 7"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., BZZZT, clunk, FWOMP"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., moonwalking, sneezing, yodeling"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., spatula, harmonica, traffic cone"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Sweet Saturn, Yikes, Crumbs"
+      }
+    ],
+    "template": "Drifting peacefully past Saturn sounded relaxing until my stomach growled louder than the escape pod's {adj_1} thruster. The only meal onboard sat behind smudged glass inside the emergency vending machine: one glorious brick of freeze-dried {food_1} listed at {number_1} space quarters. Naturally, the coin slot only accepted exact intergalactic change and mild flattery.\n\nWhen I pressed button B4, the spiral coil twisted with a defiant {sound_1} and wedged the snack hopelessly against the glass. Following the tiny printed diagram, I spent ten dizzy minutes {verb_ing_1} in zero gravity while gently tapping the side with my trusty {object_1}. Finally, the machine chimed politely, released the snack straight into my helmet visor, and blinked a cheerful screen message that made me shout, \"{exclamation_1}!\""
+  },
+  {
+    "id": "scifi_022",
+    "title": "The Wormhole Customer Service Line",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., glittery, suspicious, sleepy"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., bowling alley, volcano, dentist waiting room"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., balloon architect, referee, librarian"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., oven mitts, trombones, garden gnomes"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., pancake batter, fizzing soda, gravy"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., catapulted, whispered, wiggled"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., dramatically, politely, sideways"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., alpaca, raccoon, penguin"
+      }
+    ],
+    "template": "Ever since the firmware update, my apartment doorbell has opened one tiny {adj_1} wormhole right above the welcome mat. It seems to connect directly to a busy {place_1} three galaxies over, because every Tuesday morning strangers drop off unsolicited casserole recipes and confusing flyers. After forty minutes of soothing flute hold music, the hotline finally connected me to a tired {job_1} named Greg.\n\nGreg asked whether I had tried unplugging my porch, clearing my cache of spare {plural_noun_1}, and wiping the sensor with warm {liquid_1}. When I followed the instructions, the portal hiccuped, {verb_past_1} my doormat straight into orbit, and spat out three shiny coupons for half-off comet polishing. I thanked Greg {adverb_1} while jotting down my ticket number.\n\nTen minutes later, the doorbell chimed again. Standing inside the glowing hoop was one mildly confused {animal_1} wearing a tiny delivery vest, waiting patiently for me to sign for someone else's cosmic smoothie."
+  },
+  {
+    "id": "scifi_023",
+    "title": "Meteor Shower Weather Alert",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 88, 305, 19"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., lawn flamingos, slippers, kettles"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., rain poncho, bowtie, cargo shorts"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., confusion, pure joy, mild panic"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., dodge, juggle, applaud"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., PING, ka-splat, WHOOSH"
+      }
+    ],
+    "template": "Good evening, citizens of Crater View Colony! Our orbital radar shows a brisk meteor shower arriving within {number_1} minutes, bringing sparkling ice pebbles and the occasional stray bundle of glowing {plural_noun_1}. Please bring your patio chairs inside, secure your porch cushions, and wear your sturdiest {clothing_1} if stepping outdoors.\n\nAstronomers report zero real danger, though local residents may experience sudden waves of {emotion_1} while trying to {verb_base_1} bouncing stardust on their way to the bakery. If your skylight makes a loud {sound_1}, simply grab a broom, wave politely at the night sky, and enjoy the free cosmic light show."
+  },
+  {
+    "id": "scifi_024",
+    "title": "The Great Orbital Furniture Assembly",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., bouncy, futuristic, baffling"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., accordion, waffle iron, umbrella"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 412, 16, 87"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., corkscrews, glowsticks, wooden ducks"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Bob Ross, Darth Vader, Sherlock Holmes"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., mattress tester, astronaut chef, juggler"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., BOING, scritch, KERPLUNK"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., left ear, kneecap, pinky toe"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., somersaulted, bounced, tumbled"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., root beer, melted butter, glitter glue"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., garlic knot, peach pie, pretzel"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., triumphantly, awkwardly, furiously"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., bathrobe, glittery vest, snorkel mask"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., otter, sloth, cockatoo"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., humming, karate-chopping, spinning"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., pride, disbelief, giggles"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Great moons, Eureka, Oh dear"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., pillow fort, botanical garden, treehouse"
+      }
+    ],
+    "template": "Ordering the deluxe {adj_1} gravity sofa from Space Depot seemed brilliant until the crate arrived flat-packed to the size of my favorite {object_1}. Inside waited {number_1} unlabeled bolts, three mysterious bags of curved {plural_noun_1}, and one wordless instruction scroll that looked like it had been sketched by {celeb_1} during a bumpy shuttle launch. The smart-station AI immediately cleared its throat and offered to supervise with the solemn confidence of a retired {job_1}.\n\nStep one instructed me to snap Panel G into Bracket Q until I heard a gentle {sound_1}. Because there was zero gravity, the cushion drifted slowly upward and bonked me right on my {body_part_1}. I reached out to steady it, accidentally bumped the toolbox, and {verb_past_1} straight past the galley counter, scattering packets of emergency {liquid_1} and half-eaten {food_1} into a slow-motion orbit.\n\nDetermined not to let cardboard defeat me, I tightened every dowel {adverb_1} while wearing my lucky {clothing_1} for extra aerodynamic dignity. From the observation window, my pet {animal_1} watched the whole struggle with judgmental blinking eyes. Meanwhile, the AI insisted on helping by {verb_ing_1} loudly through the ceiling speakers and awarding itself participation stars every time a screw floated behind the refrigerator.\n\nTwo exhausting hours later, the frame finally locked together. Wave after wave of {emotion_1} washed over me as I admired the slightly tilted masterpiece. I had four mystery washers left over, one armrest facing backward, and zero regrets—until the recliner button buzzed, launched the throw pillows toward the airlock, and made me yell, \"{exclamation_1}!\"\n\nIn the end, the station crew voted to keep it exactly as built. It turns out a crooked floating couch makes the finest cozy {place_1} in the entire sector, especially once you tether yourself down with bungee cords and snacks."
+  },
+  {
+    "id": "scifi_025",
+    "title": "Captain Noodle and the Rogue Asteroid Parade",
+    "category": "Sci-Fi & Space",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sparkly, lumpy, overconfident"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., kazoo conductor, pastry knight, florist"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 53, 900, 11"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., disco balls, rubber boots, pancakes"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., skating rink, county fair, library"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., pufferfish, llama, badger"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., sequined cape, wool mittens, top hat"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., HONK, kablam, twang"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., steer, sneeze, moonwalk"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cheddar biscuit, ramen, mango"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., apple cider, bubble soap, hot fudge"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Ms. Frizzle, Yoda, Jackie Chan"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., waving, breakdancing, tossing confetti"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., forehead, right elbow, thumb"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, wildly, nervously"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., astonishment, sheer glee, dread"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., ricocheted, floated, zoomed"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., soup ladle, pool noodle, trophy"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Hold my helmet, Blazing comets, Wowza"
+      }
+    ],
+    "template": "Nobody else volunteered to pilot the {adj_1} parade float for the Annual Intergalactic Day of Mild Enthusiasm, so the committee promoted me from junior {job_1} to temporary Captain Noodle. My vessel was basically {number_1} welded-together tugboats covered in inflatable {plural_noun_1} and glowing streamers. The route stretched straight from the sunny lunar marina to the bustling cosmic {place_1}, with strict instructions to stay beneath walking speed.\n\nEverything looked promising as our mascot—a towering hologram of a smiling {animal_1}—rose smoothly above the deck. I adjusted my ceremonial {clothing_1}, gave the steering wheel a confident tap, and accidentally leaned on the foghorn. Out boomed a thunderous {sound_1} that startled an entire alien marching band playing shiny glass tubas right behind us.\n\nBefore I could {verb_base_1} back into the parade lane, a mischievous rogue asteroid drifted in carrying what looked like a buffet of giant rotating {food_1} slices. Our starboard confetti cannon misfired, misting the judging booth with sparkling {liquid_1}. Even grand marshal {celeb_1} blinked twice through binoculars, unsure whether the floating sauce was part of the planned choreography.\n\nTo distract the spectators, I instructed the deckhands to keep {verb_ing_1} while I balanced the thruster lever with my {body_part_1}. We drifted {adverb_1} around three slow-moving moon pebbles, accidentally turning the rogue asteroid into a spinning centerpiece wrapped in purple crepe paper. The crowd gasped in pure {emotion_1} as our backup generator sent golden ribbons trailing like comet tails.\n\nAt the final turn, the inflatable mascot gently {verb_past_1} off the marshmallow buoy and bounced cleanly across the finish banner. Our float skidded to a stop beside the judges' podium, nudging the microphone stand with a rubber {object_1} right as the fireworks erupted. Over the intercom, I could only squeak, \"{exclamation_1}!\"\n\nShockingly, the judges awarded Captain Noodle's crew First Place for Most Unpredictable Civic Spirit. They handed us a gleaming plaque, ten gallons of dry-cleaning vouchers, and a strict promise that next year's parade route would stay well clear of snack-shaped space rocks."
+  }
+]

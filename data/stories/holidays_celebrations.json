@@ -1,0 +1,1677 @@
+[
+  {
+    "id": "holiday_001",
+    "title": "The Surprise Party Nobody Kept Secret",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., festive, glittering, chaotic"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., forty-two, seven, three hundred"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., cockatoo, raccoon, llama"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Yikes, Kaboom, Sweet pickles"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., neon tutu, striped bathrobe"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., gelatin salad, nacho tower"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., honk, splat, kazoo blast"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., rubber chickens, glitter bombs"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., tiptoed, cartwheeled, scrambled"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Captain Crunch, Yoda"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., bewilderment, pure triumph"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., dramatically, suspiciously, loudly"
+      }
+    ],
+    "template": "Aunt Clara spent six full weeks planning the most {adj_1} surprise birthday party in neighborhood history for Grandpa's milestone number {number_1}. She swore every cousin to total silence and even built a secret group chat with strict code words. Unfortunately, the neighbor's pet {animal_1} overheard the rehearsal and spent all afternoon screeching, \"{exclamation_1}! Hide the balloons!\" from the front porch.\n\nBy five o'clock, thirty-five guests had crammed themselves behind the sofa wearing matching party hats and one guy inexplicably showed up in a {clothing_1}. Aunt Clara guarded the kitchen table, where a towering cake shaped like a giant plate of {food_1} tilted dangerously toward the wall. Every time a car drove by, someone whispered \"shush!\" followed by an accidental {sound_1} from the helium tank.\n\nWhen Grandpa finally unlocked the front door carrying two bags of {plural_noun_1}, the entire living room exploded upward in confetti. Nobody stayed hidden—half the family {verb_past_1} straight into the ficus tree while Uncle Ben posed like {celeb_1} behind the lampshade. The banner fell halfway off its tape, dangling upside down over the dog bowl.\n\nGrandpa blinked twice, set down his keys, and stared around the room with total {emotion_1}. Then he smiled {adverb_1}, reached straight for the cake knife, and announced, \"Well, I only figured it out on Tuesday when the baker texted me for directions. Who wants frosting?\""
+  },
+  {
+    "id": "holiday_002",
+    "title": "The Turkey That Refused Dinner",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., heroic, slippery, colossal"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., maple syrup, pickle juice, root beer"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., juggling, sprinting, yodeling"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., trombone, waffle iron, pool noodle"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., clatter, whoosh, boing"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, kneecap, forehead"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., dachshund, ferret, golden retriever"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, frantically, proudly"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., sweet potatoes, cheese puffs"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., oven mitt, snow shovel, ladle"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Great gravy, Jumpin' cranberries"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., bowling alley, backyard trampoline"
+      }
+    ],
+    "template": "Thanksgiving dinner always started peacefully until Uncle Greg announced he was unveiling his {adj_1} secret basting recipe. Nobody questioned him until he poured two full cups of {liquid_1} into the roasting pan while {verb_ing_1} beside the stove. Seconds later, the oven timer chimed, and he reached inside armed only with a dishtowel and a questionable {noun_1}.\n\nThe heavy roasting pan tilted, slid straight off the counter with a dramatic {sound_1}, and brushed past Aunt Bea's {body_part_1} before launching the turkey right onto the kitchen floor. Before anyone could react, the family {animal_1} trotted around the corner, assessed the miracle, and {adverb_1} nudged the bird straight toward the hallway rug.\n\nDinner descended into pure comedy as three cousins tried herding the sliding platter back toward the table using serving spoons and bowls of {food_1}. Grandpa refused to lose the gravy boat and bravely swung a giant {object_1} to guard the cranberry sauce. From the dining room doorway, Grandma simply yelled, \"{exclamation_1}! Order the emergency pizza!\"\n\nHalf an hour later, everyone crowded happily around the {place_1} with paper plates and lukewarm stuffing. The turkey may have lost its dignity, but Uncle Greg still insists the extra floor seasoning deserves a spot in the family cookbook."
+  },
+  {
+    "id": "holiday_003",
+    "title": "The Costume Malfunction on Maple Street",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., legendary, squeaky, radioactive"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., leaf blower, toaster, disco lamp"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., garden gnomes, marshmallows"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., fsssshh, wheeze, pop-pop"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., bobbing, bouncing, waddling"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., marshmallow, blender, blimp"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., ankle, nose, pinky toe"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., tumbled, bounced, ricocheted"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., candy corn, peanut butter cups"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., traffic guard, submarine captain"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Trick or deflate, Timber"
+      }
+    ],
+    "template": "Leo spent all of October building the single most {adj_1} Halloween costume Maple Street had ever seen: an inflatable robot-dragon powered by a tiny battery fan and spare parts from a broken {object_1}. In the mirror, it looked awesome. Outside on the porch, surrounded by glowing pumpkins and plastic {plural_noun_1}, things immediately got weird.\n\nThe moment Leo switched the fan to \"Turbo,\" his zipper jammed shut and the costume let out a loud {sound_1}. Within ten seconds he was swelling wider than the mailbox and {verb_ing_1} sideways down the front steps like a runaway {noun_1}. His little sister tried steering him by grabbing his left {body_part_1}, which only spun him gently into the neighbor's rosebush.\n\nBy the third house on the block, Leo {verb_past_1} straight against a screen door while shouting politely for {food_1} through a tiny mesh window near his chin. The homeowner blinked, chuckled like an amused {job_1}, and dropped three full-size chocolate bars right into his foam claw before pushing him safely back toward the sidewalk.\n\nWhen Leo finally wobbled home and unplugged the battery pack, he collapsed onto the grass yelling, \"{exclamation_1}!\" He couldn't see his shoes all night, yet he still won Best Costume and double shares of the neighborhood loot."
+  },
+  {
+    "id": "holiday_004",
+    "title": "Ten Seconds to Midnight Disaster",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., wobbly, dazzling, overly ambitious"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., tin foil balls, Christmas lights"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., garage roof, backyard deck"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., ninety, fourteen, five hundred"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., tangle, launch, vibrate"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., megaphone, broomstick, waffle maker"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., beep-BEEP, kaboom, sproing"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., mini quiches, cheese dip, pretzels"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., showered, pelted, buried"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., squirrel, poodle, moose"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., hysteria, sleepy joy, relief"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Happy Tuesday, Fire in the bowl"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gloriously, awkwardly, furiously"
+      }
+    ],
+    "template": "Instead of watching New Year's Eve on television, our street decided to drop our own {adj_1} glitter ball made from chicken wire, duct tape, and two hundred shiny {plural_noun_1}. Mr. Patel rigged the pulley system right above the {place_1}, swearing it would descend at exactly midnight. It weighed roughly {number_1} pounds and swayed suspiciously in the winter breeze.\n\nAt 11:58, the countdown rope began to {verb_base_1} on the laundry pole. Two neighbors dashed onto the grass holding a flashlight and a spare {object_1} to poke it free. Right then, someone's kitchen smoke alarm screamed a piercing {sound_1} from burnt {food_1}, convincing half the block that midnight had arrived ninety seconds early.\n\nEveryone screamed \"Zero!\" and yanked the cardboard confetti cannons. Instead of shooting skyward, one cannon aimed sideways and {verb_past_1} the entire front row—plus a deeply startled {animal_1}—in silver paper stars. The glitter ball finally dropped with a heavy thud into the snowbank, still blinking cheerfully in purple and green.\n\nShaking with {emotion_1}, the whole neighborhood raised plastic cups of sparkling cider and toasted \"{exclamation_1}!\" before hugging {adverb_1} in the driveway. Nobody knew what year it felt like, but the lawn stayed sparkly until April."
+  },
+  {
+    "id": "holiday_005",
+    "title": "The Graduation Speech That Went Sideways",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., inspiring, dramatic, squeaky"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., sandwich, lawnmower, encyclopedia"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., fuzzy slippers, cape, snorkel mask"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., four, eighty-two, three hundred"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pickled onions, kale chips, donuts"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., SpongeBob, Abraham Lincoln"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., floss, tap-dance, meditate"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., tube socks, rubber ducks"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., feedback squeal, airhorn, sneeze"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., confusion, admiration, panic"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., applauded, howled, leaped"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., heroically, sheepishly, briskly"
+      }
+    ],
+    "template": "Maya practiced her {adj_1} graduation speech every night for a month. She wanted to inspire her classmates to chase big dreams, stay curious, and never forget the power of a good {noun_1}. On the big morning, she rushed out the door wearing her cap, gown, and lucky {clothing_1}, grabbing the folded printout closest to the toaster.\n\nWhen the principal called her name, she stepped up before {number_1} folding chairs, cleared her throat, and read the first line with total seriousness: \"Never leave the store without two cans of {food_1}.\" Her eyes widened. She had grabbed her grandmother's Saturday grocery list instead of the speech.\n\nToo nervous to stop, Maya committed completely to the bit. She declared that true success—just like {celeb_1} taught us—means remembering to {verb_base_1} daily, return library books on time, and buy sturdy {plural_noun_1} whenever they go on sale. The microphone echoed with a dramatic {sound_1} as she paused for effect.\n\nFor three quiet seconds, the bleachers froze in pure {emotion_1}. Then the entire senior class {verb_past_1} louder than anyone had ever cheered in gym history. Maya bowed {adverb_1}, tossed her tassel, and proudly tucked the grocery list into her diploma cover."
+  },
+  {
+    "id": "holiday_006",
+    "title": "The Great Backyard Snowball Treaty",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., legendary, frosty, dramatic"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., sleds, pool floats, soup pots"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., Olympic judge, pirate captain"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., oversized mittens, wool poncho"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., zig-zagging, belly-flopping, leaping"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., spatula, badminton racket, teacup"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., sploosh, thwump, boing"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., hot cocoa, marshmallow skewers"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., penguin, beagle, yeti"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Ceasefire, Frozen elbow"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., solemnly, clumsily, cheerfully"
+      }
+    ],
+    "template": "The blizzard dropped fourteen inches of packing snow overnight, which meant only one thing: the {adj_1} Elm Street Snowball Tournament was officially on. Both teams constructed crooked forts reinforced with recycling bins, patio cushions, and old {plural_noun_1}. To keep things fair, my twelve-year-old cousin appointed himself official referee, acting with the solemn authority of an overworked {job_1}.\n\nHe blew a plastic whistle while wearing ski goggles and a ridiculously bright {clothing_1}. Seconds later, snowballs arced everywhere as teammates began {verb_ing_1} behind the birdbath. Sam tried blocking incoming volleys with a giant plastic {object_1}, which worked wonderfully until a sneaky snowball smacked his cap with a satisfying {sound_1}.\n\nHalfway through round two, an errant slushball flew clean over the fence and landed squarely in the mailbox, missing the snacks Mom had set out—a tray of steaming {food_1}. Our shivering neighbor peeked over the hedge looking like a confused {animal_1} wrapped in three blankets, then immediately asked which side needed reinforcements.\n\nBy sunset, somebody shouted \"{exclamation_1}!\" and declared a permanent tie. Both armies trudged inside leaving dripping boots by the mat and signed the napkin peace treaty {adverb_1} before claiming the marshmallows."
+  },
+  {
+    "id": "holiday_007",
+    "title": "The Parade Float of Questionable Engineering",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., gigantic, glittery, lopsided"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., armadillo, flamingo, hippo"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., pool noodles, tin cans, sunflowers"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., bakery hill, town square"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., creak, tuba blast, rumble"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., roll, wobble, moonwalk"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., mascot trainer, trombone hero"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., skipping, hustling, sprinting"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., funnel cake, caramel popcorn"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., left shin, eyebrow, thumbs"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Hold the banner, Full reverse"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., sheer amazement, giggling pride"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., stylishly, frantically, proudly"
+      }
+    ],
+    "template": "Every summer our town celebrates Founder's Day with a parade, and this year the community club built a {adj_1} float shaped like a smiling {animal_1}. It stood eleven feet tall, covered entirely in painted cardboard and bright green {plural_noun_1}. Everybody admired it until the judges told our driver to park near the top of {place_1}.\n\nThe moment the band launched into the town anthem, the trailer hitch let out an ominous {sound_1}. Slowly at first, then steadily faster, the entire float began to {verb_base_1} backward right toward the marching trombones. Our town mayor, waving like a pageant-ready {job_1}, didn't notice until his folding chair slid into the foam tail.\n\nThe high school band immediately switched tempos, {verb_ing_1} backward down Main Street without missing a single note. Spectators cheered wildly, assuming the reverse choreography was part of the show, even tossing handfuls of {food_1} onto the moving lawn chairs. One volunteer wedged a wooden crate under the wheel using nothing but pure courage and his bruised {body_part_1}.\n\nWhen the float finally stopped right outside the firehouse, the driver yelled, \"{exclamation_1}!\" The judges gazed up in {emotion_1} and handed our club the trophy for Most Dynamic Entry, which the mayor accepted {adverb_1} from the grass."
+  },
+  {
+    "id": "holiday_008",
+    "title": "The Great Valentine Card Mix-Up",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sparkly, gooey, dramatic"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., twenty-six, ninety, four hundred"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pepperoni pizza, tater tots"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., stickers, macaroni hearts, coupons"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., crossing guard, principal"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., toaster, kazoo, houseplant"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., shuffled, sneezed, catapulted"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., suspense, utter confusion"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Be my snack buddy, Oh fudge"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., gasp, cackle, chime"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., politely, mysteriously, proudly"
+      }
+    ],
+    "template": "The fourth-grade Valentine's exchange was supposed to be sweet, simple, and mildly {adj_1}. Owen carefully stacked {number_1} pink envelopes on the kitchen counter next to his sister's homemade coupon book promising free chores and extra {food_1}. Unfortunately, both piles were decorated with identical gold heart {plural_noun_1}.\n\nThat morning, Owen stuffed the wrong stack into his backpack and proudly handed cards to his teacher, his best friend, and the visiting school {job_1}. Instead of cute jokes, everyone opened heartfelt promises like \"Good for one free polishing of your favorite {noun_1}\" and \"I admire your snack-hoarding energy.\"\n\nMidway through passing them out, Owen tripped over his shoelace and {verb_past_1} the remaining envelopes across the carpet. The whole classroom stared in quiet {emotion_1} as the principal picked up the biggest card of all—the glittery one shouting \"{exclamation_1}!\" across the front in red marker.\n\nInstead of getting in trouble, the cafeteria burst into a giant {sound_1} of laughter. The principal folded the card {adverb_1} into his jacket pocket and announced that if anyone actually had spare tots, he would gladly honor the coupon after recess."
+  },
+  {
+    "id": "holiday_009",
+    "title": "Reunion Olympics: Potato Salad Edition",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., fiercely competitive, sweaty, joyful"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., lawn chairs, folding tables"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., mustard pickles, potato salad"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., seventeen, forty, three"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., ankle, knee, big toe"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., hopping, waddling, tumbling"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., thump, squelch, yahoo"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., garden hose, clipboard, spatula"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., suspense, fierce determination"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Needs more paprika, Clean sweep"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Gordon Ramsay, Winnie the Pooh"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., dramatically, generously, happily"
+      }
+    ],
+    "template": "Every July, forty-five relatives gather at Lakeview Park for the most {adj_1} day of the year: our annual family reunion games. Campers unfold rows of sagging {plural_noun_1}, hang faded banners between oak trees, and argue politely about whose cooler guards the sacred {food_1}. The trophy is a plastic flamingo spray-painted gold back in nineteen ninety-eight.\n\nEvent one was the three-legged race, which featured {number_1} mismatched pairs tied tightly around the {body_part_1} with old kitchen towels. My uncle and grandma led the pack by {verb_ing_1} in total rhythm until they tangled over a frisbee and landed softly in the clover with a joyful {sound_1}.\n\nNext came the main event: the blindfolded taste test. Three stubborn cousins stood behind the picnic table armed with scorecards and a ceremonial {object_1}. Silence fell over the grove, thick with delicious {emotion_1}, as Aunt Rose slid forward the mystery bowls. One cousin tasted a spoonful, squinted, and yelled, \"{exclamation_1}!\"\n\nGrandpa stepped forward like {celeb_1} judging a championship bake-off, took one bite of every bowl, and winked {adverb_1}. \"Tie game!\" he declared. \"Nobody leaves until we finish all four pans and take the group photo twice.\""
+  },
+  {
+    "id": "holiday_010",
+    "title": "Operation Tooth Fairy Detour",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., top-secret, ninja-quiet, squeaky"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., bunny slippers, winter parka"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., plastic dinosaurs, marbles"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., creeeak, crunch, meow"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., flashlight, butterfly net, ladle"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., tabby cat, hamster, parrot"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., leaped, froze, slid"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., shin, elbow, nose"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., cautiously, awkwardly, swiftly"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Abort mission, Sparkle secured"
+      }
+    ],
+    "template": "When seven-year-old Toby lost his wiggling front tooth, Mom and Dad planned a {adj_1} midnight mission worthy of a spy movie. They tiptoed down the hall wearing dark hoodies and fuzzy {clothing_1}, clutching two shiny quarters and a tiny velvet pouch. Unfortunately, Toby's bedroom floor was basically a minefield of scattered blocks and glowing {plural_noun_1}.\n\nDad stepped on the notorious third floorboard, triggering a terrible {sound_1} that echoed through the whole house. Mom froze beside the dresser waving a dimmed {object_1} in silent warning. Even worse, the family {animal_1} was perched squarely on the edge of the pillow, staring straight at them like a tiny furry security guard.\n\nThinking fast, Dad gently tapped a plush bear to distract the pet, which worked until the creature {verb_past_1} sideways right onto Dad's left {body_part_1}. Refusing to wake Toby, Dad held his breath and swapped the tiny envelope {adverb_1} under the blanket.\n\nTwo minutes later they retreated to the kitchen whispering, \"{exclamation_1}!\" They nearly dropped the coins into the dishwasher, yet by morning Toby woke up convinced the Tooth Fairy had amazing balance and slightly clumsy boots."
+  },
+  {
+    "id": "holiday_011",
+    "title": "The April Fools' Breakfast Backfire",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sneaky, ridiculous, goofy"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., googly eyes, stickers, paper clips"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., gelatin cereal, mashed potato sundae"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., blue milk, fizzy lemonade"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., honk, slurp, boing"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., rubber spider, alarm clock, spoon"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., gobbled, gulped, sniffed"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., horror, giggling regret"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Bamboozled myself, April Oops"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., laughing, brushing, sprinting"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., dramatically, quickly, politely"
+      }
+    ],
+    "template": "Nora woke up thirty minutes early on April first determined to pull off the most {adj_1} breakfast prank ever attempted in our kitchen. She glued tiny {plural_noun_1} onto every juice carton, frozen-glued a decoy bowl of {food_1} overnight, and tinted the pitcher with harmless drops of electric-colored {liquid_1}. Then she hid behind the doorway awaiting the morning bus rush.\n\nAt 7:15, the school bus horn blew a loud {sound_1} from the corner. Suddenly panicked about missing her ride, Nora dashed back to the table, totally forgetting which plate held the trick {object_1}. She grabbed the closest spoon, took one gigantic bite, and {verb_past_1} her very own decoy breakfast before realizing it was solid gelatin.\n\nHer little brother stood in the doorway wearing a grin of pure {emotion_1} while holding her real toast safely behind his back. \"Shout out, '{exclamation_1}!'\" he teased as the whole family started {verb_ing_1} around the island. Nora spat the bite into a napkin, saluted {adverb_1}, and agreed to retire from pranking until next spring."
+  },
+  {
+    "id": "holiday_012",
+    "title": "The Gingerbread Skyscraper Collapse",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., epic, sticky, ambitious"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., seven, twelve, fifty"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., pretzel rods, gumdrops, licorice"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., candy canes, sugar cubes"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., skyscraper architect, structural rebel"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., caramel drizzle, vanilla icing"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., leaning, trembling, shimmering"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., crack, crumble, splat"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., gingerbread moose, squirrel"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Sweet avalanche, Sugar down"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., frosting-covered pride, defeat"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., boldly, delicately, messily"
+      }
+    ],
+    "template": "Our holiday cookie contest began innocently with cute cottages, until Aunt Tessa and Uncle Mike turned it into the most {adj_1} engineering duel of December. Instead of building a cozy cabin, they vowed to construct a tower {number_1} stories tall reinforced with crispy {food_1} and diagonal beams of peppermint {plural_noun_1}.\n\nWearing paper chef hats, they hovered over the dining table like each was an exhausted {job_1} on a tight deadline. They piped triple layers of thick {liquid_1} between walls, cheered every time a balcony held, and completely ignored the fact that floor four was clearly {verb_ing_1} toward the punch bowl.\n\nJust as Tessa balanced the final marshmallow chimney on top, the kitchen door swung open and caused a tiny draft. With one tragic {sound_1}, the entire sugary tower folded gracefully downward, burying a lone cookie {animal_1} beneath sprinkles and frosted rubble. Everyone gasped, \"{exclamation_1}!\" before bursting into giggles.\n\nUncrowned yet radiating {emotion_1}, the rivals patted the ruins {adverb_1} and renamed their entry \"The Cozy Winter Cabin After a Very Small Earthquake.\" They won zero engineering medals, though the guests devoured the whole site in under ten minutes."
+  },
+  {
+    "id": "holiday_013",
+    "title": "The Piñata That Fought Back",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., indestructible, sparkling, grumpy"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., unicorn, donkey, armadillo"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., stickers, bouncy balls, chocolates"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., scarf, sleeping mask, oven mitt"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., six, forty, fifteen"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., pool noodle, foam bat, broom"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., whiffed, spun, launched"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., whoosh, bonk, ping"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., lemonade stand, kiddie pool"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Candy fortress, Take cover"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., wildly, triumphantly, finally"
+      }
+    ],
+    "template": "For Sofia's ninth birthday, her dad proudly made a homemade piñata—a {adj_1} rainbow-colored {animal_1} stuffed to bursting with fruit chews and tiny {plural_noun_1}. Unfortunately, he reinforced it with eight extra coats of glue and newspaper, turning the cute craft into an armored vault hung safely from the oak tree.\n\nEach kid put on a polka-dot {clothing_1} as a blindfold, spun around {number_1} times, and swung a battered {object_1} into empty air. Even when someone finally landed a direct hit, the bat simply {verb_past_1} backward with a hollow {sound_1}, while the breeze sent the piñata swinging dangerously close to the backyard {place_1}.\n\nAfter twenty valiant attempts, everyone yelled, \"{exclamation_1}!\" and handed the bat to Grandma, who refused the spin and squinted straight at the tail. She tapped the bottom seam once, smiled, and out rained candy {adverb_1} across the lawn like a sparkling confetti storm while kids scrambled joyfully under the branches."
+  },
+  {
+    "id": "holiday_014",
+    "title": "The Easter Egg Hunt Conspiracy",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., legendary, sneaky, glowing"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., twelve, forty, one hundred"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., jelly beans, stickers, tiny hats"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., rose garden, mailbox, treehouse"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., tiptoeing, digging, peeking"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., bunny ears, rain boots, bow tie"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., squirrel, duck, chihuahua"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., rustle, chirp, aha"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., magnifying glass, garden trowel"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Plot twist, Golden victory"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., suspicion, breathless delight"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., shamelessly, triumphantly, swiftly"
+      }
+    ],
+    "template": "The spring egg hunt stayed calm every year until Uncle Dan introduced the {adj_1} Golden Egg—worth bragging rights, a shiny ribbon, and {number_1} extra pieces of candy. Toddlers scooped up pastel eggs filled with chocolate and bright {plural_noun_1} in minutes, leaving teenagers and competitive aunts furiously patrolling every corner of the yard, including behind the {place_1}.\n\nSoon, grown adults were shamelessly {verb_ing_1} beneath lawn swings wearing pastel {clothing_1} and waving wicker baskets. Even the neighborhood {animal_1} trotted along the fence line as if personally invested in the clue map. Every tiny {sound_1} in the bushes drew three cousins armed with flashlights and a borrowed {object_1}.\n\nForty minutes later, Uncle Dan casually pointed straight upward at the empty watering can hanging from the porch hook. \"{exclamation_1}!\" everyone groaned in collective {emotion_1}. Dan reached down, popped the lid open {adverb_1}, and handed the golden prize to the youngest toddler, who immediately tried chewing the plastic shell instead."
+  },
+  {
+    "id": "holiday_015",
+    "title": "Fireworks Over the Wrong Lake",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., sizzling, patriotic, chaotic"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., watermelon wedges, coleslaw, corn dogs"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., sparklers, mosquito coils, beach balls"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., picnic blanket, dock, neighbor's hedge"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., psst-THWACK, kaboom, splash"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., stars-and-stripes socks, sun visor"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., blasted, soaked, drenched"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., lawn chair, picnic cooler, umbrella"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., ducking, dancing, sliding"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., soggy cheer, awe, panic"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Save the potato chips, Boom and bloom"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., frog, golden doodle, goose"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gloriously, dramatically, politely"
+      }
+    ],
+    "template": "The Fourth of July started as a totally classic, sun-baked, {adj_1} block picnic beside the water. Families spread out checkered quilts, traded secret bowls of {food_1}, and handed kids glow sticks and unlit {plural_noun_1} as twilight painted the sky deep indigo. Everyone claimed front-row seats directly across the damp grass near the {place_1}.\n\nRight as the very first firework blossomed overhead with a booming {sound_1}, the automated lawn sprinkler timer clicked on three minutes early. Wearing crisp {clothing_1}, Grandpa tried stomping on the pop-up valve, which immediately {verb_past_1} the entire front row in freezing mist. People grabbed their snacks and hoisted a folding {object_1} overhead like a brave shield.\n\nInstead of ruining the show, everyone started {verb_ing_1} between water jets while bursts of red, gold, and turquoise lit the clouds above the wrong end of the lake. Kids squealed in {emotion_1} yelling, \"{exclamation_1}!\" while a remarkably unbothered {animal_1} sat squarely in the middle of the puddle.\n\nWhen the finale faded into smoky sparkles, our neighbors applauded {adverb_1}—dripping from hair to sneakers, yet agreeing it was the coolest backyard water-and-fireworks show in county history."
+  },
+  {
+    "id": "holiday_016",
+    "title": "The Gift Wrap Emergency Squad",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., urgent, glittery, tangled"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., ribbons, toaster ovens, slippers"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., eleven, thirty-four, six"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., aluminum foil, masking tape, newspaper"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., burrito, spacecraft, pineapple"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., crumpled, improvised, wrestled"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., riiiip, ding-dong, beep"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., gingerbread men, peppermint bark"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Tape down, Mystery parcel"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., proudly, hastily, suspiciously"
+      }
+    ],
+    "template": "At 11:20 p.m. on Christmas Eve, Dad declared a {adj_1} living-room emergency: we had completely run out of scotch tape and shiny paper with {plural_noun_1} still waiting to be wrapped. Knowing morning would arrive in roughly {number_1} short hours, the whole hallway turned into a frantic wrapping studio powered by stubborn determination and kitchen snacks.\n\nMom raided the pantry and returned victorious holding two rolls of sturdy {object_1} and bright rubber bands. My sister wrestled a lopsided bicycle helmet until it vaguely resembled a shiny silver {noun_1}. Meanwhile, I accidentally {verb_past_1} a battery-powered greeting card that started playing elevator carols right after every loud {sound_1} from the scissors.\n\nFueling ourselves on leftover {food_1}, we scribbled hilarious clue tags on sticky notes and yelled, \"{exclamation_1}!\" whenever a corner refused to fold flat. By midnight, the pile under the tree gleamed {adverb_1} like an alien spaceship cargo hold—and nobody suspected a single clue about what sat inside."
+  },
+  {
+    "id": "holiday_017",
+    "title": "The Ugly Sweater Fashion Tribunal",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., blinding, itchy, triumphant"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., jingle bells, pom-poms, pinecones"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., reindeer, sloth, llama"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., battery pack, disco globe, teacup"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., jingle-bzzz, toot, sparkle-ping"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., runway judge, traffic controller"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., strutting, blinking, twirling"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., balloon, toaster, magnet"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., cheese cubes, sugar cookies"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., dizzy triumph, confusion"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Festive overload, Clear the runway"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., victoriously, carefully, brightly"
+      }
+    ],
+    "template": "The annual winter party featured a fiercely judged contest for the most {adj_1} holiday sweater in the building. Most people stitched tinsel garlands, bows, or noisy {plural_noun_1} across green wool. Priya took things much further by hot-gluing a knitted patch of a sunglass-sporting {animal_1} wired straight into a blinking {object_1} hidden in her pocket.\n\nWhen she flipped the switch on the makeshift runway, her collar blinked bright neon and emitted a cheerful little {sound_1} every six seconds. Our boss gripped a shiny trophy like a serious {job_1}, narrowing his eyes as contestants began {verb_ing_1} beside the snack table. The winter static in the carpet was so fierce that a stray helium {noun_1} immediately drifted over and stuck neatly to Priya's left sleeve.\n\nUnfazed, Priya kept smiling while dodging trays of festive {food_1} until the applause meters nearly rattled the windows. Swept up in {emotion_1}, the crowd chanted, \"{exclamation_1}!\" before awarding her First Place. Priya accepted the golden hanger {adverb_1}, even though she couldn't turn off the lights until the parking lot."
+  },
+  {
+    "id": "holiday_018",
+    "title": "The Wedding Cake Detour",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., romantic, wobbly, sun-drenched"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., three, five, ninety"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., peonies, fairy lights, lanterns"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., wooden garden bridge, rose arbor"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., florist, DJ, juggler"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., speaker stand, giant vase, cello"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., sidestepping, tiptoeing, balancing"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., creak, gasp, harp glissando"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., raspberry frosting, buttercream"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., nose, pinky, elbow"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., swan, corgi, dragonfly"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., relieved laughter, awe"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Cake saved, Toast the wobble"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, narrowly, happily"
+      }
+    ],
+    "template": "My cousin's backyard wedding was supposed to be a serene, {adj_1} afternoon surrounded by {number_1} glowing arches wrapped in white {plural_noun_1}. Everything ran like magic right up until dessert time, when the reception pathway bottlenecked straight across a narrow {place_1} above the koi pond.\n\nAt the exact worst second, the enthusiastic {job_1} tried rolling a tall {object_1} across from the left, while Uncle Eddie marched from the right holding the towering three-tier wedding cake. Both helpers froze midway, awkwardly {verb_ing_1} while the wooden planks gave a theatrical {sound_1} beneath their dress shoes.\n\nThe top tier leaned gently toward the left, leaving a tiny smudge of sweet {food_1} right on the edge of Eddie's {body_part_1}. Guests stood frozen with raised phones while a curious {animal_1} watched from the lily pads below. With teamwork worthy of tightrope walkers, the pair leaned opposite ways and glided past safely.\n\nThe garden erupted in {emotion_1} as the bride laughed and shouted, \"{exclamation_1}!\" They set the cake {adverb_1} onto the cloth table, snapped their favorite photo beside the leaning frosting, and danced under the string lights until midnight."
+  },
+  {
+    "id": "holiday_019",
+    "title": "The Groundhog's Coffee Break",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., chilly, pompous, sleepy"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., velvet top hat, woolen cape"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., six, twelve, two hundred"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., park gazebo, donut table"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., marmot, tabby cat, beaver"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., glazed cruller, blueberry muffin"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., drumroll, crunch, giggle"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., nibbled, blinked, shrugged"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., delight, bewildered patience"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Spring has glaze, Six more bites"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., officially, warmly, proudly"
+      }
+    ],
+    "template": "Every second of February, crowds shiver on the town green for a {adj_1} morning ceremony starring our town's favorite furry forecaster. The mayor marched out adjusting his tall {clothing_1}, flanked by {number_1} cameras waiting nervously to see whether winter would drag on forever. He tapped lightly on the wooden stump—only to realize the ceremonial door stood completely empty.\n\nWhispers rippled toward the heated tent behind the {place_1}, where a crowd of giggling kids pointed directly under a red tablecloth. There sat the town mascot—looking suspiciously cozy beside a stray {animal_1}—calmly hugging a powdered {food_1} rolled off the hospitality tray. The brass band stalled awkwardly halfway through its big {sound_1}.\n\nOur fuzzy weather expert {verb_past_1} twice, glanced straight at the overcast sky, and calmly carried his snack back toward the microphone. Spectators beamed with {emotion_1} as the mayor raised a scroll shouting, \"{exclamation_1}!\" before proclaiming {adverb_1} that whether winter stayed or went, everybody deserved warm coffee and double donuts."
+  },
+  {
+    "id": "holiday_020",
+    "title": "The Lantern Festival Breeze",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., glowing, peaceful, bouncy"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., rice paper lanterns, ribbon wishes"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., adventure, puppy, pancake stack"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., sixty, eight, three hundred"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., bobbing, swirling, drifting"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., whoosh, ooh, whistle"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., baseball scoreboard, gazebo roof"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., pizza truck, flag pole, trampoline"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., twirled, marched, floated"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., sesame noodles, sweet dumplings"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., wonder, joyful laughter"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Follow that glow, Make a quick wish"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, magically, steadily"
+      }
+    ],
+    "template": "The autumn park gathered at dusk for a dreamy, {adj_1} evening celebrating the community lantern festival. Families scribbled secret dreams onto delicate golden {plural_noun_1}—some wishing for good grades, others hoping to learn guitar, and my little brother sincerely drawing a giant floating {noun_1}. On the count of three, over {number_1} glowing lights lifted together into the twilight.\n\nFor ten magical seconds, the lanterns hung like fireflies gently {verb_ing_1} above the willow trees. Then a playful evening breeze arrived with a sweeping {sound_1}, herding every single wish straight sideways into a tidy glowing convoy. Instead of climbing straight up into the clouds, the parade drifted neatly past the local {place_1} and hovered right above the roof of the parked {object_1}.\n\nEveryone laughed and jogged along the path below as their paper globes {verb_past_1} in single file past the string lights near the vendor serving warm {food_1}. Strangers waved upward in shared {emotion_1} while kids called out, \"{exclamation_1}!\" to keep pace with their own floating handwriting.\n\nAt last, the breeze lifted the glowing ribbon {adverb_1} above the treetops toward the stars. Nobody got a perfectly straight takeoff, yet watching sixty crooked wishes travel together turned out to be the prettiest parade of the whole year."
+  },
+  {
+    "id": "holiday_021",
+    "title": "The St. Patrick's Day Leprechaun Trap",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., over-engineered, glittery, sneaky"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., laundry basket, cardboard tube, watering can"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., lime gelatin, green jellybeans, broccoli"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., snap, bonk, rattle"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., grumpy tabby cat, beagle, sleepy ferret"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., wiggling, yowling, snoozing"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Top of the morning, Blimey, Oopsie"
+      }
+    ],
+    "template": "On March sixteenth, my little sister constructed the most {adj_1} leprechaun trap in hallway history using two shoelaces, a green blanket, and one upside-down {object_1}. For bait she lined the doorway with shimmering chocolate coins and a tiny saucer of {food_1}.\n\nAt midnight a sharp {sound_1} echoed down the stairs, so the entire family sprinted out in slippers expecting tiny magical footsteps. Instead we found our very confused {animal_1} happily {verb_ing_1} beneath the green blanket while Dad yelled, \"{exclamation_1}!\" and accidentally stepped into the bait dish."
+  },
+  {
+    "id": "holiday_022",
+    "title": "The Confetti Cannon Rehearsal Incident",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., three, fourteen, ninety"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., metallic, oversized, suspicious"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., foghorn, leaf blower, bassoon"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., kaboom, poof, thwump"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., paper stars, cheese cubes, cupcakes"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., dramatically, tirelessly, sideways"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., tuxedo vest, sparkly scarf, baseball hat"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., vanished, popped, deflated"
+      }
+    ],
+    "template": "With only {number_1} minutes until the big birthday arrival, I decided to test one {adj_1} confetti cannon inside the living room. The instructions looked simple enough—twist the bottom ring like a tiny {noun_1} and aim gently toward the open ceiling.\n\nNaturally, I forgot the spinning ceiling fan directly above my head. One thunderous {sound_1} turned our spotless parlor into a blizzard of sparkling {plural_noun_1} swirling {adverb_1} across every lampshade and snack bowl.\n\nMy uncle walked in early wearing his best {clothing_1}, took one look at the indoor rainbow snowstorm, and quietly handed me a broom. We swept up shiny circles until July, long after the last party balloon {verb_past_1}."
+  },
+  {
+    "id": "holiday_023",
+    "title": "The White Elephant Gift Exchange Standoff",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., break room, clubhouse, basement lounge"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., mysterious, lumpy, singing"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., neon lamp, waffle maker, talking cactus"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., accountant, lifeguard, choir director"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., ruthlessly, politely, boldly"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., shoulder, elbow, forehead"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., fierce determination, mild terror, joy"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., trade, applaud, celebrate"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Steal alert, No mercy, Merry madness"
+      }
+    ],
+    "template": "The annual White Elephant swap in the {place_1} stayed calm right up until someone unwrapped one {adj_1} silver cube wrapped in three layers of foil. Inside sat a majestic ceramic {object_1} that blinked two cheerful lights whenever you clapped your hands.\n\nBefore the applause stopped, our quietest {job_1} snatched it {adverb_1} and tucked it under one protective {body_part_1}. Within four turns, the room split into rival alliances staring across the punch bowl with pure {emotion_1}.\n\nNobody wanted to {verb_base_1} their scented candles or fuzzy socks anymore—everyone wanted the blinking treasure. When the final steal landed, someone yelled, \"{exclamation_1}!\" and the winner immediately plugged it in as the centerpiece for dessert."
+  },
+  {
+    "id": "holiday_024",
+    "title": "The Neighborhood Holiday Lights Arms Race",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., four thousand, twelve, nine hundred"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., blinding, dazzling, outrageous"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., penguin, moose, flamingo"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., raincoat, velvet scarf, swim goggles"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., icicles, spotlights, extension cords"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., local airport, moon station, harbor"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., kazoo-honk, jingle-boom, buzz"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., bobbing, waltzing, flickering"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., electrician, DJ, city mayor"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., hot cocoa, spiced cider, peppermint tea"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., triumphantly, frantically, smoothly"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., step ladder, megaphone, snow shovel"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Beethoven, Captain Nemo, Mozart"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Lights out, Sweet tinsel, Hold my mug"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., deflated, tumbled, sighed"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., marshmallow, pancake, giant pillow"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., eyebrows, fingers, toes"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., gingerbread cookies, warm pretzels, fudge"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., cozy wonder, neighborhood pride, glee"
+      }
+    ],
+    "template": "It started politely on December first when our next-door neighbor strung up {number_1} tasteful white bulbs along his porch railing. Not to be outdone, Dad declared a friendly rivalry and bought one {adj_1} inflatable {animal_1} proudly wearing a festive {clothing_1}. By Friday night, both front lawns gleamed with tangled {plural_noun_1} bright enough to guide traffic from the nearest {place_1}.\n\nSaturday brought the musical upgrade: Dad wired the gutters to beep out carols with a glorious {sound_1} every time a porch sensor blinked. Across the street, our neighbor countered by sending six illuminated reindeer {verb_ing_1} across his roof ridge in perfect formation. Half the block pulled up folding chairs while a retired {job_1} handed out paper cups of steaming {liquid_1}.\n\nAt eight sharp, Dad climbed {adverb_1} up his aluminum {object_1} to plug in the grand finale—a spinning star that spun faster whenever someone clapped. He raised both arms like {celeb_1} preparing a symphony, hit the switch, and waited for thunderous applause.\n\n\"{exclamation_1}!\" gasped the cul-de-sac as one giant breaker clicked and every bulb on the block blinked dark at once. Both giant lawn inflatables slowly {verb_past_1} with quiet dignity, sinking flat like a tired {noun_1} across the frost. Instead of groaning, people simply lit pocket flashlights, warmed their chilly {body_part_1} around thermos mugs, and began humming together.\n\nWhen the power returned ten minutes later, Dad and our neighbor walked to the sidewalk and plugged their two sets into one shared split timer. They swapped plates of {food_1} beneath the glowing canopy while kids cheered from the curb in pure {emotion_1}. Every year after that, the two yards ran as one magnificent block-wide show—still loud, still slightly crooked, and unmistakably joyful."
+  },
+  {
+    "id": "holiday_025",
+    "title": "The Anniversary Time Capsule Excavation",
+    "category": "Holidays & Celebrations",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., twenty-five, fifteen, forty"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., rose garden, gazebo, vegetable patch"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., cryptic, smudged, heroic"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., garden shovel, soup spoon, metal detector"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., clank, thud, boing"
+      },
+      {
+        "key": "noun_1",
+        "label": "Noun",
+        "hint": "e.g., rusted thermos, biscuit tin, lunchbox"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., gasping, giggling, squinting"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., cassette tapes, sunglasses, postcards"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., neon windbreaker, straw hat, platform shoe"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., butterscotch drop, rock candy, dried pretzel"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., astronaut, cheese sculptor, orchestra leader"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., boldly, solemnly, breathlessly"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., miniature pony, llama, parakeet"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., sparkling apple juice, ginger ale, lemonade"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., By the shovel, Cheers to history, Classic us"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., nostalgia, happy laughter, surprise"
+      }
+    ],
+    "template": "To celebrate my parents' {number_1}-year anniversary, thirty relatives gathered beside the backyard {place_1} to dig up the famous family time capsule. Our only guide was one {adj_1} treasure map I had scribbled in crayon back in third grade, complete with three crooked arrows and a smiley-face sun. Grandpa grabbed the sturdy {object_1} and marched directly to the spot marked with an enthusiastic purple X.\n\nSix scoops down—and directly after accidentally unearthing two buried toy cars—the blade hit something solid with one glorious {sound_1}. Out came a slightly muddy steel {noun_1} sealed tightly with enough silver tape to survive a small hurricane. Everyone crowded around the picnic table {verb_ing_1} as Mom pried the lid open.\n\nInside rested a museum of awkward brilliance: three dusty {plural_noun_1}, a folded photo of Dad rocking one unforgettable {clothing_1}, and a tiny wrapper from one mysteriously preserved {food_1}. The best prize was a stack of sealed letters predicting who we would become. Apparently, ten-year-old me felt certain my sister would retire early as an international {job_1}.\n\nDad stood up {adverb_1} to read his own prediction aloud, admitting he had promised Mom they would someday adopt a calm backyard {animal_1}. Before anyone could stop him, my aunt raised her chilled glass of {liquid_1} and shouted, \"{exclamation_1}!\" to toast the funniest prophecy of the afternoon.\n\nWe dropped fresh notes, two new snapshots, and one shiny anniversary ribbon right back inside the cleaned tin before lowering it beneath the flowers. The lawn echoed with clinking glasses and warm {emotion_1} until the string lights flickered on overhead. Nobody remembers who finally got the crayon map right, though Grandpa refuses to return the purple shovel."
+  }
+]

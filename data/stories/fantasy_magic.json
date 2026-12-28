@@ -1,0 +1,1677 @@
+[
+  {
+    "id": "fantasy_001",
+    "title": "The Dragon With Seasonal Allergies",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "dragon_adj",
+        "label": "Adjective",
+        "hint": "e.g., sparkly, grumpy, ancient"
+      },
+      {
+        "key": "number_years",
+        "label": "Number",
+        "hint": "e.g., 47, 300, 12"
+      },
+      {
+        "key": "hoard_plural",
+        "label": "Plural Noun",
+        "hint": "e.g., golden spoons, socks, cheese wheels"
+      },
+      {
+        "key": "plant_noun",
+        "label": "Noun",
+        "hint": "e.g., dandelion, toaster, pickle"
+      },
+      {
+        "key": "sound_sneeze",
+        "label": "Sound Effect",
+        "hint": "e.g., KABOOM, fwip, HONK"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., maple syrup, lava, lemonade"
+      },
+      {
+        "key": "inspector_celeb",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Gandalf, Gordon Ramsay, Shrek"
+      },
+      {
+        "key": "body_part",
+        "label": "Body Part",
+        "hint": "e.g., elbow, left nostril, kneecap"
+      },
+      {
+        "key": "clothing_item",
+        "label": "Clothing Item",
+        "hint": "e.g., bathrobe, tutu, bowtie"
+      },
+      {
+        "key": "verb_ing",
+        "label": "Verb (-ing)",
+        "hint": "e.g., yodeling, juggling, tap-dancing"
+      },
+      {
+        "key": "food_burnt",
+        "label": "Food",
+        "hint": "e.g., garlic bread, marshmallow, broccoli"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Great gravy, Zoinks, Oh fiddlesticks"
+      }
+    ],
+    "template": "High atop Mount Sneeze lived Barnaby, a very {dragon_adj} dragon who had guarded his cave for {number_years} proud years. Unlike his cousins who hoarded rubies and crowns, Barnaby treasured a shimmering mountain of {hoard_plural} arranged carefully by size. He was terrifying, majestic, and completely defeated by spring. One single floating {plant_noun} drifting into the cavern could make his nose twitch like a startled rabbit.\n\nEverything went sideways on the morning of the Royal Lair Inspection. Barnaby tried to welcome the terrifyingly strict fire inspector, {inspector_celeb}, with a dignified puff of smoke. Instead, his sinuses revolted, and he unleashed a sneeze that echoed like {sound_sneeze} across three valleys. A jet of glowing sparks shot straight past his own {body_part}, melting his favorite chandelier and splashing warm {liquid_1} all over the welcome mat.\n\nDesperate to look professional, Barnaby wrapped himself in a fireproof {clothing_item} and spent the next five minutes {verb_ing} around the cave to fan away the smoky haze. He blamed the smell on some overcooked {food_burnt} sitting on the sideboard, even though the scorched curtains were still gently smoking behind him. Every time he tried to speak, his eyes watered so hard that tiny puffs of glitter-ash drifted straight into the inspector's clipboard.\n\nFinally, {inspector_celeb} wiped a smear of soot off the inspection badge, squinted at the pile of warm ash, and shouted, \"{exclamation_1}!\" Instead of issuing a fine, the inspector handed Barnaby a giant box of enchanted tissues and bumped his lair rating up to five stars. Apparently, any dragon brave enough to host a formal inspection during peak pollen season deserved an immediate gold medal."
+  },
+  {
+    "id": "fantasy_002",
+    "title": "Wizards at the Drive-Through",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_robe",
+        "label": "Adjective",
+        "hint": "e.g., velvet, soggy, dazzling"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., a bowling alley, Atlantis, the laundromat"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., chimichanga, waffle, onion ring"
+      },
+      {
+        "key": "plural_side",
+        "label": "Plural Noun",
+        "hint": "e.g., potato wedges, moon rocks, rubber ducks"
+      },
+      {
+        "key": "liquid_drink",
+        "label": "Liquid",
+        "hint": "e.g., pickle juice, root beer, melted butter"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., dramatically, suspiciously, awkwardly"
+      },
+      {
+        "key": "job_title",
+        "label": "Job Title",
+        "hint": "e.g., accountant, pirate captain, florist"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., alpaca, raccoon, flamingo"
+      },
+      {
+        "key": "number_coins",
+        "label": "Number",
+        "hint": "e.g., 99, 4, 812"
+      },
+      {
+        "key": "verb_past",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., catapulted, whispered, tumbled"
+      },
+      {
+        "key": "sound_effect",
+        "label": "Sound Effect",
+        "hint": "e.g., BZZZT, splort, ding-a-ling"
+      }
+    ],
+    "template": "After a long night of sealing portals and arguing with talking bookshelves, Archmage Tobias wore his most {adj_robe} bathrobe and hovered his flying carpet straight toward the late-night drive-through near {place_1}. His apprentice, Pip, sat behind him nervously clutching a glowing coupon. The floating brass speaker crackled to life and asked for their order, which sounded remarkably simple until Tobias insisted on ordering in ancient Latin. When that failed, he loudly demanded one crispy {food_1}, two baskets of enchanted {plural_side}, and a tall cauldron of chilled {liquid_drink}.\n\nInside the booth, the tired teenager working as a temporary {job_title} stared at the order crystal, completely baffled by the hovering rug outside. Tobias began gesturing {adverb_1} to clarify that he wanted zero dragon-pepper sauce, which accidentally bounced a minor levitation spark off the awning. Suddenly, the menu board flipped upside down, the napkin dispenser sprouted wings, and the mascot painted on the roof blinked like a surprised {animal_1}. The car behind them immediately honked twice and reversed into a shrubbery.\n\nAt the pickup window, the cashier calmly slid out a glowing paper bag and announced the total was {number_coins} copper pieces plus one apologetic smile. Tobias {verb_past} his spellbook open to check his wallet, only to unleash a loud {sound_effect} and a shower of confetti where his coins used to be. Fortunately, the cashier accepted two half-used coupons and a promise not to cast any more spells before midnight, proving that even the mightiest wizards crumble when they are hangry."
+  },
+  {
+    "id": "fantasy_003",
+    "title": "The Sword in the Sourdough",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "kingdom_adj",
+        "label": "Adjective",
+        "hint": "e.g., wiggly, glorious, mildly damp"
+      },
+      {
+        "key": "object_sword",
+        "label": "Object",
+        "hint": "e.g., spatula, trumpet, lawn chair"
+      },
+      {
+        "key": "food_bread",
+        "label": "Food",
+        "hint": "e.g., baguette, cinnamon roll, lasagna"
+      },
+      {
+        "key": "celeb_hero",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., The Rock, Yoda, Dora the Explorer"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., yank, nibble, serenely hug"
+      },
+      {
+        "key": "body_part",
+        "label": "Body Part",
+        "hint": "e.g., pinky toe, chin, biceps"
+      },
+      {
+        "key": "sound_rip",
+        "label": "Sound Effect",
+        "hint": "e.g., CRUNCH, squelch, TA-DA"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., bewilderment, sheer joy, mild panic"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., oven mitt, cape, cargo shorts"
+      },
+      {
+        "key": "plural_crowd",
+        "label": "Plural Noun",
+        "hint": "e.g., pigeons, accountants, turnips"
+      },
+      {
+        "key": "adverb_pull",
+        "label": "Adverb",
+        "hint": "e.g., heroically, sideways, furiously"
+      },
+      {
+        "key": "exclamation_end",
+        "label": "Exclamation",
+        "hint": "e.g., Pass the butter, Eureka, Well butter my biscuit"
+      }
+    ],
+    "template": "The ancient scribes of the very {kingdom_adj} kingdom of Crumbhollow had made one tiny spelling mistake in the royal prophecy. Instead of sealing the legendary blade inside a boulder of granite, the royal wizard accidentally enchanted the sacred weapon into the center of a rock-hard artisanal loaf of {food_bread} cooling on the baker's windowsill. For good measure, the scribe also drew a smudge next to the illustration, so half the peasants thought they were supposed to pull out a gleaming golden {object_sword} instead.\n\nBy sunrise, a line stretching three miles long had formed outside the village bakery. Champions, paladins, and even a suspiciously confident {celeb_hero} rolled up their sleeves to try their luck. Each challenger stepped up to the flour-dusted counter, braced their {body_part} against the display case, and tried to {verb_base_1} the legendary handle loose with every ounce of destiny inside them. Every single attempt ended with a dramatic {sound_rip}, a puff of stale crumbs, and the baker politely reminding everyone not to smudge the glass.\n\nTension simmered with pure {emotion_1} until a sleepy night-shift apprentice wandered out wearing a mismatched {clothing_1} and carrying a wooden rolling pin. The crowd of onlookers and bewildered {plural_crowd} went completely quiet as the apprentice looked at the loaf, tilted the crust gently, and pulled {adverb_pull} while muttering something about yeast temperatures. With zero lightning bolts and one tiny squeak, the legendary hilt slid smoothly free.\n\nInstead of crowning a new monarch on the spot, the stunned royal herald checked the prophecy again, swallowed hard, and cleared his throat. The chosen ruler looked down at the glorious relic, looked up at the hungry villagers, and shouted, \"{exclamation_end}!\" From that day forward, the kingdom was governed peacefully by whoever remembered to preheat the oven on time."
+  },
+  {
+    "id": "fantasy_004",
+    "title": "Unicorn DMV",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "number_tries",
+        "label": "Number",
+        "hint": "e.g., 14, 3, 27"
+      },
+      {
+        "key": "adj_examiner",
+        "label": "Adjective",
+        "hint": "e.g., exhausted, sparkly, ferocious"
+      },
+      {
+        "key": "animal_examiner",
+        "label": "Animal",
+        "hint": "e.g., sloth, badger, pufferfish"
+      },
+      {
+        "key": "noun_horn",
+        "label": "Noun",
+        "hint": "e.g., waffle cone, trombone, disco ball"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., moonwalking, drifting, hiccuping"
+      },
+      {
+        "key": "place_sky",
+        "label": "Place",
+        "hint": "e.g., Taco Bell, Mount Olympus, the mall food court"
+      },
+      {
+        "key": "plural_obstacles",
+        "label": "Plural Noun",
+        "hint": "e.g., traffic cones, garden gnomes, pillows"
+      },
+      {
+        "key": "sound_crash",
+        "label": "Sound Effect",
+        "hint": "e.g., WHOOSH, boing, KERSPLAT"
+      },
+      {
+        "key": "food_glitter",
+        "label": "Food",
+        "hint": "e.g., cotton candy, nachos, spaghetti"
+      },
+      {
+        "key": "adverb_park",
+        "label": "Adverb",
+        "hint": "e.g., gracefully, chaotically, backwards"
+      },
+      {
+        "key": "clothing_seatbelt",
+        "label": "Clothing Item",
+        "hint": "e.g., poncho, bow tie, rain boots"
+      },
+      {
+        "key": "liquid_trail",
+        "label": "Liquid",
+        "hint": "e.g., orange soda, gravy, melted ice cream"
+      },
+      {
+        "key": "emotion_pass",
+        "label": "Emotion",
+        "hint": "e.g., relief, disbelief, triumph"
+      }
+    ],
+    "template": "Stardust the Unicorn had already failed the Enchanted Skyway driving exam {number_tries} times, and today was her absolute last chance before her rainbow permit expired. She trotted into the Cloudbridge Licensing Bureau, nervously checking her dazzling coat and polishing the gleaming horn on her forehead until it shone like a brand-new {noun_horn}. Her examiner was a very {adj_examiner} bureaucratic wizard accompanied by a clipboard-holding {animal_examiner} who looked like it had not smiled since the Bronze Age.\n\nThe practical test began in the sky above {place_sky}, where Stardust was asked to demonstrate proper turn signals and controlled braking. Unfortunately, she got excited when a flock of geese waved at her, so she started {verb_ing_1} through a puffy cumulus cloud at twice the legal speed limit. Before she could correct course, her gleaming hooves clipped a row of floating {plural_obstacles}, sending a cascade of glitter rain downward with a loud {sound_crash}. The examiner scribbled five mysterious checkmarks and tightened a seatbelt over his emergency {clothing_seatbelt}.\n\nFor the final hurdle, Stardust had to parallel park between two grumpy griffins using only a faint trail of shimmering {liquid_trail} as her guide. She bit her lip, whispered a calming mantra about {food_glitter}, and eased her tail {adverb_park} into the tight airborne space. To everyone's shock, not a single feather was ruffled, and she even remembered to fold in her magical sparkle aura so the neighbors could see clearly.\n\nBack on solid ground, the room fell silent while the examiner stared at the scorecard with unreadable {emotion_pass}. Then, with a theatrical stamp of approval, he handed over the laminated license—along with a mandatory warning sticker reminding Stardust to never, ever honk her horn inside a rainbow tunnel."
+  },
+  {
+    "id": "fantasy_005",
+    "title": "Goblin HR Department",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_boss",
+        "label": "Adjective",
+        "hint": "e.g., moody, fluffy, terrifyingly neat"
+      },
+      {
+        "key": "job_hr",
+        "label": "Job Title",
+        "hint": "e.g., yoga instructor, dentist, DJ"
+      },
+      {
+        "key": "plural_snacks",
+        "label": "Plural Noun",
+        "hint": "e.g., stale pretzels, shiny beetles, bagels"
+      },
+      {
+        "key": "noun_activity",
+        "label": "Noun",
+        "hint": "e.g., ping-pong ball, cauldron, stapler"
+      },
+      {
+        "key": "celeb_darklord",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Darth Vader, SpongeBob, Taylor Swift"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., compliment, tickle, high-five"
+      },
+      {
+        "key": "body_part",
+        "label": "Body Part",
+        "hint": "e.g., shin, shoulder, earlobe"
+      },
+      {
+        "key": "emotion_team",
+        "label": "Emotion",
+        "hint": "e.g., awkwardness, pride, confusion"
+      },
+      {
+        "key": "food_lunch",
+        "label": "Food",
+        "hint": "e.g., soggy tuna sandwich, jalapeño popper, cupcake"
+      },
+      {
+        "key": "adverb_clap",
+        "label": "Adverb",
+        "hint": "e.g., unenthusiastically, wildly, politely"
+      },
+      {
+        "key": "exclamation_retreat",
+        "label": "Exclamation",
+        "hint": "e.g., Teamwork makes the scream work, Oh boy, Yikes"
+      }
+    ],
+    "template": "Morale inside the Volcano of Mild Doom had reached an all-time low, so the goblin head of Human Resources decided to cancel pillaging for the afternoon and host a mandatory retreat. Wearing a lanyard borrowed from a passing {job_hr}, Brenda the Goblin stood beside a wobbly whiteboard and promised there would be free coffee and a tray of slightly lukewarm {plural_snacks}. Even the fortress's famously {adj_boss} Dark Lord was required to leave his flaming cape on the coat rack and wear a pastel name tag.\n\nFirst came the icebreaker game, which involved passing a glowing {noun_activity} around the circle while sharing one fun fact nobody asked for. When it reached the throne room's fearsome substitute villain, {celeb_darklord}, the entire dungeon leaned in expecting a chilling prophecy. Instead, everyone heard a surprisingly detailed story about learning how to crochet potholders. Brenda clapped {adverb_clap} and scribbled a big gold star next to the volcano's quarterly feelings chart.\n\nThings got even weirder during the trust-fall exercise. Two heavily armored trolls refused to catch each other until the banshee agreed to lower her feedback volume by three decibels. Meanwhile, the Dark Lord was instructed to turn to the nearest skeleton and genuinely {verb_base_1} its shiny {body_part}. A wave of uncomfortable {emotion_team} rippled through the conference cavern, broken only by the ominous crunch of someone secretly unwrapping a wrapped {food_lunch} under the table.\n\nBy four o'clock, every monster had signed the new break-room cleanliness pledge and agreed to stop leaving cursed helmets inside the refrigerator. Brenda beamed, dimmed the magma projector, and shouted, \"{exclamation_retreat}!\" For the first time in centuries, the minions left work on time—and the Dark Lord even remembered to submit his vacation request two weeks in advance."
+  },
+  {
+    "id": "fantasy_006",
+    "title": "The Apprentice Who Mislabeled the Potions",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_gala",
+        "label": "Adjective",
+        "hint": "e.g., fanciest, clumsiest, sparkliest"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., gravy, sparkling cider, blueberry juice"
+      },
+      {
+        "key": "object_label",
+        "label": "Object",
+        "hint": "e.g., banana peel, crayon, feather duster"
+      },
+      {
+        "key": "animal_voice",
+        "label": "Animal",
+        "hint": "e.g., duck, whale, chihuahua"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., floating, wiggling, reciting poetry"
+      },
+      {
+        "key": "plural_guest",
+        "label": "Plural Noun",
+        "hint": "e.g., chandeliers, garden chairs, soup spoons"
+      },
+      {
+        "key": "food_entree",
+        "label": "Food",
+        "hint": "e.g., meatloaf, sushi, pumpkin pie"
+      },
+      {
+        "key": "sound_poof",
+        "label": "Sound Effect",
+        "hint": "e.g., POP, fwoom, RIBBIT"
+      },
+      {
+        "key": "clothing_royal",
+        "label": "Clothing Item",
+        "hint": "e.g., tiara, bathrobe, suspenders"
+      },
+      {
+        "key": "adverb_bow",
+        "label": "Adverb",
+        "hint": "e.g., regally, nervously, sideways"
+      },
+      {
+        "key": "noun_hair",
+        "label": "Noun",
+        "hint": "e.g., pineapple, bird's nest, jellyfish"
+      },
+      {
+        "key": "exclamation_toast",
+        "label": "Exclamation",
+        "hint": "e.g., Cheers to chaos, Oopsie-daisy, Huzzah"
+      }
+    ],
+    "template": "The night of the {adj_gala} Royal Harvest Gala was supposed to be Milo's big chance to prove he was a responsible potion apprentice. Instead, while scrubbing the pantry, he spilled a jar of sticky {liquid_1} directly over all the parchment labels, turning every careful ink note into unreadable mush. Panicking with a paintbrush in one hand and a lucky {object_label} in the other, Milo re-labeled twelve crystal bottles purely by guessing which shades of purple smelled the most expensive.\n\nTen minutes into the appetizer course, his guesses began talking back. The Grand Duke took one polite sip of what he thought was sparkling mint elixir and immediately sounded like an enthusiastic {animal_voice} every time he cleared his throat. Across the banquet table, three dignified countesses discovered their fancy boots were gently {verb_ing_1} two feet above the marble floor, forcing the footmen to tie them down with decorative ribbons and borrowed {plural_guest}.\n\nMilo hid behind the dessert cart, sweating furiously as the Queen sliced into the centerpiece {food_entree} and raised her goblet for the traditional welcome toast. With a crisp {sound_poof}, her royal {clothing_royal} turned bright neon lime and her powdered wig puffed upward into the exact shape of a cheerful {noun_hair}. The hall went dangerously quiet, and Milo prepared to spend the next decade scrubbing dungeon turnips.\n\nThen the Queen blinked, examined her glowing reflection in the polished soup ladle, and bowed {adverb_bow} to her delighted guests. \"Marvelous,\" she declared, shouting \"{exclamation_toast}!\" as the orchestra launched into a lively polka. By midnight, every noble in the kingdom wanted the recipe, and Milo quietly threw away the remaining mystery bottles before sunrise."
+  },
+  {
+    "id": "fantasy_007",
+    "title": "Broomstick Parallel Parking",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_broom",
+        "label": "Adjective",
+        "hint": "e.g., wobbly, vintage, suspiciously bouncy"
+      },
+      {
+        "key": "place_market",
+        "label": "Place",
+        "hint": "e.g., downtown library, cheese festival, pumpkin patch"
+      },
+      {
+        "key": "plural_items",
+        "label": "Plural Noun",
+        "hint": "e.g., bedsheets, socks, wind chimes"
+      },
+      {
+        "key": "animal_heckler",
+        "label": "Animal",
+        "hint": "e.g., seagull, goat, parakeet"
+      },
+      {
+        "key": "sound_broom",
+        "label": "Sound Effect",
+        "hint": "e.g., VROOOM, sputter, KABOING"
+      },
+      {
+        "key": "adverb_steer",
+        "label": "Adverb",
+        "hint": "e.g., frantically, smoothly, diagonally"
+      },
+      {
+        "key": "food_stall",
+        "label": "Food",
+        "hint": "e.g., churro, turnip, pickle"
+      },
+      {
+        "key": "clothing_hat",
+        "label": "Clothing Item",
+        "hint": "e.g., pointy hat, bucket hat, scarf"
+      },
+      {
+        "key": "verb_past",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., swerved, bonked, pirouetted"
+      },
+      {
+        "key": "emotion_pass",
+        "label": "Emotion",
+        "hint": "e.g., triumph, dizziness, pure shock"
+      }
+    ],
+    "template": "Hazel could brew invisible tea in her sleep, yet nothing terrified her more than the village broomstick road test. She gripped the handle of her very {adj_broom} oak-twig flyer, nervously hovering six feet above the bustling crowds of {place_market}. Her grumpy instructor pointed toward a tiny gap tucked directly between a spice cart and three fluttering lines of freshly washed {plural_items}. Overhead, a bold {animal_heckler} landed on the chimney pipe and squawked out unsolicited steering advice.\n\nHazel shifted into reverse, expecting a gentle whisper, but the enchanted bristles coughed out a loud {sound_broom} and shot backward like a startled rocket. She tugged the steering ribbon {adverb_steer}, narrowly missing a towering pyramid of prized village {food_stall} stacked for the autumn fair. A breeze lifted her oversized {clothing_hat} straight over her eyes, so she had to peek under the brim while her tail feathers grazed the awning below.\n\nThinking fast, Hazel flicked her wrist, {verb_past} cleanly between the lampposts, and settled the bristles neatly beside the chalk line without snapping a single twig. The market crowd erupted into polite applause—even the stubborn bird nodded once in respect. Hazel hopped off her seat trembling with sheer {emotion_pass}, thrilled to finally hang her parking permit on the cottage wall, right next to her voucher for one free twig tune-up."
+  },
+  {
+    "id": "fantasy_008",
+    "title": "The Prophecy Written on a Receipt",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_oracle",
+        "label": "Adjective",
+        "hint": "e.g., forgetful, mystical, overly dramatic"
+      },
+      {
+        "key": "number_cost",
+        "label": "Number",
+        "hint": "e.g., 19, 404, 7"
+      },
+      {
+        "key": "food_bought",
+        "label": "Food",
+        "hint": "e.g., jalapeno cheddar scones, corn dogs, turnips"
+      },
+      {
+        "key": "plural_weird",
+        "label": "Plural Noun",
+        "hint": "e.g., glitter pens, tube socks, ladles"
+      },
+      {
+        "key": "place_quest",
+        "label": "Place",
+        "hint": "e.g., the haunted gazebo, aisle seven, Mount Doom"
+      },
+      {
+        "key": "animal_guard",
+        "label": "Animal",
+        "hint": "e.g., badger, llama, goldfish"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., return, juggle, compliment"
+      },
+      {
+        "key": "object_weapon",
+        "label": "Object",
+        "hint": "e.g., plastic fork, umbrella, rubber chicken"
+      },
+      {
+        "key": "adverb_read",
+        "label": "Adverb",
+        "hint": "e.g., squinting, solemnly, excitedly"
+      },
+      {
+        "key": "liquid_stain",
+        "label": "Liquid",
+        "hint": "e.g., hot sauce, espresso, rain water"
+      },
+      {
+        "key": "celeb_sage",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Morgan Freeman, Dobby, Kermit the Frog"
+      },
+      {
+        "key": "exclamation_end",
+        "label": "Exclamation",
+        "hint": "e.g., No refunds, By the ancient barcode, Sweet pickles"
+      }
+    ],
+    "template": "When the Great Oracle of the Misty Ridge finally retired, she left behind only one glowing parchment destined to save the realm. Unfortunately, the oracle was famously {adj_oracle}, so she had scribbled the world-saving prophecy across the crumpled back of a long potion-shop receipt. On the front side sat a confusing charge for {number_cost} silver coins covering two orders of warm {food_bought} and an emergency pack of glow-in-the-dark {plural_weird}.\n\nBrave young Sir Gareth studied the faded ink {adverb_read} beside the castle campfire. Most of the middle paragraph was completely smudged beneath a suspicious splash of {liquid_stain}, leaving only dramatic fragments behind. According to his best interpretation, destiny commanded him to march straight to {place_quest}, locate the fierce guarding {animal_guard}, and politely {verb_base_1} its ceremonial {object_weapon} before sunset.\n\nRefusing to argue with fate, Gareth packed three canteens, marched bravely up the winding trail, and delivered the exact speech he had practiced in the mirror. The creature blinked in total confusion, consulted its own tiny spectacles, and asked if he happened to bring the matching customer loyalty card. At that moment, the village's wisest wandering bard, {celeb_sage}, jogged up the hillside holding a magnifying glass and pointed directly at the tiny printed footer.\n\n\"You have been holding the prophecy upside down,\" the bard gasped, squinting at the faint stamp along the bottom edge. Together, the stunned adventurers read the real sacred message, which declared: \"{exclamation_end}!\" Technically, the realm was still saved—and Gareth even walked away with a crisp thirty-percent discount on his next healing potion."
+  },
+  {
+    "id": "fantasy_009",
+    "title": "Troll Bridge Toll Booth",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_troll",
+        "label": "Adjective",
+        "hint": "e.g., entrepreneurial, grumpy, sparkling"
+      },
+      {
+        "key": "object_booth",
+        "label": "Object",
+        "hint": "e.g., cardboard box, refrigerator, gazebo"
+      },
+      {
+        "key": "number_fee",
+        "label": "Number",
+        "hint": "e.g., 5, 32, 1000"
+      },
+      {
+        "key": "plural_tolls",
+        "label": "Plural Noun",
+        "hint": "e.g., cough drops, marbles, pancakes"
+      },
+      {
+        "key": "clothing_vest",
+        "label": "Clothing Item",
+        "hint": "e.g., neon vest, bowler hat, flip-flops"
+      },
+      {
+        "key": "verb_base_riddle",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., sneeze, tap-dance, bark"
+      },
+      {
+        "key": "food_bribe",
+        "label": "Food",
+        "hint": "e.g., pretzel, blueberry muffin, taco"
+      },
+      {
+        "key": "sound_gate",
+        "label": "Sound Effect",
+        "hint": "e.g., CLANK, beep-boop, horn honk"
+      },
+      {
+        "key": "adverb_stamp",
+        "label": "Adverb",
+        "hint": "e.g., cheerfully, sternly, suspiciously"
+      },
+      {
+        "key": "animal_mount",
+        "label": "Animal",
+        "hint": "e.g., pony, turtle, ostrich"
+      },
+      {
+        "key": "exclamation_review",
+        "label": "Exclamation",
+        "hint": "e.g., Five stars, Move along, No exact change"
+      }
+    ],
+    "template": "Throg the Bridge Troll got tired of living in soggy mud beneath the floorboards, so he upgraded his ancient ambush business into a fully modern toll booth. Built from river stone and one repurposed {object_booth}, the booth featured a hand-painted lane sign and a very {adj_troll} proprietor wearing a reflective safety {clothing_vest}. Whenever a weary knight trotted down the forest lane riding a sturdy {animal_mount}, Throg leaned out the sliding window and demanded {number_fee} copper pieces—or an equal weight in freshly baked {plural_tolls}.\n\nModernization also meant updating the traditional bridge riddles, which had gotten far too repetitive over the centuries. Now, before lifting the wooden crossbar, Throg quizzed travelers on local parking rules and forced anyone without exact change to {verb_base_riddle} for ten straight seconds in the Express Lane. One stubborn wizard attempted to pay with an expired coupon and half a slightly squished {food_bribe}, which triggered the enchanted warning bell with an earsplitting {sound_gate}.\n\nStill, travelers grudgingly admitted the crossing had never run smoother. Throg swept away the loose gravel, stamped each traveler's parchment pass {adverb_stamp}, and pointed proudly toward a miniature suggestion box beside the railing. Every evening, he counted his coins by lantern light, proudly reciting aloud his favorite customer review: \"{exclamation_review}!\" Business was booming, and the neighboring goblin ferry had already started nervously lowering its prices."
+  },
+  {
+    "id": "fantasy_010",
+    "title": "The Fairy Godmother's Side Hustle",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_service",
+        "label": "Adjective",
+        "hint": "e.g., budget, glittery, slightly haunted"
+      },
+      {
+        "key": "number_fee",
+        "label": "Number",
+        "hint": "e.g., 49, 12, 999"
+      },
+      {
+        "key": "food_carriage",
+        "label": "Food",
+        "hint": "e.g., zucchini, watermelon, giant baked potato"
+      },
+      {
+        "key": "plural_mice",
+        "label": "Plural Noun",
+        "hint": "e.g., hamsters, vacuum cleaners, rubber boots"
+      },
+      {
+        "key": "clothing_shoe",
+        "label": "Clothing Item",
+        "hint": "e.g., Crocs, glass sneakers, wool socks"
+      },
+      {
+        "key": "place_ball",
+        "label": "Place",
+        "hint": "e.g., the royal disco, an abandoned mall, the town square"
+      },
+      {
+        "key": "verb_ing_extra",
+        "label": "Verb (-ing)",
+        "hint": "e.g., squeaking, glowing, spinning"
+      },
+      {
+        "key": "adverb_wave",
+        "label": "Adverb",
+        "hint": "e.g., lazily, dramatically, cautiously"
+      },
+      {
+        "key": "sound_wand",
+        "label": "Sound Effect",
+        "hint": "e.g., ZING, plop, ka-ching"
+      },
+      {
+        "key": "job_agent",
+        "label": "Job Title",
+        "hint": "e.g., car salesperson, referee, librarian"
+      },
+      {
+        "key": "body_part",
+        "label": "Body Part",
+        "hint": "e.g., ankle, nose, elbows"
+      },
+      {
+        "key": "liquid_fuel",
+        "label": "Liquid",
+        "hint": "e.g., iced coffee, pancake batter, glitter water"
+      },
+      {
+        "key": "exclamation_fine",
+        "label": "Exclamation",
+        "hint": "e.g., Read the contract, Bibi-bop-extra, Oops"
+      }
+    ],
+    "template": "With fairy-dust prices climbing higher every kingdom quarter, retired Fairy Godmother Mabel launched a very {adj_service} gig-economy wish app called WishDash. For just {number_fee} gold coins—plus a small surge fee on full-moon Fridays—anyone could summon her to their porch before the royal ball at {place_ball}. She arrived promptly carrying a glowing tablet and the brisk clipboard energy of a seasoned {job_agent}.\n\nHer Basic Tier package offered remarkable creativity, even if it cut a few sparkling corners. Instead of a gilded pumpkin coach, Mabel waved her slightly bent wand {adverb_wave}, cried \"{sound_wand}!\", and transformed a garden-variety {food_carriage} into a compact coupe with zero cup holders. Rather than six sleek white stallions, the carriage was dutifully towed by four remarkably enthusiastic {plural_mice} running on a miniature treadmill powered by lukewarm {liquid_fuel}.\n\nThe wardrobe upgrade came with its own playful fine print. Mabel zapped the client's everyday sneakers into dazzling crystal {clothing_shoe}, though she carefully noted they started loudly {verb_ing_extra} if you walked more than three blocks without stretching your {body_part}. Naturally, every single enchantment still turned back at sharp midnight—unless the customer wanted to pay extra for an automatic fifteen-minute grace period.\n\nWhen a frantic villager called at 11:58 wondering why the chandelier-shaped steering wheel had abruptly turned into celery, Mabel calmly sipped her chamomile tea and replied, \"{exclamation_fine}!\" By Tuesday morning, she already had forty new five-star reviews praising her punctual arrival, sparkling honesty, and surprisingly competitive weekend rates."
+  },
+  {
+    "id": "fantasy_011",
+    "title": "Quest for the Lost TV Remote of Eldoria",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_throne",
+        "label": "Adjective",
+        "hint": "e.g., lumpy, legendary, crumb-filled"
+      },
+      {
+        "key": "celeb_king",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Arnold Schwarzenegger, Pikachu, Bob Ross"
+      },
+      {
+        "key": "sport_event",
+        "label": "Noun",
+        "hint": "e.g., jousting finals, goblin baking show, curling match"
+      },
+      {
+        "key": "plural_treasure",
+        "label": "Plural Noun",
+        "hint": "e.g., loose pennies, popcorn kernels, hair ties"
+      },
+      {
+        "key": "job_hero",
+        "label": "Job Title",
+        "hint": "e.g., plumber, ninja, wedding planner"
+      },
+      {
+        "key": "body_part",
+        "label": "Body Part",
+        "hint": "e.g., forearm, left ear, pinky finger"
+      },
+      {
+        "key": "animal_dust",
+        "label": "Animal",
+        "hint": "e.g., hedgehog, raccoon, crab"
+      },
+      {
+        "key": "verb_past",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., plunged, tumbled, crept"
+      },
+      {
+        "key": "sound_click",
+        "label": "Sound Effect",
+        "hint": "e.g., CLICK, crunch, BOOOOM"
+      },
+      {
+        "key": "food_crumb",
+        "label": "Food",
+        "hint": "e.g., nacho chip, pretzel stick, grape"
+      },
+      {
+        "key": "adverb_triumph",
+        "label": "Adverb",
+        "hint": "e.g., victoriously, carefully, dramatically"
+      },
+      {
+        "key": "emotion_relief",
+        "label": "Emotion",
+        "hint": "e.g., peace, exhaustion, sheer ecstasy"
+      }
+    ],
+    "template": "Emergency horns sounded across the castle walls ten minutes before the kingdom's live broadcast of the annual {sport_event}. King {celeb_king} stood trembling beside his massive, dangerously {adj_throne} velvet couch, pointing down in horror: the sacred Enchanted Clicker had vanished without a trace. Without it, the royal crystal mirror was stuck permanently on a twenty-four-hour channel showing nothing except slow-motion turnip farming.\n\nDesperate, the council summoned three brave champions, including an elf tracker, a dwarf engineer, and a fearless royal {job_hero} armed with a long wooden flashlight. Together, they braced themselves and {verb_past} headfirst into the shadowy abyss between the giant purple seat cushions. Within seconds, their search uncovered an ancient civilization of {plural_treasure}, three missing bottle caps, and one fossilized {food_crumb} dating back to last winter's festival.\n\nSuddenly, the elf froze as something fuzzy scuttled right past her {body_part}. It was a fierce couch-dwelling dust monster shaped suspiciously like a grumpy {animal_dust} wearing a lost rubber band as a crown. Armed with courage and an extra-long soup ladle, the heroes negotiated bravely until the creature tossed the gleaming plastic relic straight into the dwarf's waiting glove with a crisp {sound_click}.\n\nBack on the throne-room rug, the champion lifted the salvaged remote {adverb_triumph} overhead as the entire court exhaled with pure {emotion_relief}. They pressed the glowing power button just as the opening horn blew—only to discover the batteries were dead, sparking an immediate sequel quest to the castle junk drawer."
+  },
+  {
+    "id": "fantasy_012",
+    "title": "The Phoenix Who Refused to Rise Before Noon",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_phoenix",
+        "label": "Adjective",
+        "hint": "e.g., groggy, radiant, overly dramatic"
+      },
+      {
+        "key": "number_snooze",
+        "label": "Number",
+        "hint": "e.g., 9, 43, 6"
+      },
+      {
+        "key": "sound_alarm",
+        "label": "Sound Effect",
+        "hint": "e.g., BEEP-BEEP, squawk, gong"
+      },
+      {
+        "key": "clothing_sleep",
+        "label": "Clothing Item",
+        "hint": "e.g., sleep mask, flannel pajamas, fuzzy slippers"
+      },
+      {
+        "key": "liquid_coffee",
+        "label": "Liquid",
+        "hint": "e.g., dark roast coffee, warm milk, lava smoothie"
+      },
+      {
+        "key": "plural_villagers",
+        "label": "Plural Noun",
+        "hint": "e.g., roosters, tourists, knights"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., mumbling, glowing, flapping"
+      },
+      {
+        "key": "food_brunch",
+        "label": "Food",
+        "hint": "e.g., blueberry pancakes, eggs Benedict, cold pizza"
+      },
+      {
+        "key": "object_prop",
+        "label": "Object",
+        "hint": "e.g., desk lamp, sparkler, orange cone"
+      },
+      {
+        "key": "adverb_rise",
+        "label": "Adverb",
+        "hint": "e.g., reluctantly, heroically, sleepily"
+      },
+      {
+        "key": "exclamation_noon",
+        "label": "Exclamation",
+        "hint": "e.g., Five more minutes, Wake up sunshine, Good afternoon"
+      }
+    ],
+    "template": "Legends promised that the glorious golden phoenix of Suncrest Grove would burst dramatically from its warm ashes at the exact crack of dawn. Those legends clearly never met Ember, who was magnificent, immortal, and deeply {adj_phoenix} before lunchtime. Every Monday morning, his enchanted brass sundial chimed with a piercing {sound_alarm}, and Ember casually smacked the snooze crystal {number_snooze} times with a singed wingtip while burrowing deeper under a tiny feather-safe {clothing_sleep}.\n\nOutside the temple courtyard, dozens of impatient {plural_villagers} gathered with cameras and ceremonial drums, waiting for the inspiring rebirth. Stuck covering the early shift, a stressed young druid tiptoed beside the pedestal {verb_ing_1} frantic excuses about \"solar delays\" while waving an unconvincing glowing {object_prop} behind a potted fern. He even tried wafting a steaming mug of strong {liquid_coffee} over the ash heap, which only produced a tiny grumpy smoke ring shaped like a frowning eyebrow.\n\nSharp at twelve-oh-one, the ash pile finally stirred, rose {adverb_rise} into a warm pillar of golden sparks, and unfurled two blazing wings directly toward a plate of complimentary {food_brunch}. Ember stretched grandly, blinked at the squinting morning crowd, and squawked, \"{exclamation_noon}!\" Everyone cheered anyway—and by the following week, the kingdom quietly rescheduled its sunrise ceremony to a much more civilized one-fifteen."
+  },
+  {
+    "id": "fantasy_013",
+    "title": "Elven Potluck Disaster",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_forest",
+        "label": "Adjective",
+        "hint": "e.g., serene, sparkling, aggressively polite"
+      },
+      {
+        "key": "plural_dishes",
+        "label": "Plural Noun",
+        "hint": "e.g., dewdrop tarts, glowing salads, flutes"
+      },
+      {
+        "key": "food_human",
+        "label": "Food",
+        "hint": "e.g., Jell-O salad, chili dog casserole, tuna melt"
+      },
+      {
+        "key": "object_bowl",
+        "label": "Object",
+        "hint": "e.g., bucket, helmet, bowling trophy"
+      },
+      {
+        "key": "ingredient_weird",
+        "label": "Noun",
+        "hint": "e.g., glitter, pickle relish, mystery spice"
+      },
+      {
+        "key": "celeb_guest",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Martha Stewart, Legolas, Guy Fieri"
+      },
+      {
+        "key": "verb_past_sniff",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., sniffed, poked, stared at"
+      },
+      {
+        "key": "emotion_elves",
+        "label": "Emotion",
+        "hint": "e.g., quiet horror, fascination, diplomacy"
+      },
+      {
+        "key": "animal_squirrel",
+        "label": "Animal",
+        "hint": "e.g., squirrel, deer, raccoon"
+      },
+      {
+        "key": "sound_jiggle",
+        "label": "Sound Effect",
+        "hint": "e.g., WOBBLE, glorp, PING"
+      },
+      {
+        "key": "adverb_bite",
+        "label": "Adverb",
+        "hint": "e.g., bravely, cautiously, enthusiastically"
+      },
+      {
+        "key": "liquid_punch",
+        "label": "Liquid",
+        "hint": "e.g., moonlight punch, root beer, maple syrup"
+      },
+      {
+        "key": "number_seconds",
+        "label": "Number",
+        "hint": "e.g., 4, 18, 60"
+      },
+      {
+        "key": "exclamation_chef",
+        "label": "Exclamation",
+        "hint": "e.g., Secret family recipe, Bless the trees, Oh dear"
+      }
+    ],
+    "template": "The annual Silverleaf Woodland Potluck was famously {adj_forest}, lit by floating fireflies and filled with harp music drifting between silver birch trees. Every elf brought delicate seasonal masterpieces arranged neatly beside glistening {plural_dishes} and tall crystal pitchers of chilled {liquid_punch}. It was a delicate diplomatic tradition—which is why everyone quietly froze when their new human neighbor, Kevin, clomped down the mossy staircase smiling warmly.\n\nKevin had tried his absolute best to contribute something memorable. Resting inside a freshly scrubbed {object_bowl} sat a towering, neon-colored creation of {food_human} topped generously with extra {ingredient_weird}. Whenever the warm breeze blew across the banquet table, the entire masterpiece quivered with a loud {sound_jiggle} that momentarily drowned out three nearby lyre players.\n\nThe Head Council Elf—who possessed the intimidating culinary gaze of {celeb_guest}—stepped forward and politely {verb_past_sniff} the wobbling dish. A wave of tense {emotion_elves} swept through the clearing while a curious woodland {animal_squirrel} leaned out from a branch and immediately fainted into a pile of rose petals. Nobody wanted to hurt Kevin's feelings, yet nobody dared lift the serving spoon first.\n\nSummoning centuries of noble manners, the youngest elven prince finally scooped a brave sliver onto a crystal leaf, chewed {adverb_bite} for {number_seconds} agonizing seconds, and blinked wide-eyed. To everyone's astonishment, his pointy ears perked straight up. \"Is that... toasted garlic and nostalgia?\" he whispered in genuine delight.\n\nWithin ten minutes, the entire glossy mountain had vanished down to the last mysterious garnish, leaving the High Elders begging Kevin to carve the formula onto a sacred oak leaf. Kevin wiped a proud crumb off his apron, raised his paper cup, and announced, \"{exclamation_chef}!\" Ever since, no woodland feast has been officially blessed without at least one deeply questionable casserole."
+  },
+  {
+    "id": "fantasy_014",
+    "title": "The Talking Mirror With Opinions",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_sorcerer",
+        "label": "Adjective",
+        "hint": "e.g., dramatic, fashionable, slightly sleepy"
+      },
+      {
+        "key": "place_shop",
+        "label": "Place",
+        "hint": "e.g., a flea market, a haunted basement, the mall"
+      },
+      {
+        "key": "clothing_cloak",
+        "label": "Clothing Item",
+        "hint": "e.g., sequin poncho, corduroy cape, cargo vest"
+      },
+      {
+        "key": "animal_hair",
+        "label": "Animal",
+        "hint": "e.g., llama, porcupine, poodle"
+      },
+      {
+        "key": "number_rating",
+        "label": "Number",
+        "hint": "e.g., 2, 4, 11"
+      },
+      {
+        "key": "verb_ing_pose",
+        "label": "Verb (-ing)",
+        "hint": "e.g., flexing, twirling, winking"
+      },
+      {
+        "key": "color_or_adj",
+        "label": "Adjective",
+        "hint": "e.g., mustard-yellow, crunchy, suspiciously beige"
+      },
+      {
+        "key": "object_accessory",
+        "label": "Object",
+        "hint": "e.g., traffic cone, rubber duck, lampshade"
+      },
+      {
+        "key": "adverb_sigh",
+        "label": "Adverb",
+        "hint": "e.g., deeply, sassily, sympathetically"
+      },
+      {
+        "key": "food_comparison",
+        "label": "Food",
+        "hint": "e.g., baked potato, marshmallow, burnt waffle"
+      },
+      {
+        "key": "exclamation_mirror",
+        "label": "Exclamation",
+        "hint": "e.g., Darling no, Burn it immediately, Stunning"
+      }
+    ],
+    "template": "Warlock Victor considered himself the most stylish spellcaster in three counties, which is why he immediately snagged a discount enchanted mirror from the clearance bin at {place_shop}. It was ornate, slightly cracked, and had zero warranty—usually a warning sign. Still, Victor hung the frame above his dresser, slipped into his very {adj_sorcerer} evening {clothing_cloak}, and began {verb_ing_pose} dramatically before asking the classic question about who was fairest of them all.\n\nInstead of offering flattery, the swirling glass surface sighed {adverb_sigh} and raised one glowing imaginary eyebrow. \"Honestly,\" the mirror replied, \"your hair looks like a startled {animal_hair} trying to escape a windstorm, and that {color_or_adj} belt gives strong {food_comparison} energy.\" Stunned, Victor clutched his favorite wand and demanded a second opinion. The mirror generously awarded his outfit a sharp {number_rating} out of ten and suggested replacing his pointy hat with a tasteful {object_accessory}.\n\nFor an entire week, Victor considered returning the sarcastic slab to the swamp. Instead, he reluctantly tossed the clashing scarf, combed his eyebrows flat, and asked the mirror for help before the Sorcerers' Spring Soiree. When Victor stepped up in crisp midnight linen, the glass gasped, sparkled warmly, and whispered, \"{exclamation_mirror}!\" Nobody at the party knew why Victor suddenly looked so put together—or why he quietly left a fresh bottle of glass cleaner on the mirror's shelf every Friday."
+  },
+  {
+    "id": "fantasy_015",
+    "title": "Dwarven Home Renovation Show",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_hosts",
+        "label": "Adjective",
+        "hint": "e.g., hyperactive, bearded, overly cheerful"
+      },
+      {
+        "key": "plural_tools",
+        "label": "Plural Noun",
+        "hint": "e.g., sledgehammers, whisks, leaf blowers"
+      },
+      {
+        "key": "noun_wall",
+        "label": "Noun",
+        "hint": "e.g., stalagmite, cheese wheel, toaster oven"
+      },
+      {
+        "key": "liquid_waterfall",
+        "label": "Liquid",
+        "hint": "e.g., bubbling magma, ranch dressing, hot cocoa"
+      },
+      {
+        "key": "animal_pet",
+        "label": "Animal",
+        "hint": "e.g., mole rat, iguana, pug"
+      },
+      {
+        "key": "food_counter",
+        "label": "Food",
+        "hint": "e.g., granite-hard biscuit, marshmallow, cantaloupe"
+      },
+      {
+        "key": "sound_demo",
+        "label": "Sound Effect",
+        "hint": "e.g., KABLAM, crinkle, THUD"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., juggle, polish, rearrange"
+      },
+      {
+        "key": "clothing_gear",
+        "label": "Clothing Item",
+        "hint": "e.g., overalls, tutu, leather apron"
+      },
+      {
+        "key": "number_budget",
+        "label": "Number",
+        "hint": "e.g., 5000, 14, 88"
+      },
+      {
+        "key": "adverb_reveal",
+        "label": "Adverb",
+        "hint": "e.g., breathlessly, cautiously, wildly"
+      },
+      {
+        "key": "emotion_goblin",
+        "label": "Emotion",
+        "hint": "e.g., bewilderment, delight, sweating panic"
+      },
+      {
+        "key": "exclamation_reveal",
+        "label": "Exclamation",
+        "hint": "e.g., Open concept baby, Watch your toes, Oh my beard"
+      }
+    ],
+    "template": "The hit underground television program Hammer and Hearth starred twin brothers Bjorn and Halvar, two very {adj_hosts} dwarves wearing matching denim {clothing_gear} and wielding shiny enchanted {plural_tools}. This week, they surprised a modest goblin couple living in a cozy mushroom cavern with a total surprise makeover—and a suspiciously strict budget of {number_budget} shiny iron ingots.\n\nDemo Day lasted approximately four seconds. Bjorn yelled \"{exclamation_reveal}!\" and swung straight through the dining-room wall, showering the camera crew in dust with a deafening {sound_demo}. Halvar pointed cheerfully at the sagging ceiling beam, insisting it blocked natural airflow, then quietly wedged a decorative {noun_wall} underneath it while promising the confused homeowner that the slight creaking noise just \"added rustic character.\" Even the family's pet {animal_pet} backed cautiously into a teapot.\n\nIn the name of luxury open-concept living, the twins replaced the quiet spice shelf with a roaring indoor waterfall filled with glowing {liquid_waterfall}. They also insisted every modern goblin kitchen needed a countertop sculpted from rare polished {food_counter}, complete with hidden hooks so guests could easily {verb_base_1} their iron skillets beside the lava glow.\n\nWhen the blindfolds finally dropped, the goblin couple stared {adverb_reveal} at the glowing, slightly steaming living room bathed in pure {emotion_goblin}. It was ten times hotter, slightly narrower, and completely impossible to dust—yet somehow the soaring property value doubled overnight, and the twins were already revving their pickaxes toward the neighbors' tunnel."
+  },
+  {
+    "id": "fantasy_016",
+    "title": "The Curse of the Eternal Hiccups",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_wizard",
+        "label": "Adjective",
+        "hint": "e.g., pompous, clumsy, sparkling"
+      },
+      {
+        "key": "verb_ing_speech",
+        "label": "Verb (-ing)",
+        "hint": "e.g., rehearsing, sneezing, yodeling"
+      },
+      {
+        "key": "sound_hiccup",
+        "label": "Sound Effect",
+        "hint": "e.g., HIC-ZAP, squeep, BORK"
+      },
+      {
+        "key": "object_turn",
+        "label": "Object",
+        "hint": "e.g., rubber chicken, watermelon, garden gnome"
+      },
+      {
+        "key": "food_cake",
+        "label": "Food",
+        "hint": "e.g., tiramisu, beef stew, fruitcake"
+      },
+      {
+        "key": "plural_guest",
+        "label": "Plural Noun",
+        "hint": "e.g., candelabras, pigeons, uncles"
+      },
+      {
+        "key": "body_part",
+        "label": "Body Part",
+        "hint": "e.g., nose, knees, earlobes"
+      },
+      {
+        "key": "liquid_remedy",
+        "label": "Liquid",
+        "hint": "e.g., lemon juice, gravy, fizzy water"
+      },
+      {
+        "key": "adverb_hold",
+        "label": "Adverb",
+        "hint": "e.g., furiously, politely, backwards"
+      },
+      {
+        "key": "exclamation_vows",
+        "label": "Exclamation",
+        "hint": "e.g., Speak now or forever duck, Sweet mother of toast, Oops"
+      }
+    ],
+    "template": "Wizard Percival was asked to officiate the royal wedding solely because he promised to keep the ceremony short, dignified, and completely explosion-free. Things started smoothly until he breathed in a rogue pinch of dragon pepper while {verb_ing_speech} his solemn opening toast. His very {adj_wizard} posture crumbled as a tiny sneeze collided with a Latin syllable, unleashing a strange curse: every single hiccup instantly turned the nearest wedding decoration into a bewildered {object_turn}.\n\nAs the orchestra finished its romantic fanfare, Percival opened his mouth and squeaked out a loud {sound_hiccup}. Instantly, the gleaming three-tier wedding {food_cake} hopped slightly off its platter, leaving crumbs splashing everywhere across the shocked row of {plural_guest}. Panicking, the best man tried every old folk remedy on the spot—slapping a damp napkin on Percival's {body_part} and pouring chilled {liquid_remedy} upside down into a teacup while chanting backwards.\n\nPercival held his breath {adverb_hold}, turned a remarkable shade of lavender, and somehow survived long enough to finish the rings. Just as the royal couple leaned in to seal the vows, one final tiny rumble escaped his collar, prompting the bride to grin warmly and yell, \"{exclamation_vows}!\" The guests cheered so loudly that nobody even complained about slicing a slightly transformed dessert."
+  },
+  {
+    "id": "fantasy_017",
+    "title": "Knight's First Day as a Substitute Teacher",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_armor",
+        "label": "Adjective",
+        "hint": "e.g., clanky, gleaming, rusty"
+      },
+      {
+        "key": "number_kids",
+        "label": "Number",
+        "hint": "e.g., 24, 9, 108"
+      },
+      {
+        "key": "subject_noun",
+        "label": "Noun",
+        "hint": "e.g., frog math, wand safety, glitter chemistry"
+      },
+      {
+        "key": "sound_clang",
+        "label": "Sound Effect",
+        "hint": "e.g., CLANG, boing, SHRIEK"
+      },
+      {
+        "key": "plural_projectiles",
+        "label": "Plural Noun",
+        "hint": "e.g., paper airplanes, gummy bears, crayons"
+      },
+      {
+        "key": "celeb_kid",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Dennis the Menace, Elsa, Baby Yoda"
+      },
+      {
+        "key": "verb_past_shield",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., deflected, juggled, hid behind"
+      },
+      {
+        "key": "food_snack",
+        "label": "Food",
+        "hint": "e.g., apple slices, cheese puffs, chocolate milk"
+      },
+      {
+        "key": "animal_classpet",
+        "label": "Animal",
+        "hint": "e.g., hamster, bearded dragon, toad"
+      },
+      {
+        "key": "clothing_badge",
+        "label": "Clothing Item",
+        "hint": "e.g., bright sticker, tiny cape, bow tie"
+      },
+      {
+        "key": "adverb_march",
+        "label": "Adverb",
+        "hint": "e.g., bravely, cautiously, sideways"
+      },
+      {
+        "key": "emotion_end",
+        "label": "Emotion",
+        "hint": "e.g., exhaustion, newfound respect, sheer terror"
+      }
+    ],
+    "template": "Dragon-slaying had slowed down during the rainy season, so Sir Roland signed up with the kingdom temp agency for an easy afternoon teaching third-grade {subject_noun}. He marched {adverb_march} into Room 12 wearing his finest, terribly {adj_armor} steel breastplate, assuming a full suit of iron would instantly command total silence. Instead, the second he dropped his chalk with a thunderous {sound_clang}, all {number_kids} energetic young apprentices erupted into uncontrollable giggles.\n\nWithin twelve minutes, the classroom had turned into a tactical siege. Two students sitting in the back began launching enchanted {plural_projectiles} over the bookshelves, forcing Roland to hoist his polished oak shield as he {verb_past_shield} incoming doodles with legendary knightly reflexes. Right in the front row, one tiny troublemaker with the fearless aura of {celeb_kid} quietly unlocked the cage belonging to the class pet—a remarkably fast miniature {animal_classpet} with a taste for homework.\n\nRoland realized swords were useless here, so he tried the ancient diplomacy tactic of recess bribery. He poured neatly lined cups of warm juice, distributed emergency {food_snack}, and offered a glittering gold honor-knight sticker—affixed directly to each student's favorite {clothing_badge}—for anyone who helped sweep up the loose glitter. To his disbelief, absolute harmony descended over the room in under thirty seconds.\n\nWhen the dismissal bell finally chimed, the exhausted paladin slumped onto a tiny wooden chair overwhelmed by pure {emotion_end}. Tomorrow, he decided, he would gladly take on a three-headed mountain wyvern again—just as soon as he finished grading twenty-four finger-painted dragons."
+  },
+  {
+    "id": "fantasy_018",
+    "title": "The Gelatinous Cube's Roommate Ad",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_cube",
+        "label": "Adjective",
+        "hint": "e.g., translucent, spotless, mildly wobbly"
+      },
+      {
+        "key": "number_rent",
+        "label": "Number",
+        "hint": "e.g., 450, 75, 19"
+      },
+      {
+        "key": "place_dungeon",
+        "label": "Place",
+        "hint": "e.g., Dungeon Level 4, downtown loft, the wet basement"
+      },
+      {
+        "key": "plural_rules",
+        "label": "Plural Noun",
+        "hint": "e.g., socks, wooden spoons, houseplants"
+      },
+      {
+        "key": "food_fridge",
+        "label": "Food",
+        "hint": "e.g., mystery yogurt, leftover lasagna, broccoli"
+      },
+      {
+        "key": "animal_candidate",
+        "label": "Animal",
+        "hint": "e.g., goblin, porcupine, parrot"
+      },
+      {
+        "key": "verb_ing_habit",
+        "label": "Verb (-ing)",
+        "hint": "e.g., humming, vibrating, dripping"
+      },
+      {
+        "key": "object_absorbed",
+        "label": "Object",
+        "hint": "e.g., recliner, coffee mug, umbrella"
+      },
+      {
+        "key": "adverb_slide",
+        "label": "Adverb",
+        "hint": "e.g., politely, silently, smoothly"
+      },
+      {
+        "key": "liquid_scent",
+        "label": "Liquid",
+        "hint": "e.g., lemon pine cleaner, maple syrup, seawater"
+      },
+      {
+        "key": "exclamation_deal",
+        "label": "Exclamation",
+        "hint": "e.g., You're hired, No wet shoes, Move-in ready"
+      }
+    ],
+    "template": "Tired of paying full gold rent all by itself, Gary the Gelatinous Cube pinned a crisp flyer to the tavern bulletin board. Described as \"quiet, sparkling, and very {adj_cube},\" Gary's sunlit corner chamber inside {place_dungeon} featured soaring stone ceilings and rent capped at just {number_rent} copper coins a month—utilities and occasional floor-mopping included. Naturally, Gary listed strict ground rules: please label your {food_fridge} in the icebox, keep the hallway clear of loose {plural_rules}, and never leave sharp swords leaning behind the shower curtain.\n\nSaturday's open house drew a colorful parade of applicants. A cheerful skeleton backed out instantly after realizing Gary did not own a single bath towel. Next came a nervous talking {animal_candidate} who worried about Gary's subtle nighttime habit of {verb_ing_habit} softly whenever jazz played through the stone vents. Gary glided {adverb_slide} across the threshold, lightly perfumed with fresh {liquid_scent}, and promised to pay for any items accidentally dissolved on move-in day—pointing sheepishly at a floating half-visible {object_absorbed} bobbing near his left shoulder.\n\nJust before sunset, a remarkably chill fire elemental stepped inside, loved the damp humidity, and offered to split the Wi-Fi rune right down the middle. Gary let out one joyful bubble blurp and flashed a floating sticky note reading, \"{exclamation_deal}!\" The partnership lasted three glorious years—though they did still have to leave an extra roll of paper towels next to the front doormat."
+  },
+  {
+    "id": "fantasy_019",
+    "title": "Mermaid Weather Forecast",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_weather",
+        "label": "Adjective",
+        "hint": "e.g., dramatic, soggy, unpredictably sparkly"
+      },
+      {
+        "key": "place_fountain",
+        "label": "Place",
+        "hint": "e.g., the harbor fountain, City Hall, the splash pad"
+      },
+      {
+        "key": "plural_clothes",
+        "label": "Plural Noun",
+        "hint": "e.g., galoshes, umbrellas, swim trunks"
+      },
+      {
+        "key": "liquid_rain",
+        "label": "Liquid",
+        "hint": "e.g., clam chowder, saltwater, lemonade"
+      },
+      {
+        "key": "sound_splash",
+        "label": "Sound Effect",
+        "hint": "e.g., SPLASH, thunderclap, GLUG"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., tie down, polish, hide"
+      },
+      {
+        "key": "object_yard",
+        "label": "Object",
+        "hint": "e.g., trampoline, flamingo lawn ornament, kite"
+      },
+      {
+        "key": "food_snack",
+        "label": "Food",
+        "hint": "e.g., soggy cracker, kelp smoothie, shrimp taco"
+      },
+      {
+        "key": "adverb_wave",
+        "label": "Adverb",
+        "hint": "e.g., ominously, cheerfully, violently"
+      },
+      {
+        "key": "emotion_crowd",
+        "label": "Emotion",
+        "hint": "e.g., mild terror, confusion, awe"
+      },
+      {
+        "key": "number_percent",
+        "label": "Number",
+        "hint": "e.g., 103, 12, 87"
+      },
+      {
+        "key": "exclamation_signoff",
+        "label": "Exclamation",
+        "hint": "e.g., Stay dry landlubbers, Back to you Bob, Grab a snorkel"
+      }
+    ],
+    "template": "When the royal windmill broke during storm season, the coastal town hired Coralina the Sea-Witch to deliver the live seven-o'clock weather forecast straight from {place_fountain}. Perched dramatically on a mossy stone clam, Coralina was famously {adj_weather} and read atmospheric shifts purely through the mood swings of her enchanted kelp necklace. Commuters packed the cobblestone square clutching spare {plural_clothes}, waiting nervously to see whether Tuesday called for sunshine or a suspicious drizzle of briny {liquid_rain}.\n\nCoralina slammed her sparkling tail down with a booming {sound_splash}, instantly soaking the front row of reporters and filling the air with pure {emotion_crowd}. Waving a soggy ribbon of seaweed {adverb_wave}, she warned villagers to {verb_base_1} every loose {object_yard} in the backyard before midnight, because a cranky squall was rolling east with a bold {number_percent} percent chance of sudden seagulls. She then took a dramatic bite out of a crunchy {food_snack} while glaring upward at a single suspicious gray puff floating over the lighthouse.\n\nTown officials occasionally wondered if a normal brass barometer might have been quieter, yet nobody ever missed a broadcast. Every single evening, Coralina winked through the rising fountain mist, flipped her shimmering hair, and yelled her signature sign-off: \"{exclamation_signoff}!\" Remarkably, she had never missed a single rainstorm all year—mostly because she occasionally created one herself whenever the crowd forgot to applaud."
+  },
+  {
+    "id": "fantasy_020",
+    "title": "The Grand Guild Bake-Off",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_tent",
+        "label": "Adjective",
+        "hint": "e.g., bustling, flour-dusted, wildly competitive"
+      },
+      {
+        "key": "job_contestant",
+        "label": "Job Title",
+        "hint": "e.g., necromancer, blacksmith, tax collector"
+      },
+      {
+        "key": "food_theme",
+        "label": "Food",
+        "hint": "e.g., puff pastry, cornbread, jelly donut"
+      },
+      {
+        "key": "plural_ingredients",
+        "label": "Plural Noun",
+        "hint": "e.g., dragon eggs, sprinkles, cinnamon sticks"
+      },
+      {
+        "key": "liquid_frosting",
+        "label": "Liquid",
+        "hint": "e.g., glowing honey, melted chocolate, grape soda"
+      },
+      {
+        "key": "celeb_judge",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Paul Hollywood, Darth Maul, Julie Andrews"
+      },
+      {
+        "key": "verb_ing_bake",
+        "label": "Verb (-ing)",
+        "hint": "e.g., levitating, furiously whisking, singing"
+      },
+      {
+        "key": "sound_oven",
+        "label": "Sound Effect",
+        "hint": "e.g., DING, WHOOSH, ka-poof"
+      },
+      {
+        "key": "animal_spoil",
+        "label": "Animal",
+        "hint": "e.g., bat, squirrel, penguin"
+      },
+      {
+        "key": "object_garnish",
+        "label": "Object",
+        "hint": "e.g., tiny flag, marble, plastic dinosaur"
+      },
+      {
+        "key": "adverb_slice",
+        "label": "Adverb",
+        "hint": "e.g., cautiously, dramatically, proudly"
+      },
+      {
+        "key": "body_part",
+        "label": "Body Part",
+        "hint": "e.g., forehead, thumb, collarbone"
+      },
+      {
+        "key": "emotion_win",
+        "label": "Emotion",
+        "hint": "e.g., stunned delight, triumphant joy, hungry relief"
+      },
+      {
+        "key": "exclamation_end",
+        "label": "Exclamation",
+        "hint": "e.g., No soggy bottom here, Raise the whisks, Delicious doom"
+      }
+    ],
+    "template": "Every autumn, wizards, elves, and suspiciously cheerful goblins gathered beneath a giant {adj_tent} canvas tent for the realm's fiercest tournament: the Grand Guild Bake-Off. This year's signature challenge demanded a flawless, golden-crusted {food_theme} baked using zero forbidden shortcuts. Down at Bench Four, a surprisingly polite {job_contestant} named Mortimer brushed warm glaze across his dough using tiny {plural_ingredients} while three rival mages stood across the aisle {verb_ing_bake} their sugar sculptures directly in midair.\n\nDisaster struck twelve minutes before time was called. Overexcited about his glossy cascade of {liquid_frosting}, the overly confident bard accidentally added a pinch of animated yeast. With a crisp {sound_oven}, his towering pie sprouted miniature pastry wings and began fluttering around the rafters like a confused golden {animal_spoil}. Flour snowed gently onto Mortimer's {body_part} as he calmly tucked his own tray safe behind an enchanted tea towel.\n\nFinally, the hourglass ran dry, and the famously intimidating head judge—sporting the piercing glare of {celeb_judge}—strode slowly down the aisle. One by one, the judges tapped crusts, wrinkled their noses at singing custard, and stopped abruptly before Mortimer's creation, crowned modestly with a single sparkling {object_garnish}. Holding a gleaming butter knife, the judge sliced {adverb_slice} through the center, took one thoughtful bite, and let a rare warm smile cross the table.\n\nThe entire tent erupted in pure {emotion_win} as confetti drifted lazily across the butter dishes. Mortimer blinked in disbelief as the golden rolling-pin trophy was pressed straight into his floury hands. He wiped a proud smudge off his cheek, held the gleaming prize high above the ovens, and shouted, \"{exclamation_end}!\"\n\nBack home in his shadowy tower, Mortimer hung the trophy directly beside his skull collection and began sketching next season's lemon meringue. Turns out conquering kingdoms was exhausting, but mastering a crisp flaky crust earned way better applause—and way fewer angry villagers carrying pitchforks."
+  },
+  {
+    "id": "fantasy_021",
+    "title": "The Haunted Teapot's One-Star Review",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., grumpy, velvety, dramatic"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., scones, turnip pie, macarons"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., peppermint tea, bog water, honey"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., SCREECH, clatter, pffft"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., rattling, sighing, tap-dancing"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 400, 3, 62"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Outrageous, Fiddlesticks, Horrors"
+      }
+    ],
+    "template": "The finest inn on Whispering Lane earned five glittering stars from every traveler except Sir Reginald, the deeply {adj_1} ghost haunting its royal porcelain teapot. This morning he refused to steep a single leaf until the kitchen replaced its plain biscuits with warm {food_1} and promised never again to swap his favorite {liquid_1} for lukewarm tap water.\n\nWhenever guests reached for the handle, the spout whistled an angry {sound_1} and hovered six inches above the table, loudly {verb_ing_1} its lid like castanets. By noon, Sir Reginald had dictated {number_1} paragraphs of tiny glowing complaints onto a parchment scroll and slammed it beside the tip jar, echoing, \"{exclamation_1}!\" before vanishing in a cloud of Earl Grey steam."
+  },
+  {
+    "id": "fantasy_022",
+    "title": "Griffon Flight School Orientation",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., chimney sweep, pastry chef, bard"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., shiny spoons, pine cones, mittens"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., oversized poncho, helmet, sash"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., squirrel, duck, goat"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., enthusiastically, cautiously, awkwardly"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., elbow, chin, shin"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., steer, compliment, soothe"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., bravery, bewilderment, delight"
+      }
+    ],
+    "template": "Welcome to Windcrest Academy! Whether your previous career was royal knight or humble village {job_1}, our first flying rule remains identical: never carry dangling {plural_noun_1} near the griffon paddocks. Before mounting up, double-check every saddle strap and tuck any fluttering edge of your {clothing_1} securely inside your belt.\n\nRemember that our younger griffons share the attention span of a caffeinated {animal_1}. If your mount suddenly banks left to inspect a shiny weathervane, lean {adverb_1} toward the opposite shoulder and keep your {body_part_1} clear of the flapping pinions.\n\nAbove all, learn to {verb_base_1} your winged partner with gentle whispers and dried cranberries. Pass today's glide around the clocktower, and you will earn your brass wing pin plus a lifetime supply of soaring {emotion_1}."
+  },
+  {
+    "id": "fantasy_023",
+    "title": "Notice From the Wizard Neighborhood Watch",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 12, 47, 900"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., enchanted turnips, frogs, teacups"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., watering can, sundial, rocking chair"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., floated, sneezed, galloped"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., town fountain, bakery roof, turnip patch"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., purple, noisy, overly polite"
+      }
+    ],
+    "template": "Attention residents of Spellbrook Lane: this is your friendly reminder that quiet hours begin at sundown, and nobody needs {number_1} levitating {plural_noun_1} glowing outside their bedroom window. Last night, someone's runaway {object_1} cheerfully {verb_past_1} straight through three hedges before parking itself inside the {place_1}.\n\nKindly label every enchanted broom, keep your potion smoke strictly {adj_1}, and sweep stray glitter off the cobblestones by Tuesday morning. Signed, The Extremely Tired Wizard Neighborhood Watch."
+  },
+  {
+    "id": "fantasy_024",
+    "title": "The Enchanted Tavern's Trivia Night",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., swamp, royal library, cheese cellar"
+      },
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., mischievous, shiny, sleepy"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Gandalf, Beyoncé, Kermit the Frog"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., dragon dentist, court jester, plumber"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., hedgehog, platypus, capybara"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., wooden clogs, mushrooms, silver bells"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 73, 404, 15"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., sparkling cider, liquid starlight, soup"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., meatball sub, onion rings, custard"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., ZING, KA-BOOM, squeak"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., levitated, applauded, scrambled"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., eyebrow, nose, left knee"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., velvet cloak, chef hat, rain boots"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., proudly, frantically, suspiciously"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., juggling, giggling, sketching"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., triumph, total confusion, awe"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., crystal goblet, feather duster, lantern"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., By Merlin's socks, Jackpot, Good grief"
+      }
+    ],
+    "template": "Every Friday evening, adventurers from every distant {place_1} squeezed onto wooden benches at The Wobbling Cauldron for the realm's fiercest trivia contest. Our ragtag squad—calling ourselves The {adj_1} Turnips—faced stiff competition, including a brooding sphinx wearing reading glasses and a team coached by {celeb_1}. Our host, a retired {job_1} with glowing chalk dust on both sleeves, tapped the gong to begin round one.\n\nThe opening questions flew by fast: how many toes adorn the northern frost {animal_1}, which queen banned squeaky {plural_noun_1}, and in what year were {number_1} dragons trapped behind a velvet curtain? Fortified by mugs of frothy {liquid_1} and a colossal platter of enchanted {food_1}, we scribbled answers onto self-erasing slates while the overcaffeinated wizard at table four kept accidentally buzzing in with tiny sparks.\n\nBy the bonus lightning round, the scoreboard was deadlocked. The host struck the glowing bell with a loud {sound_1}, and our team captain jumped so high that the stool practically {verb_past_1} sideways into the fireplace. A tuft of harmless green confetti landed squarely on my {body_part_1} as I smoothed down my lucky {clothing_1} and grabbed the chalk.\n\nFor the grand finale, we had to name the exact spell that turns ordinary mud into marching marzipan. My teammates nodded {adverb_1} while furiously {verb_ing_1} hints on napkins. With three seconds left on the floating hourglass, a rush of pure {emotion_1} struck me, and I wrote the ancient bakery rhyme straight onto the answer slate.\n\nSilence filled the tavern until the host lifted the gleaming brass {object_1} and roared, \"{exclamation_1}!\" The crowd erupted into cheers, the sphinx begrudgingly offered three polite golf claps, and The Wobbling Cauldron crowned us reigning trivia champions—complete with a lifetime discount on onion tarts and free refills every Friday."
+  },
+  {
+    "id": "fantasy_025",
+    "title": "The Royal Blacksmith's Secret Side Project",
+    "category": "Fantasy & Magic",
+    "blanks": [
+      {
+        "key": "adj_1",
+        "label": "Adjective",
+        "hint": "e.g., colossal, gleaming, questionable"
+      },
+      {
+        "key": "job_1",
+        "label": "Job Title",
+        "hint": "e.g., pancake engineer, royal harpist, baker"
+      },
+      {
+        "key": "number_1",
+        "label": "Number",
+        "hint": "e.g., 28, 300, 6"
+      },
+      {
+        "key": "object_1",
+        "label": "Object",
+        "hint": "e.g., rolling pin, shield, candelabra"
+      },
+      {
+        "key": "food_1",
+        "label": "Food",
+        "hint": "e.g., blueberry pancakes, waffles, dumplings"
+      },
+      {
+        "key": "liquid_1",
+        "label": "Liquid",
+        "hint": "e.g., maple syrup, molten caramel, lemonade"
+      },
+      {
+        "key": "plural_noun_1",
+        "label": "Plural Noun",
+        "hint": "e.g., copper gears, marshmallows, rubber ducks"
+      },
+      {
+        "key": "celeb_1",
+        "label": "Celebrity or Fictional Character",
+        "hint": "e.g., Thor, Julia Child, Robin Hood"
+      },
+      {
+        "key": "clothing_1",
+        "label": "Clothing Item",
+        "hint": "e.g., leather apron, sequined tunic, mittens"
+      },
+      {
+        "key": "sound_1",
+        "label": "Sound Effect",
+        "hint": "e.g., CLANG, thwump, FIZZ"
+      },
+      {
+        "key": "verb_base_1",
+        "label": "Verb (Base Form)",
+        "hint": "e.g., launch, calibrate, polish"
+      },
+      {
+        "key": "body_part_1",
+        "label": "Body Part",
+        "hint": "e.g., shoulder, wrist, big toe"
+      },
+      {
+        "key": "adverb_1",
+        "label": "Adverb",
+        "hint": "e.g., eagerly, clumsily, heroically"
+      },
+      {
+        "key": "animal_1",
+        "label": "Animal",
+        "hint": "e.g., swan, corgi, peacock"
+      },
+      {
+        "key": "verb_ing_1",
+        "label": "Verb (-ing)",
+        "hint": "e.g., fluttering, spinning, ducking"
+      },
+      {
+        "key": "verb_past_1",
+        "label": "Verb (Past Tense)",
+        "hint": "e.g., soared, splatted, paraded"
+      },
+      {
+        "key": "emotion_1",
+        "label": "Emotion",
+        "hint": "e.g., astonishment, joy, relief"
+      },
+      {
+        "key": "place_1",
+        "label": "Place",
+        "hint": "e.g., courtyard, moat bridge, town square"
+      },
+      {
+        "key": "exclamation_1",
+        "label": "Exclamation",
+        "hint": "e.g., Breakfast is served, By the anvil, Huzzah"
+      }
+    ],
+    "template": "The King had given Master Grumwald until sunrise to forge the most {adj_1} ceremonial broadsword in kingdom history. Unfortunately, deep in Grumwald's heart beat the soul of an ambitious {job_1}. Around midnight, after hammering {number_1} perfectly respectable rivets, the blacksmith glanced at a bent {object_1} on the workbench and had an unstoppable breakfast inspiration.\n\nInstead of quenching steel, Grumwald spent four glorious hours constructing a spring-loaded catapult engineered to deliver golden {food_1} drizzled with warm {liquid_1} clear across the castle walls. Shiny brass springs and spare {plural_noun_1} piled up across the forge floor until the workshop looked like the wild dream project of {celeb_1} on a double espresso.\n\nJust as the first rooster crowed, Grumwald snapped the ties of his soot-stained {clothing_1} and gave the lever one cautious test tug. With a mighty {sound_1}, the wooden arm trembled, ready to {verb_base_1} its delicious payload skyward. Unfortunately, the sleeve caught Grumwald's own {body_part_1}, triggering the release latch prematurely.\n\nThe castle guards scrambled {adverb_1} as a magnificent golden disc arced right over the bewildered royal {animal_1} patrolling the moat bank. Napkins went {verb_ing_1} through the morning breeze while three steaming stacks {verb_past_1} squarely onto the banquet table with pinpoint accuracy.\n\nMaster Grumwald braced for the royal dungeon, watching the King stare at the butter-rimmed masterpiece in stunned {emotion_1}. Across the sunlit {place_1}, knights slowly lowered their practice shields, picked up forks, and waited eagerly for the next volley. Then the King smiled broadly, raised a golden spatula high, and declared, \"{exclamation_1}!\"\n\nNobody mentioned the unfinished broadsword ever again. By noon, Grumwald received a royal charter to build twelve more breakfast trebuchets, turning the annual moat festival into the tastiest siege the kingdom had ever celebrated."
+  }
+]

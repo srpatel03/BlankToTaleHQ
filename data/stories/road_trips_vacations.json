@@ -1,0 +1,497 @@
+[
+  {
+    "id": "travel_001",
+    "title": "The Giant Ball of Yarn Detour",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., forty-two, ninety, twelve" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., colossal, fuzzy, dazzling" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Kansas, Pancake Flats, Route 66" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., garden hose, accordion, lawn gnome" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Unbelievable!, Great spools!, Whoa!" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., funnel cake, cheddar popcorn, pretzel" }
+    ],
+    "template": "We promised to drive straight to the beach, yet one painted billboard lured us {number_1} miles off the highway to see the world's most {adj_1} ball of yarn. Resting proudly beneath a wooden gazebo in {place_1}, the tangled masterpiece towered higher than our minivan and smelled faintly of old sweaters and adventure. A tour guide beamed beside it, waving a bright orange {object_1} to point out the historic teal stripe from 1984.\n\n\"{exclamation_1}\" my dad gasped, immediately posing for seven identical family photos from slightly different angles. We left with commemorative refrigerator magnets, lint on our jackets, and one warm bag of {food_1} from the gift shack next door. Nobody reached the ocean before sunset, but we unanimously agreed the detour earned first place in the vacation scrapbook."
+  },
+  {
+    "id": "travel_002",
+    "title": "Packed-Trunk Tetris Champion",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., beach chairs, pool noodles, pillows" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., wobbly, heroic, suspicious" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., waffle maker, surfboard, tuba case" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., squishing, wedging, juggling" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., carefully, desperately, boldly" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., thwump, creak, ka-chunk" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., triumph, relief, amazement" }
+    ],
+    "template": "Every family vacation starts in the driveway with three times more luggage than physical space allows. My mom stacked six rolling suitcases, twelve rolled towels, and our tangled pile of {plural_noun_1} in one dangerously {adj_1} wall behind the bumper. Right as the rear latch almost kissed the lock, my brother trotted outside holding one extra {object_1} he claimed was essential.\n\nWe spent twenty sweaty minutes {verb_ing_1} duffel bags sideways, rearranging sandals like puzzle pieces, and leaning {adverb_1} against the tailgate together. On the fifth try, the trunk finally clicked shut with a triumphant {sound_1}. Our neighbors broke into polite applause as we rolled down the street fueled by snacks and pure {emotion_1}."
+  },
+  {
+    "id": "travel_003",
+    "title": "The Hotel Breakfast Waffle Wars",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., four, eight, seventeen" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., maple syrup, pineapple juice, hot cocoa" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., pit crew chief, referee, airline pilot" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., sprinted, tiptoed, glided" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., golden, dramatic, crunchy" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., bathrobe, flip-flop, sun visor" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Batter up!, Stand back!, Victory!" }
+    ],
+    "template": "The complimentary hotel breakfast closes at nine sharp, which transforms sleepy tourists into fierce morning athletes. At {number_1} minutes to closing, only one waffle iron remained operational beside a sticky puddle of {liquid_1}. A line of determined travelers formed behind the toaster like drivers waiting on a seasoned {job_title_1}.\n\nMy sister {verb_past_1} to the front with one paper cup of batter and executed the flip with astonishing, {adj_1} precision. The kitchen timer buzzed, steam hissed skyward, and three strangers in oversized {clothing_1} gear cheered softly from the cereal bar.\n\n\"{exclamation_1}\" she announced, lifting her freshly minted breakfast masterpiece toward the ceiling fan. We shared that glorious grid of warm dough at a tiny lobby table while the housekeeping cart rolled past in quiet respect."
+  },
+  {
+    "id": "travel_004",
+    "title": "Boarding Group Nine Confessions",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., overstuffed, squeaky, neon" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., puffer vest, cowboy hat, trench coat" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., neck pillows, pretzels, chargers" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., zip-pop, boing, clatter" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., hamster, pelican, penguin" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., squeeze, balance, meditate" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., casually, nervously, gracefully" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., bagel, gummy worm, scone" }
+    ],
+    "template": "Nothing builds suspense quite like waiting at Gate B14 with a boarding pass stamped Group Nine. Ahead of us, one passenger rolled up wearing three scarves and one suspiciously lumpy {clothing_1} stuffed to the collar with extra {plural_noun_1}. His carry-on zipper strained against the seam until it looked ready to burst like one tiny, {adj_1} balloon.\n\nWhen the gate agent glanced toward the metal sizing frame, the bag emitted a heroic {sound_1}. Moving like a startled {animal_1}, the traveler began to {verb_base_1} downward with both palms until every corner vanished below the brim.\n\nEveryone in line nodded {adverb_1} as if witnessing a minor feat of engineering. By the time we finally squeezed down the jet bridge, there was barely room left for my backpack and one flattened {food_1}, yet the cabin burst into polite smiles anyway."
+  },
+  {
+    "id": "travel_005",
+    "title": "The Gas Station Gift Shop Haul",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., glittery, questionable, dusty" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., five, nineteen, thirty" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., sour pickles, beef jerky, licorice" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., jackalope, armadillo, flamingo" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., backscratcher, snow globe, bobblehead" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., adopted, purchased, defended" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Elvis, Gandalf, SpongeBob" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., root beer, blue slushie, iced coffee" }
+    ],
+    "template": "The rule was simple: pull over for fuel, stretch our legs, and return to the car in three minutes flat. Somehow we got hypnotized by a spinning rack of {adj_1} sunglasses and stayed inside for {number_1} whole minutes. Even the cashier looked impressed by our sudden lack of willpower.\n\nMy cousin grabbed an experimental bag of neon {food_1} while I discovered a ceramic {animal_1} wearing tiny cowboy boots. Right beside the register sat a singing dashboard {object_1}, which we immediately {verb_past_1} and named in honor of {celeb_1}.\n\nWe marched back to the pump juggling souvenirs, receipts, and four slushie cups brimming with glowing {liquid_1}. We spent only thirty dollars on gas, yet the backseat now looked like a roving county fair."
+  },
+  {
+    "id": "travel_006",
+    "title": "Sunburn Hat Fashion Crisis",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Coral Pier, Sunny Cove, Boardwalk Plaza" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., forehead, nose, ears" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., radiant, tomato-red, glowing" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., straw hat, sombrero, bucket hat" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., six, twelve, forty" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., seashells, umbrellas, pom-poms" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., flapping, wobbling, drifting" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., majestically, sideways, boldly" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., confidence, embarrassment, glee" }
+    ],
+    "template": "Five minutes after arriving at {place_1}, I discovered that leaving sunscreen in the suitcase is a bold mistake. My {body_part_1} already shimmered a faintly {adj_1} shade of flamingo pink beneath the midday rays. I ducked into the nearest surf shop determined to buy the sturdiest shade available.\n\nOnly one display rack remained, crowned by an enormous woven {clothing_1} wider than {number_1} beach towels laid side by side. Tiny plastic {plural_noun_1} dangled cheerfully from the brim, gently {verb_ing_1} in the coastal breeze.\n\nI paid fourteen dollars, strapped the ribbon beneath my chin, and strolled {adverb_1} down the boardwalk casting enough shadow for a small family picnic. Every tourist smiled, three seagulls tried to nest on top, and I wore that ridiculous canopy with unshakeable {emotion_1}."
+  },
+  {
+    "id": "travel_007",
+    "title": "The Tiny Hotel Soap Audit",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., microscopic, lavender, spongy" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., postage stamp, marble, paperclip" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., pillows, remotes, light switches" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., eleven, twenty-three, four" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., decode, conquer, politely beg" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., coconut water, pancake syrup, mystery mist" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., whoosh, rumble, beep-boop" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., secret agent, hotel critic, scientist" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Five stars!, Eureka!, Cozy!" }
+    ],
+    "template": "Before unpacking a single sock, our family performs a strict inspection of every motel room. On the marble sink waited one impossibly {adj_1} bar of soap roughly the size of a lucky {object_1}. Beside the bed loomed six towering {plural_noun_1} and a wall thermostat featuring {number_1} mysterious unlabeled buttons.\n\nMy brother attempted to {verb_base_1} the shower faucet, which first delivered a polite drip of warm {liquid_1} before roaring awake with a magnificent {sound_1}. Meanwhile, I tested the mattress bounce three times like a serious {job_title_1} preparing a national report.\n\nWe flipped the desk lamp on and off until we found the secret outlet behind the curtain. \"{exclamation_1}\" I declared, tossing my duffel onto the comforter and collecting the miniature shampoo bottle like solid gold."
+  },
+  {
+    "id": "travel_008",
+    "title": "Front-Seat DJ Negotiations",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Interstate 90, Pine Valley, Cactus Ridge" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., seven, twelve, forty" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., polka, heroic, sleepy" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Darth Vader, Dolly Parton, Shrek" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., humming, belting, air-drumming" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., road-trip cheddar puffs, trail mix, donuts" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., harmony, chaos, joy" }
+    ],
+    "template": "Passing through the endless flat stretches of {place_1} turns the car stereo into high-stakes politics. Our driver handed over the aux cord with one strict rule: no skipping tracks during the first {number_1} seconds. That promise lasted until my aunt queued up an astonishingly {adj_1} sea-shanty remix sung by an impersonator of {celeb_1}.\n\nThree miles later, the entire back row was shamelessly {verb_ing_1} into folded road maps and tossing celebratory handfuls of {food_1} toward the dashboard. What began as a bitter playlist battle transformed into a loud, off-key highway choir filled with pure {emotion_1}."
+  },
+  {
+    "id": "travel_009",
+    "title": "Rogue GPS Takes the Cornfield Shortcut",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., four, seven, twelve" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., cheerful, suspicious, overly confident" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Apple Blossom Farm, Dusty Creek, Tractor Lane" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., cornstalks, pumpkins, mailboxes" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., goat, goose, llama" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., glared, trotted, blinked" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., ding-dong, crunch, meep" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., calmly, stubbornly, cheerfully" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., paper map, compass, wooden spoon" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Recalculating!, Turn around!, Yikes!" }
+    ],
+    "template": "The dashboard screen promised a brilliant shortcut that would save exactly {number_1} minutes on our drive to the cabin. Trusting its impossibly {adj_1} robot voice, we turned off the paved highway and rolled straight down a gravel ribbon toward {place_1}. Almost immediately, the towering {plural_noun_1} closed in on both mirrors like a leafy green canyon.\n\nAround a tight bend, our hatchback met a grumpy {animal_1} standing directly across the lane with zero intention of budging. It slowly {verb_past_1} at our bumper while the GPS chimed a helpful {sound_1} and suggested making a sharp left into a mud puddle. My mom sighed {adverb_1} and fished a crumpled, twenty-year-old {object_1} out of the glove compartment.\n\n\"{exclamation_1}\" my dad yelled as the screen flashed three spinning arrows in mild panic. We rolled backward past a painted barn, bought fresh cider at the end of the driveway, and finally rejoined the interstate forty minutes late with the best peaches of the entire trip."
+  },
+  {
+    "id": "travel_010",
+    "title": "TSA Souvenir Inspection Drama",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Yellowstone, Myrtle Beach, Niagara Falls" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., glittery snow globe, giant pinecone, rubber chicken" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., glowing, suspicious, musical" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., humming, rattling, blinking" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., detective, astronaut, museum curator" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., solemnly, gingerly, dramatically" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., slippers, seashells, socks" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., fudge, salt water taffy, cinnamon bread" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., squeak, chime, boop" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Innocent!, Clear for takeoff!, Whew!" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., relief, giggles, pride" }
+    ],
+    "template": "Packing souvenirs after a week in {place_1} seemed innocent enough until my tote bag entered the airport X-ray tunnel. The conveyor belt suddenly paused, trapping my newly bought {object_1} beneath the glowing screen. Through the glass, it cast a bizarre, {adj_1} silhouette that left every traveler behind me silently curious.\n\nWhile the bag sat there faintly {verb_ing_1}, an officer stepped forward with the steady focus of a veteran {job_title_1}. He waved me over {adverb_1}, snapped on blue gloves, and gently unzipped the main pocket. Out tumbled two mismatched {plural_noun_1}, a crushed box of local {food_1}, and the culprit itself wrapped tightly in a beach towel.\n\nThe moment he tilted it sideways, the souvenir let out one tiny cheerful {sound_1}. Half the security lane burst into quiet chuckles as the officer inspected the bottom price sticker and waved it safely through.\n\n\"{exclamation_1}\" I whispered, repacking the treasure like royal china before jogging toward my gate. Our plane boarded on time, and I carried that tiny story home wrapped in unforgettable {emotion_1}."
+  },
+  {
+    "id": "travel_011",
+    "title": "Cruise-Ship Limbo Legend",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., mango punch, lemonade, fizzy cola" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., breezy, glittery, fearless" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Jack Sparrow, Moana, Luigi" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., Hawaiian shirt, flip-flops, bucket hat" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., six, twenty, fifty" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., knees, spine, eyebrows" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., dipped, slithered, shuffled" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., pop, whoa-ho, splash" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., gracefully, miraculously, sideways" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., deck chairs, umbrellas, spectators" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Lower!, Legend!, Anchor's aweigh!" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., plastic trophy, foam finger, golden coconut" }
+    ],
+    "template": "I wandered onto the sunny lido deck strictly looking for a cold glass of {liquid_1}. Before I knew it, the cruise director handed me a neon bracelet and announced that the {adj_1} limbo championship was beginning right beside the pool. Wearing my luckiest {clothing_1} gear, I shuffled into the spotlight feeling strangely like {celeb_1}.\n\nSteel drums rolled as {number_1} vacationers cheered from every balcony above the water. Round after round, the striped bamboo pole dropped lower while my {body_part_1} politely questioned my life choices. Somehow I {verb_past_1} underneath without knocking over the stand, even when the ship gently tilted with a dramatic {sound_1}.\n\nOn the final pass, I arched backward and slid {adverb_1} across the wet tiles right between two cheering rows of {plural_noun_1}. \"{exclamation_1}\" the entire deck roared as confetti fluttered down past the soft-serve machine.\n\nThe captain awarded me a shiny plastic {object_1} during dinner that evening. For the rest of the voyage, strangers saluted me near the buffet like maritime royalty."
+  },
+  {
+    "id": "travel_012",
+    "title": "The Miniature Golf Windmill Incident",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., fluorescent, ferocious, crooked" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., thirteen, seven, nine" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., wooden windmill, plastic dinosaur, lighthouse" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., tap, calculate, whisper" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., intensely, sideways, dramatically" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., bonk, clack-clack, zoom" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., frog, pelican, squirrel" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., pirate lagoon, snack shack, cactus trap" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., soft-serve cone, churro, snow cone" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., determination, silliness, shock" }
+    ],
+    "template": "Vacation mini-golf always begins as peaceful family fun and ends as a fierce athletic rivalry. Our tiny pencils tapped eagerly as we approached hole {number_1}, guarded by one bright, {adj_1} rotating {object_1}. Every player crouched beside the green astroturf to {verb_base_1} the breeze like we were putting for a million-dollar jacket.\n\nMy uncle lined up {adverb_1}, squinted down his neon orange putter, and struck the ball with crisp confidence. Instead of gliding cleanly through the tunnel, the dimpled sphere smacked the wooden blade with a loud {sound_1}, ricocheted straight past a painted {animal_1}, and rolled down the path toward {place_1}.\n\nTwelve laughing strangers helped guide the wandering ball back up the brick stairs before it finally vanished behind a bush. My aunt won the round easily, collecting her grand prize of one rainbow {food_1} from the wooden shack.\n\nWe pinned the crumpled scorecard to our hotel fridge as proof of pure {emotion_1}. Nobody beat par, yet everyone agreed we should rematch before sunrise."
+  },
+  {
+    "id": "travel_013",
+    "title": "Rental Car Dashboard Button Mystery",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., futuristic, shiny, bewildering" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., forty-seven, twelve, ninety" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., downtown, the airport lot, Main Street" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., left thumb, pinky, elbow" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., tapped, nudged, pressed" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., chime, swoosh, bleep-bloop" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., wipers, windows, mirrors" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., blue windshield fluid, rainwater, iced tea" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., politely, frantically, carefully" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., spaceship pilot, submarine captain, chef" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., windbreaker, scarf, wool mittens" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Too warm!, Abort!, Success!" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., owner's manual, flashlight, toothpick" }
+    ],
+    "template": "The rental desk upgraded us to a sleek, {adj_1} SUV featuring at least {number_1} glowing buttons we did not recognize. Before rolling five feet out of {place_1}, I tried lowering the radio volume with my {body_part_1}. Instead, I accidentally {verb_past_1} the glowing switch beside the steering wheel.\n\nA cheerful {sound_1} echoed through the cabin as the rear {plural_noun_1} sprang to life under crystal-blue skies. Seconds later, a sudden jet of bubbly {liquid_1} soaked the back glass while the dashboard lights shifted into soothing lavender mode. My co-pilot nodded {adverb_1} and began reading symbols aloud like a nervous {job_title_1} on launch day.\n\nAt the very first stoplight, both front seats suddenly started toasting our knees as if we were wrapped in heated {clothing_1} layers. \"{exclamation_1}\" I squeaked, frantically poking the glowing climate screen until the fan blasted full arctic breeze.\n\nWe eventually pulled into a bakery lot and consulted the thick glove-box {object_1} over warm cinnamon rolls. By the drive home, we had mastered exactly three buttons—and proudly turned off the surprise massage feature."
+  },
+  {
+    "id": "travel_014",
+    "title": "The Postcard Handwriting Emergency",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Harbor Point, Emerald Island, Sunset Pier" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., eight, fifteen, twenty-two" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., breezy, wobbly, determined" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., souvenir pencil, dried kelp, biscuit" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., seagulls, waves, sunglasses" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., scribbling, squinting, chasing" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., sideways, heroically, furiously" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., clam chowder, kettle corn, peach pie" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., whale, otter, pelican" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., knee, forehead, elbow" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., victory, amusement, suspense" }
+    ],
+    "template": "Before leaving {place_1}, I bought {number_1} shiny postcards promising my grandma crisp, thoughtful stories from the sea. Naturally, I waited until the final breezy afternoon on the upper ferry deck to write them. Balancing my stack on one slightly {adj_1} plastic bench, I clicked open my free hotel {object_1} and got to work.\n\nTwo sentences in, the rolling {plural_noun_1} nudged the bow left and turned my neat cursive into seismic waves. I hunched forward, {verb_ing_1} fiercely while anchoring the stamps {adverb_1} beneath a damp paper napkin. My sister spilled a tiny drop of warm {food_1} right beside the words \"Wish you were here,\" giving the card authentic nautical flavor.\n\nJust as a curious {animal_1} surfaced off the starboard railing, the wind grabbed half my envelopes. I pinned three survivors flat against my bare {body_part_1} and sprinted toward the brass mailbox inside the terminal.\n\nTwo weeks later, Grandma framed my crooked masterpiece on her kitchen wall with total {emotion_1}. She claimed it looked like a pirate's treasure map mailed by sea."
+  },
+  {
+    "id": "travel_015",
+    "title": "Seagull Boardwalk Ambush",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "food_1", "label": "Food", "hint": "e.g., crinkle fries, onion rings, funnel cake" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., crispy, tactical, fearless" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., five, fourteen, thirty" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., fighter pilot, ninja, referee" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., swooped, hovered, marched" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., squawk, whoosh, mine-mine" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., folding umbrella, baseball cap, flyer" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., defensively, rapidly, clumsily" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., hoodie, poncho, flip-flop" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Protect the basket!, Retreat!, Incoming!" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., napkins, benches, tourists" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., arcade awning, gazebo, ice cream shop" }
+    ],
+    "template": "The boardwalk sign warned visitors never to feed the birds, yet nobody reminded the birds about our golden basket of {food_1}. The instant we sat down with our hot, {adj_1} lunch, {number_1} watchful seagulls locked onto the paper tray from the wooden railing. Each one stared with the sharp discipline of a seasoned {job_title_1}.\n\nLeader One {verb_past_1} low over the trash bin and signaled his squad with a piercing {sound_1}. I instinctively raised one souvenir {object_1} overhead and pivoted {adverb_1} to shield the ketchup packets. Beside me, my brother draped his oversized {clothing_1} over the salt shaker like a protective fortress.\n\n\"{exclamation_1}\" I shouted as feathers swept past the rows of laughing {plural_noun_1} watching from the carousel. We executed a brisk sideways trot across the planks and slid safely beneath the shaded doorway of the {place_1}.\n\nWe saved every single fry except one brave decoy left on the rail. The seagulls nodded once, clearly impressed by our footwork, and moved on to inspect an unattended pretzel stand."
+  },
+  {
+    "id": "travel_016",
+    "title": "The All-Inclusive Towel Reserve",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., five, six, seven" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., stealthy, striped, competitive" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Palm Lagoon, Sunny Deck, Paradise Pool" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., flamingos, sandals, novels" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., pajama pants, bathrobe, swim goggles" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., tiptoeing, folding, plotting" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., silently, swiftly, strategically" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., swan, iguana, crab" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., sunscreen tube, paperback book, pool noodle" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., pineapple slice, croissant, melon cube" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., snap, whisper, splash" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., awe, rivalry, delight" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., lifeguard, chess master, referee" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Prime shade!, Well played!, Cannonball!" }
+    ],
+    "template": "Relaxing at a sunny resort requires waking up at {number_1} AM sharp for the daily sport of towel diplomacy. I stepped onto the quiet patio beside {place_1} hoping to claim three sunny chairs before breakfast. Instead, I discovered a dozen {adj_1} vacationers already patrolling the palm trees.\n\nEach lounger wore a careful marker: sunglasses, paperback books, and neatly lined rows of bright {plural_noun_1}. One determined dad stood barefoot in oversized {clothing_1} gear, quietly {verb_ing_1} beside the deep end like a seasoned strategist.\n\nMoving {adverb_1}, I spotted one unguarded corner near the towel hut and tossed down my spare shirt to hold the line. A resort attendant paused nearby after sculpting a towel shaped like a cheerful {animal_1}. I anchored the fabric with one heavy {object_1} and jogged inside for a celebratory plate of {food_1}.\n\nBy nine o'clock, the music kicked on with a crisp {sound_1}, and every single recliner glowed with bright color and silent {emotion_1}. Nobody actually sat in their chairs until lunchtime, yet everyone smiled like a proud {job_title_1} guarding championship turf.\n\n\"{exclamation_1}\" my sister grinned as we finally dipped our toes into the warm pool. Truly, nothing brings travelers together faster than fighting for the exact same patch of shade."
+  },
+  {
+    "id": "travel_017",
+    "title": "Tour Bus Seat 4B Commentary",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "place_1", "label": "Place", "hint": "e.g., Redwood Loop, Harbor City, Old Town" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., enthusiastic, unstoppable, sparkly" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., sports announcer, botanist, detective" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., mailbox, parking cone, rusty bicycle" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., twelve, eighty-three, four" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., gasped, pointed, saluted" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., peppermint, butterscotch, granola bar" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., squirrels, fire hydrants, clouds" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., passionately, proudly, nonstop" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., oof, ding, ta-da" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., fascination, charm, giggles" }
+    ],
+    "template": "The double-decker sightseeing bus through {place_1} included an official audio headset, yet Seat 4B supplied a far more lively broadcast. My neighbor, an impossibly {adj_1} retiree named Walter, narrated every passing block with the booming energy of a championship {job_title_1}. Even an ordinary green {object_1} earned a ten-minute historical backstory.\n\nWhen we passed a bakery built {number_1} years ago, Walter {verb_past_1} loudly and offered the entire aisle a tiny foil-wrapped {food_1}. Even the bus driver began laughing through the microphone whenever Walter spotted interesting {plural_noun_1} perched along the sidewalk.\n\nHe spoke {adverb_1} about brick sidewalks, vintage lamp posts, and the exact cloud shapes drifting overhead. Whenever the coach rolled across a cobblestone bump with a hearty {sound_1}, half the upper deck applauded on cue.\n\nBy the final stop, every passenger shook Walter's hand with genuine {emotion_1}. We never even plugged in our official headphones because no prerecorded tape could top Seat 4B."
+  },
+  {
+    "id": "travel_018",
+    "title": "The World's Tallest Garden Gnome",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., thirty-two, nineteen, fifty" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., pointy cap, suspenders, rain boots" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Cloverville, Meadow Crossing, Pine Bend" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., glossy, magnificent, cheerful" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., brass watering can, banjo, fishing pole" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., balloons, streamers, lawn chairs" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., strawberry shortcake, corndogs, fudge" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., clapping, dancing, waving" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Robin Hood, Snoopy, Captain America" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., oom-pah, honk-honk, hooray" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., merrily, eagerly, proudly" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Happy Gnome Day!, Amazing!, Wait for me!" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., wonder, cheer, nostalgia" }
+    ],
+    "template": "A faded brochure from a diner counter led us straight toward a towering {number_1}-foot statue wearing a bright red {clothing_1}. We expected an empty gravel turnout outside {place_1}, maybe one snapping camera and a quiet picnic bench. Instead, the world's most {adj_1} garden gnome stood clutching a giant tin {object_1} in the middle of a roaring town festival.\n\nHundreds of colorful {plural_noun_1} bobbed overhead while volunteers passed out paper plates heaped with local {food_1}. A brass quartet marched around the pedestal, and every grandparent in town stood {verb_ing_1} in rhythm with absolute dedication. One toddler dressed as {celeb_1} insisted on giving the statue's enormous shoe a gentle high-five.\n\nRight at noon, the mayor sounded a festive {sound_1} through a tiny megaphone and invited visitors to sing along {adverb_1}. \"{exclamation_1}\" my little brother cheered, wearing a glittery paper hat shaped like a gnome beard.\n\nWe arrived planning a five-minute photo break and departed two hours later brimming with pure {emotion_1}. That spontaneous roadside stop instantly became the highlight of our entire summer."
+  },
+  {
+    "id": "travel_019",
+    "title": "Hotel Keycard Versus the Elevator",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "food_1", "label": "Food", "hint": "e.g., garlic pizza, spicy noodles, tacos" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., twelve, eight, four" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., stubborn, blinking, mischievous" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., elbow, chin, pinky toe" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., tapped, waved, balanced" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., buzz-beep, boop, clank" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., politely, desperately, awkwardly" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., souvenir magnet, phone charger, soda bottle" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., magician, safecracker, wizard" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., boxes, keys, hallway lamps" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Open sesame!, Finally!, Green light!" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., triumph, exhaustion, giggles" }
+    ],
+    "template": "Returning to the hotel carrying three warm boxes of {food_1} should never feel like an obstacle course. Yet standing on floor {number_1}, I faced my fiercest opponent of the trip: one hopelessly {adj_1} plastic keycard scanner. Both hands stayed full, leaving only my trusty {body_part_1} free to operate the magic button.\n\nI leaned forward and {verb_past_1} the card against the shiny sensor pad. It answered with a tiny red flash and an unimpressed {sound_1}, refusing to grant passage upward. Shifting the drinks {adverb_1}, I suspected my pocketed {object_1} had somehow scrambled the strip.\n\nDown at the lobby desk, the night clerk smiled with the calm grace of a friendly {job_title_1} and tapped two keys. Returning upstairs, we balanced our wobbly {plural_noun_1} once more and held the freshly coded card dead still. The tiny arrow finally turned emerald green.\n\n\"{exclamation_1}\" we cheered as the elevator chimed and opened right before our eyes. Nothing tastes quite as delicious as warm takeout eaten in pajamas with hard-earned {emotion_1}."
+  },
+  {
+    "id": "travel_020",
+    "title": "Grand Canyon Rim Photo Coordination",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., six, eight, eleven" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., breathtaking, breezy, epic" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Eagle Point, Bright Angel Trail, North Rim" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., movie director, orchestra conductor, coach" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., mini tripod, selfie stick, thermos" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., hats, sunglasses, backpacks" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., leap, beam, salute" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., simultaneously, heroically, awkwardly" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., click, beep-beep-beep, whoosh" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., elbows, left feet, shoulders" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., squirrel, raven, mountain goat" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., trail mix, granola bar, apple slice" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., windbreaker, sun visor, scarf" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Freeze!, Say sandstone!, One more!" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., pride, hilarity, awe" }
+    ],
+    "template": "Capturing one great family snapshot with {number_1} relatives takes far more planning than packing the suitcase. Behind us stretched the dizzying, {adj_1} painted cliffs of {place_1}, glowing amber in the afternoon sun. My mom instantly transformed into a fierce {job_title_1}, arranging everyone by height along the flat stone guardrail.\n\nShe balanced her camera carefully atop one wobbly travel {object_1} and gave strict instructions to tuck away flying {plural_noun_1}. On the count of three, our mission was simple: smile wide and {verb_base_1} off the sandstone {adverb_1} for the ultimate floating-family card. The timer flashed a speedy warning {sound_1}, sending everyone shuffling into place.\n\nTake one caught Uncle Ray tying his shoe while Grandpa blinked both eyes shut. Take two featured three tangled {body_part_1} blocking the canyon wall completely. Right before take three, a bold {animal_1} trotted onto the fence post expecting a tiny bite of {food_1} and photobombed the lower corner.\n\nMy sister scrambled back just as the wind flipped her bright yellow {clothing_1} straight over her nose. \"{exclamation_1}\" my dad yelled, launching everyone into midair laughter at the exact split second the lens snapped shut.\n\nWhen we reviewed the picture on the tiny screen, nobody stood straight, everyone squinted slightly, and the canyon glowed like a postcard behind us. We set it as our family wallpaper immediately with bursting {emotion_1}."
+  },
+  {
+    "id": "travel_021",
+    "title": "The Great RV Backing-Up Parade",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., enormous, boxy, gleaming" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., thirty-two, twenty-eight, forty" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Cedar Shores, Breeze Bay, Pebble Cove" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., pine trees, fire pits, lanterns" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., air-traffic controller, ballet teacher, umpire" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., waving, pointing, squinting" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., confidently, wildly, backward" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., folding chair, glow stick, broom" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., beep-beep-beep, crunch, honk" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., beagle, seagull, chipmunk" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., left thumb, eyebrow, chin" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., crept, pivoted, eased" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., flannel shirt, rain boot, sun hat" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., grilled hot dogs, lemonade, s'mores" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Wheel left!, Hold it!, Touchdown!" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., relief, celebration, solidarity" }
+    ],
+    "template": "Renting our very first {adj_1}, {number_1}-foot camper sounded adventurous until we arrived at narrow Site 19 inside {place_1}. Tall leaning {plural_noun_1} hugged both edges of the gravel pad like goalposts daring us to miss. My dad gripped the wheel carefully while my mom stepped outside dressed like a determined {job_title_1}.\n\nWithin ninety seconds, four neighboring campers appeared across the grass, happily {verb_ing_1} with completely contradictory advice. Two pointed {adverb_1} toward the picnic table while another borrowed a bright neon {object_1} to illuminate the back bumper. The camper's reverse alarm sounded an endless {sound_1} that made every sleepy {animal_1} in the loop tilt its head.\n\nDad squinted straight into the side mirror, watching my mom signal right with one hand and jerk her {body_part_1} sharply left. Slowly, inch by dusty inch, the enormous house on wheels {verb_past_1} straight past the electrical hookup. Even the camp host rolled up wearing his trademark {clothing_1} to offer quiet moral support.\n\nAround sunset, the neighbors set down their plates of warm {food_1} simply to see the finale. \"{exclamation_1}\" the entire row cheered as the rear tires settled perfectly dead-center between the white painted timbers.\n\nDad popped open the side door, bowed twice from the metal steps, and invited everybody over for camp-stove cocoa. We didn't break a single twig—and we ended the evening basking in warm campground {emotion_1}."
+  },
+  {
+    "id": "travel_022",
+    "title": "Lost Luggage at Carousel Three",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., three, seven, twelve" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., neon, battered, unmistakable" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., polka-dot ribbon, plush lobster, duct-tape X" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., backpacks, hatboxes, golf bags" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., parading, bumping, spinning" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Honolulu, Orlando, Seattle" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., rumble, klaxon, clunk" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., dread, patience, bewilderment" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., baggage detective, airline legend, librarian" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., briskly, calmly, sympathetically" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., swim trunks, tuxedo jacket, polka socks" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., flamingo, gecko, toucan" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., hopped, wandered, detoured" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., pineapple cake, mango jerky, macadamia nuts" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., nose, toes, shoulder" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Found it!, Welcome back!, Unbelievable!" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Indiana Jones, Paddington, Carmen Sandiego" }
+    ],
+    "template": "We stood patiently around Baggage Carousel {number_1}, watching rubber flaps spit out everyone else's vacation gear. My bright suitcase was completely {adj_1}, featuring one cheerful {object_1} tied firmly to the top handle so nobody could possibly miss it. Still, thirty identical black suitcases and assorted {plural_noun_1} kept {verb_ing_1} past my knees without mine in sight.\n\nSoon the crowd thinned across the carpeted terminal in {place_1}, leaving only my family and one lonely umbrella rolling in endless loops. The metal belt finally halted with a weary {sound_1}, greeting us with cold silence and mild {emotion_1}. We marched straight to the tiny glass office hoping to meet an experienced {job_title_1}.\n\nTyping {adverb_1} across her glowing keyboard, the agent blinked twice and began to giggle softly. Inside my missing bag sat six rolled shirts, lucky {clothing_1} gear, and one inflatable pool {animal_1}—all of which had accidentally {verb_past_1} onto a sunnier connecting flight by mistake. It apparently toured the coastal tarmac, received two extra barcode stickers, and returned two hours later on a VIP shuttle.\n\nTo make up for the detour, the desk handed us complimentary vouchers for fresh {food_1} while we waited by the window. When my rolling hero finally emerged through the swinging curtains, I hugged its dusty handle right up to my {body_part_1}. \"{exclamation_1}\" my sister laughed, snapping a quick photo of its impressive collection of travel stickers.\n\nHonestly, our suitcase had logged more miles and glamour than {celeb_1} in a weekend. We zipped straight to the hotel with clean socks, a great story, and zero complaints."
+  },
+  {
+    "id": "travel_023",
+    "title": "The Historic Steam Train Picnic Express",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., scenic, breezy, nostalgic" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Silver Peak, Pine Gorge, Maple Ridge" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., choo-choo, hiss-clang, toot-toot" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., benches, pine needles, cameras" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., sunhat, scarf, engineer cap" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., turkey sandwiches, blueberry muffins, deviled eggs" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., apple cider, ginger ale, lemonade" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., accordion soloist, conductor, folk singer" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., waltzed, bounced, marched" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., plaid napkin, paper plate, tambourine" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., cheerfully, sideways, briskly" },
+      { "key": "number_1", "label": "Number", "hint": "e.g., seven, twelve, forty" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., elk, eagle, marmot" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., cheek, elbow, fingers" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., flapping, chasing, waving" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., All aboard!, Hold your buns!, Bravo!" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Sherlock Holmes, Robin Hood, Buzz Lightyear" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., delight, magic, cheer" }
+    ],
+    "template": "The pamphlet promised a gentle, {adj_1} voyage across the wooden trestle bridges overlooking {place_1}. We climbed into the open-air picnic car just as the shiny brass whistle gave a thunderous {sound_1}. Fresh mountain air rushed past the varnished {plural_noun_1}, immediately warning everyone to secure every loose {clothing_1}.\n\nFive miles into the canyon, our family unfolded a checkered tablecloth heaped with homemade {food_1} and tall insulated cups of cold {liquid_1}. At that exact second, the train's resident {job_title_1} stepped onto the timber aisle carrying a vintage instrument. He {verb_past_1} down the moving floor playing cheerful mountain polkas while every traveler clapped along.\n\nRight before the dark tunnel, a playful gust lifted my favorite {object_1} right off the wooden bench. It tumbled {adverb_1} past {number_1} surprised spectators before landing safely on a friendly conductor's clipboard. Outside the window, a curious {animal_1} trotted casually along the creek bank as if racing our brass wheels.\n\nA misty drop of tunnel steam tickled my {body_part_1} as half the car stood up, wildly {verb_ing_1} at tiny wooden cabins perched along the cliffs. \"{exclamation_1}\" shouted our delighted uncle, raising one half-eaten sandwich toward the sky like {celeb_1} addressing a loyal crew.\n\nWhen we chugged back into the red-brick station two hours later, our cheeks glowed pink from the breeze and laughter. Crumbs clung to our sleeves, tunes echoed in our heads, and everyone stepped down onto the platform glowing with timeless {emotion_1}.\n\nWe still keep our punched cardboard tickets tucked neatly on the bookshelf. Whenever winter rain taps the window, we pull them out and smile about the wildest picnic ever served on iron rails."
+  },
+  {
+    "id": "travel_024",
+    "title": "Cross-Country Rest Stop Olympics",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., four hundred, ninety, six" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., legendary, competitive, goofy" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Milepost 112, Prairie Oasis, Sunset Turnout" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., license plates, calves, thermos lids" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., stretch, sprint, hop" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., vigorously, dramatically, briskly" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., hamstrings, neck, shoulders" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., stale crackers, cheese puffs, peanut butter cup" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., lukewarm tea, orange soda, mystery coffee" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., vending-machine coil, rubber spatula, frisbee" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., clunk-whir, ding, boing" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., commentator, gymnast, judge" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., tube socks, track jacket, visor" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., cheered, applauded, groaned" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., golden retriever, prairie dog, hawk" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Rocky Balboa, Sonic, Captain Marvel" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Go for gold!, New record!, Snack secured!" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., high-fiving, jogging, laughing" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., glory, energy, silliness" }
+    ],
+    "template": "Driving {number_1} miles across the open highway requires bold snacks and occasional theatrical stretching. So our family invented the {adj_1} Rest Stop Olympics right beside the shaded picnic area at {place_1}. Events ranged from competitive license-plate bingo to synchronized leg shakes next to the water fountain.\n\nRound one kicked off the moment both sliding doors snapped open over gravel and shiny {plural_noun_1}. Every teammate had thirty seconds to exit the minivan, touch the grass, and {verb_base_1} around a concrete planter {adverb_1}. My dad dramatized every twist of his stiff {body_part_1} as though warming up for the stadium finals.\n\nRound two moved inside beside the humming snack wall stocked with nostalgic {food_1} and bright rows of bottled {liquid_1}. The suspense peaked when one stubborn bag hung halfway down a twisted metal {object_1}. With one crisp knuckle-tap, it plummeted free with a triumphant {sound_1}, earning my cousin a perfect ten from our family {job_title_1}.\n\nNext came the parking-lot brisk walk, judged purely on heroic posture and coordinated {clothing_1} confidence. Three passing truckers politely {verb_past_1} from their tall cabs while one confused {animal_1} trotted beside us near the trash cans. My sister struck the victory pose of {celeb_1} right in front of the glowing state map.\n\n\"{exclamation_1}\" we roared together before piling back inside ahead of a passing cloud. Our team spent the next exit ramp {verb_ing_1} over plastic water bottles and recalculating the imaginary medal count.\n\nBy sundown, our backs felt looser, our spirits burned brighter, and every highway exit felt like a tiny festival of pure {emotion_1}. Nobody trains harder than a family trying to stay awake past Nebraska."
+  },
+  {
+    "id": "travel_025",
+    "title": "Operation Final Vacation Checkout",
+    "category": "Road Trips & Vacations",
+    "blanks": [
+      { "key": "number_1", "label": "Number", "hint": "e.g., eleven, ten, nine" },
+      { "key": "adj_1", "label": "Adjective", "hint": "e.g., frantic, heroic, sandy" },
+      { "key": "place_1", "label": "Place", "hint": "e.g., Driftwood Condo, Coral Inn, Pine Lodge" },
+      { "key": "plural_noun_1", "label": "Plural Noun", "hint": "e.g., flip-flops, chargers, socks" },
+      { "key": "clothing_1", "label": "Clothing Item", "hint": "e.g., wet swimsuit, beach hoodie, floppy hat" },
+      { "key": "object_1", "label": "Object", "hint": "e.g., phone charger, stray earring, seashell jar" },
+      { "key": "verb_ing_1", "label": "Verb (-ing)", "hint": "e.g., diving, peeking, crawling" },
+      { "key": "body_part_1", "label": "Body Part", "hint": "e.g., knees, forehead, wrist" },
+      { "key": "food_1", "label": "Food", "hint": "e.g., half-eaten bagels, gummy bears, trail mix" },
+      { "key": "liquid_1", "label": "Liquid", "hint": "e.g., melted ice water, sunscreen lotion, juice" },
+      { "key": "sound_1", "label": "Sound Effect", "hint": "e.g., rip-zip, clatter, ding-dong" },
+      { "key": "adverb_1", "label": "Adverb", "hint": "e.g., wildly, miraculously, carefully" },
+      { "key": "job_title_1", "label": "Job Title", "hint": "e.g., archaeologist, astronaut, detective" },
+      { "key": "animal_1", "label": "Animal", "hint": "e.g., hermit crab, seagull, gecko" },
+      { "key": "verb_past_1", "label": "Verb (Past Tense)", "hint": "e.g., stuffed, wedged, launched" },
+      { "key": "celeb_1", "label": "Celebrity or Fictional Character", "hint": "e.g., Spider-Man, Mary Poppins, Indiana Jones" },
+      { "key": "verb_base_1", "label": "Verb (Base Form)", "hint": "e.g., sit, jump, wrestle" },
+      { "key": "exclamation_1", "label": "Exclamation", "hint": "e.g., Clear the room!, Beat the clock!, Wheels up!" },
+      { "key": "emotion_1", "label": "Emotion", "hint": "e.g., victory, bittersweet joy, exhaustion" },
+      { "key": "adj_2", "label": "Adjective", "hint": "e.g., unforgettable, sandy, sunlit" }
+    ],
+    "template": "Every peaceful trip ends the exact same way: one wildly {adj_1} sprint before the strict {number_1} AM checkout bell. Inside {place_1}, our spotless suitcases somehow exploded back across the carpet in a tangle of stray {plural_noun_1}. One still-damp {clothing_1} draped dramatically over the ceiling lamp while the clock ticked louder every second.\n\nWe launched an official sweep for one missing {object_1}, sending my little brother {verb_ing_1} underneath every bed frame on his bruised {body_part_1}. Meanwhile, Mom raided the fridge to pack surviving {food_1} beside one leaking cooler bottle of icy {liquid_1}. A souvenir bag gave up completely with a sudden {sound_1}, scattering smooth pebbles and magnets {adverb_1} toward the kitchenette.\n\nDad stood by the patio slider sweeping sand like a dedicated {job_title_1} unearthing ancient beach history. Beneath the couch cushion, we rescued two sunglasses, a postcard stamp, and one tiny painted wooden {animal_1} gift we forgot we bought. Working side by side, we {verb_past_1} every remaining shirt inside a single duffel until it closed like magic worthy of {celeb_1}.\n\nBoth kids had to {verb_base_1} directly on the hard-shell lid while I shoved the final zipper across the corner. We lined up four bags, tossed the spare keys onto the counter, and performed one last solemn bathroom check. \"{exclamation_1}\" Dad yelled as the front lock clicked shut with four glorious minutes left to spare.\n\nDown in the lobby, we returned the keycards glowing with breathless {emotion_1} and a faint dusting of shoreline sand across our sneakers. As we merged onto the highway back toward home, nobody felt quite ready to stop looking at the rearview mirror.\n\nWe already started debating next year's route before passing the first exit sign. Because even after the wild chaos of checkout morning, nothing beats carrying home memories this bright and {adj_2}."
+  }
+]
