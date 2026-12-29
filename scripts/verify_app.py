@@ -204,15 +204,33 @@ def main() -> int:
     voice_box.set_value("🍀 Irish Folktale Voice (IE)").run()
     assert_no_errors(at, "select Irish Folktale Voice")
 
+    pitch_box = at.selectbox(key="tts_pitch_label")
+    assert list(pitch_box.options) == [
+        "🎬 Deep Movie Trailer (-15Hz)",
+        "🧛 Spooky Villain (-10Hz)",
+        "🎙️ Normal (0Hz)",
+        "🎈 Playful High (+12Hz)",
+        "🐿️ Silly Chipmunk (+25Hz)",
+    ], f"Unexpected pitch options: {list(pitch_box.options)}"
+    pitch_box.set_value("🐿️ Silly Chipmunk (+25Hz)").run()
+    assert_no_errors(at, "select Silly Chipmunk pitch")
+
+    speed_slider = at.select_slider(key="tts_speed_label")
+    assert list(speed_slider.options) == [
+        "0.5x", "0.75x", "1.0x", "1.25x", "1.5x", "1.75x", "2.0x"
+    ], f"Unexpected speed options: {list(speed_slider.options)}"
+    speed_slider.set_value("2.0x").run()
+    assert_no_errors(at, "select 2.0x speed")
+
     find_button(at.button, "🔊 Read Story Out Loud").click().run()
-    assert_no_errors(at, "edge-tts Read Story Out Loud (IE)")
+    assert_no_errors(at, "edge-tts Read Story Out Loud (IE, +25Hz, 2.0x)")
     audio_bytes = at.session_state["audio_bytes"]
     assert isinstance(audio_bytes, (bytes, bytearray)) and len(audio_bytes) > 1000
     is_mp3 = audio_bytes.startswith(b"ID3") or (
         audio_bytes[0] == 0xFF and (audio_bytes[1] & 0xE0) == 0xE0
     )
     assert is_mp3, f"Audio bytes do not have a valid MP3 header: {audio_bytes[:8]!r}"
-    print(f"[PASS] 8. All 10 edge-tts voices present; live IE voice synthesized valid MP3 ({len(audio_bytes):,} bytes).")
+    print(f"[PASS] 8. All 10 voices, 5 pitch styles, & 0.5x-2.0x speeds present; live IE +25Hz 2.0x synthesized valid MP3 ({len(audio_bytes):,} bytes).")
 
     # 9. Verify Pass-and-Play Party Mode on a Quick Round story
     at.sidebar.selectbox(key="filter_length").set_value("⚡ Quick Round (6–9 words)").run()

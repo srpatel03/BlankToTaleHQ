@@ -44,7 +44,8 @@
     - Australia: `Australian Explorer`, `Aussie Adventure Host`
     - Ireland: `Irish Folktale Voice`
     - India: `Expressive Indian Narrator`
-  - **4 Playback Speeds:** `0.85x`, `1.0x`, `1.15x`, `1.3x`
+  - **5 Voice Pitch / Style Presets:** Deep Movie Trailer (`-15Hz`), Spooky Villain (`-10Hz`), Normal (`0Hz`), Playful High (`+12Hz`), Silly Chipmunk (`+25Hz`)
+  - **7 Playback Speeds:** `0.5x`, `0.75x`, `1.0x`, `1.25x`, `1.5x`, `1.75x`, `2.0x`
   - Plays directly inside the app via `st.audio` (stored in `st.session_state`)
 - **Exports & Replay:**
   - `⬇️ Download Audio (.mp3)` (`blanktotalehq_<story_id>.mp3`)

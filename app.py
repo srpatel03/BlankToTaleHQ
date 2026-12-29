@@ -70,10 +70,21 @@ VOICE_MAP: dict[str, str] = {
 }
 
 SPEED_MAP: dict[str, str] = {
-    "0.85x": "-15%",
+    "0.5x": "-50%",
+    "0.75x": "-25%",
     "1.0x": "+0%",
-    "1.15x": "+15%",
-    "1.3x": "+30%",
+    "1.25x": "+25%",
+    "1.5x": "+50%",
+    "1.75x": "+75%",
+    "2.0x": "+100%",
+}
+
+PITCH_MAP: dict[str, str] = {
+    "🎬 Deep Movie Trailer (-15Hz)": "-15Hz",
+    "🧛 Spooky Villain (-10Hz)": "-10Hz",
+    "🎙️ Normal (0Hz)": "+0Hz",
+    "🎈 Playful High (+12Hz)": "+12Hz",
+    "🐿️ Silly Chipmunk (+25Hz)": "+25Hz",
 }
 
 # Ordered from most specific (multi-word/distinct) to most general.
@@ -462,8 +473,10 @@ def render_story_html(title: str, template: str, answers: dict[str, str]) -> str
     )
 
 
-async def _synthesize_edge_tts(text: str, voice: str, rate: str) -> bytes:
-    communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate)
+async def _synthesize_edge_tts(
+    text: str, voice: str, rate: str, pitch: str = "+0Hz"
+) -> bytes:
+    communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate, pitch=pitch)
     audio_chunks: list[bytes] = []
     async for chunk in communicate.stream():
         if chunk.get("type") == "audio":
@@ -471,7 +484,7 @@ async def _synthesize_edge_tts(text: str, voice: str, rate: str) -> bytes:
     return b"".join(audio_chunks)
 
 
-def synthesize_speech(text: str, voice: str, rate: str) -> bytes:
+def synthesize_speech(text: str, voice: str, rate: str, pitch: str = "+0Hz") -> bytes:
     """Thread-safe synchronous wrapper for edge-tts MP3 synthesis."""
     try:
         asyncio.get_running_loop()
@@ -482,10 +495,10 @@ def synthesize_speech(text: str, voice: str, rate: str) -> bytes:
     if loop_running:
         with concurrent.futures.ThreadPoolExecutor(max_workers=1) as executor:
             audio_bytes = executor.submit(
-                lambda: asyncio.run(_synthesize_edge_tts(text, voice, rate))
+                lambda: asyncio.run(_synthesize_edge_tts(text, voice, rate, pitch))
             ).result()
     else:
-        audio_bytes = asyncio.run(_synthesize_edge_tts(text, voice, rate))
+        audio_bytes = asyncio.run(_synthesize_edge_tts(text, voice, rate, pitch))
 
     if not audio_bytes:
         raise RuntimeError("No audio data was returned by edge-tts. Please try again.")
@@ -1088,7 +1101,7 @@ def main() -> None:
             '<div class="narrator-header">🎧 Read Out Loud (Keyless Neural Voices)</div>',
             unsafe_allow_html=True,
         )
-        narr_col1, narr_col2, narr_col3 = st.columns([2.2, 1.8, 2.0])
+        narr_col1, narr_col2, narr_col3, narr_col4 = st.columns([2.1, 1.7, 1.6, 1.6])
         with narr_col1:
             voice_label = st.selectbox(
                 "Narrator Voice",
@@ -1097,13 +1110,20 @@ def main() -> None:
                 key="tts_voice_label",
             )
         with narr_col2:
+            pitch_label = st.selectbox(
+                "Voice Pitch / Style",
+                options=list(PITCH_MAP.keys()),
+                index=2,
+                key="tts_pitch_label",
+            )
+        with narr_col3:
             speed_label = st.select_slider(
                 "Playback Speed",
                 options=list(SPEED_MAP.keys()),
                 value="1.0x",
                 key="tts_speed_label",
             )
-        with narr_col3:
+        with narr_col4:
             st.write("")
             st.write("")
             read_clicked = st.button(
@@ -1113,17 +1133,21 @@ def main() -> None:
             )
 
         current_voice_id = VOICE_MAP[voice_label]
+        current_pitch = PITCH_MAP[pitch_label]
         current_rate = SPEED_MAP[speed_label]
-        current_signature = (story_id, current_voice_id, current_rate, plain_story)
+        current_signature = (story_id, current_voice_id, current_pitch, current_rate, plain_story)
 
         if read_clicked:
             narration_text = f"{story['title']}.\n\n{plain_story}"
             try:
-                with st.spinner(f"Generating neural narration ({voice_label}, {speed_label})..."):
+                with st.spinner(
+                    f"Generating neural narration ({voice_label}, {pitch_label}, {speed_label})..."
+                ):
                     mp3_bytes = synthesize_speech(
                         text=narration_text,
                         voice=current_voice_id,
                         rate=current_rate,
+                        pitch=current_pitch,
                     )
                 st.session_state["audio_bytes"] = mp3_bytes
                 st.session_state["audio_story_id"] = story_id
@@ -1149,7 +1173,7 @@ def main() -> None:
             st.session_state["audio_autoplay"] = False
             if st.session_state.get("audio_signature") != current_signature:
                 st.caption(
-                    "ℹ️ Voice or speed changed — click **🔊 Read Story Out Loud** to regenerate audio."
+                    "ℹ️ Voice, pitch, or speed changed — click **🔊 Read Story Out Loud** to regenerate audio."
                 )
 
         # Downloads & Play Another Story
