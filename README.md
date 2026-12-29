@@ -162,4 +162,5 @@ BlankToTaleHQ/
 
 ## 👤 Author
 
-**Built by Sunny Patel, Senior Data Analyst**
+**Sunny Patel**, Senior Data Analyst  
+*Designed, directed, and tested by Sunny Patel with AI-assisted development and story generation.*
