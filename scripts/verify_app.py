@@ -301,6 +301,11 @@ def main() -> int:
         f"Expected Gemini client api_version='v1beta', got {dummy_client._api_client._http_options.api_version!r}"
     )
 
+    assert btt_app._build_gemini_safety_settings(btt_app.SAFETY_STANDARD) is None
+    relaxed_settings = btt_app._build_gemini_safety_settings(btt_app.SAFETY_RELAXED)
+    assert relaxed_settings is not None and len(relaxed_settings) == 4
+    assert all(s.threshold.name == "BLOCK_NONE" for s in relaxed_settings)
+
     # Unit-test parse_gemini_model_list semantic version sorting, prefix stripping, and action filtering
     mock_models = [
         SimpleNamespace(name="models/text-embedding-004", display_name="Embedding 004", description="embed", supported_actions=["embedContent"]),
@@ -383,10 +388,15 @@ def main() -> int:
         assert_no_errors(vip_at, "vip correct unlock")
         assert vip_at.session_state["vip_unlocked"] is True
 
-        # Confirm VIP Gemini Options tab controls render
+        # Confirm VIP Gemini Options tab controls render including Standard/Relaxed safety filter
         assert vip_at.checkbox(key="vip_tts_only") is not None
         assert vip_at.selectbox(key="vip_model_select") is not None
         assert vip_at.text_input(key="vip_custom_model") is not None
+        safety_box = vip_at.selectbox(key="vip_safety_mode")
+        assert list(safety_box.options) == [btt_app.SAFETY_STANDARD, btt_app.SAFETY_RELAXED]
+        safety_box.set_value(btt_app.SAFETY_RELAXED).run()
+        assert_no_errors(vip_at, "vip switch safety to relaxed")
+        assert vip_at.session_state["vip_safety_mode"] == btt_app.SAFETY_RELAXED
         assert any(b.label == "🔄 Refresh Models from Gemini API" for b in vip_at.button)
         assert any(b.label == "🔊 Test Selected Model" for b in vip_at.button)
 
@@ -411,10 +421,11 @@ def main() -> int:
         assert vip_at.text_input(key="gemini_custom_style") is not None
         assert "gemini-4.0-flash-tts" in "\n".join(c.value for c in vip_at.caption)
 
-        # Lock VIP cleanly and confirm VIP options disappear
+        # Lock VIP cleanly and confirm VIP options disappear & safety resets to Standard
         find_button(vip_at.sidebar.button, "🔒 Lock VIP").click().run()
         assert_no_errors(vip_at, "vip lock")
         assert vip_at.session_state["vip_unlocked"] is False
+        assert vip_at.session_state["vip_safety_mode"] == btt_app.SAFETY_STANDARD
         assert vip_at.session_state["tts_engine"] == "🆓 Free Neural Voices (edge-tts)"
         assert not any(sb.key == "vip_model_select" for sb in vip_at.selectbox)
     finally:

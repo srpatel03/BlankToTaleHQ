@@ -115,6 +115,9 @@ MAX_VIP_PASSWORD_ATTEMPTS = 5
 DEFAULT_VIP_MAX_READS = 15
 ENGINE_FREE = "🆓 Free Neural Voices (edge-tts)"
 ENGINE_VIP = "✨ VIP Gemini AI Voices"
+SAFETY_STANDARD = "🛡️ Standard (Family-Friendly)"
+SAFETY_RELAXED = "🎉 Relaxed (Adult Party Night)"
+GEMINI_SAFETY_OPTIONS = [SAFETY_STANDARD, SAFETY_RELAXED]
 
 GEMINI_VOICE_MAP: dict[str, str] = {
     "🎭 Puck — Playful & Energetic": "Puck",
@@ -672,6 +675,34 @@ def _extract_audio_bytes(response: Any) -> bytes | None:
     return None
 
 
+def _build_gemini_safety_settings(safety_mode: str) -> list[Any] | None:
+    """Return Gemini SafetySetting list for Relaxed mode, or None for Google's default Standard mode."""
+    if safety_mode != SAFETY_RELAXED or not GENAI_AVAILABLE or genai_types is None:
+        return None
+    categories = (
+        genai_types.HarmCategory.HARM_CATEGORY_HARASSMENT,
+        genai_types.HarmCategory.HARM_CATEGORY_HATE_SPEECH,
+        genai_types.HarmCategory.HARM_CATEGORY_SEXUALLY_EXPLICIT,
+        genai_types.HarmCategory.HARM_CATEGORY_DANGEROUS_CONTENT,
+    )
+    return [
+        genai_types.SafetySetting(
+            category=cat,
+            threshold=genai_types.HarmBlockThreshold.BLOCK_NONE,
+        )
+        for cat in categories
+    ]
+
+
+def _extract_finish_reason(response: Any) -> str:
+    candidates = getattr(response, "candidates", None) or []
+    for candidate in candidates:
+        reason = getattr(candidate, "finish_reason", None)
+        if reason is not None:
+            return str(reason)
+    return ""
+
+
 def synthesize_gemini_tts(
     text: str,
     voice_name: str,
@@ -679,6 +710,7 @@ def synthesize_gemini_tts(
     api_key: str,
     model: str = DEFAULT_GEMINI_TTS_MODEL,
     fallback_models: list[str] | None = None,
+    safety_mode: str = SAFETY_STANDARD,
 ) -> tuple[bytes, str]:
     """Generate expressive WAV narration via Gemini TTS with automatic model failover.
 
@@ -694,16 +726,20 @@ def synthesize_gemini_tts(
             candidates.append(cid)
 
     client = _create_gemini_client(api_key, api_version="v1beta")
-    config = genai_types.GenerateContentConfig(
-        response_modalities=["AUDIO"],
-        speech_config=genai_types.SpeechConfig(
+    config_kwargs: dict[str, Any] = {
+        "response_modalities": ["AUDIO"],
+        "speech_config": genai_types.SpeechConfig(
             voice_config=genai_types.VoiceConfig(
                 prebuilt_voice_config=genai_types.PrebuiltVoiceConfig(
                     voice_name=voice_name
                 )
             )
         ),
-    )
+    }
+    safety_settings = _build_gemini_safety_settings(safety_mode)
+    if safety_settings is not None:
+        config_kwargs["safety_settings"] = safety_settings
+    config = genai_types.GenerateContentConfig(**config_kwargs)
     prompt_fallback = f"{style_prompt}\n\n{text}" if style_prompt else text
     structured_contents: Any = (
         [
@@ -747,6 +783,13 @@ def synthesize_gemini_tts(
             audio_data = _extract_audio_bytes(response)
             if audio_data:
                 return ensure_wav_bytes(audio_data), candidate_model
+            finish_reason = _extract_finish_reason(response)
+            if "SAFETY" in finish_reason.upper():
+                raise RuntimeError(
+                    "Google's Gemini safety filter blocked this text. Try switching "
+                    "Gemini Safety Filter to **Relaxed (Adult Party Night)** in "
+                    "VIP Gemini Options, or use **Free Neural Voices (edge-tts)**."
+                )
             last_error = f"Model `{candidate_model}` returned no audio data."
         except Exception as exc:
             err_text = str(exc)
@@ -889,6 +932,7 @@ def reset_vip_session() -> None:
     st.session_state["vip_models_error"] = None
     st.session_state["vip_test_audio"] = None
     st.session_state["vip_test_model"] = None
+    st.session_state["vip_safety_mode"] = SAFETY_STANDARD
     clear_audio_state()
 
 
@@ -989,6 +1033,27 @@ def render_vip_options_tab(vip_cfg: dict[str, Any]) -> None:
     if updated_active_model != active_model:
         st.info(f"Using custom override model: **`{updated_active_model}`**")
 
+    st.selectbox(
+        "Gemini Safety Filter",
+        options=GEMINI_SAFETY_OPTIONS,
+        key="vip_safety_mode",
+        help=(
+            "Standard uses Google's default family-friendly filters. "
+            "Relaxed lowers configurable filters (BLOCK_NONE) for casual adult party humor; "
+            "Google's core non-configurable policies still apply."
+        ),
+    )
+    current_safety_mode = st.session_state.get("vip_safety_mode", SAFETY_STANDARD)
+    if current_safety_mode == SAFETY_RELAXED:
+        st.caption(
+            "🎉 **Relaxed** lowers configurable Gemini filters for casual profanity/edgy comedy. "
+            "Google's core safety policies remain enforced server-side — use **edge-tts** for fully unfiltered reads."
+        )
+    else:
+        st.caption(
+            "🛡️ **Standard** uses Google's default family-friendly filters (recommended for kids & mixed groups)."
+        )
+
     st.markdown("#### 🧪 Quick Model Check")
     if st.button(
         "🔊 Test Selected Model",
@@ -1005,6 +1070,7 @@ def render_vip_options_tab(vip_cfg: dict[str, Any]) -> None:
                     api_key=vip_cfg["api_key"],
                     model=updated_active_model,
                     fallback_models=tts_fallbacks,
+                    safety_mode=current_safety_mode,
                 )
             st.session_state["vip_test_audio"] = sample_wav
             st.session_state["vip_test_model"] = used_model
@@ -1071,6 +1137,7 @@ def init_state() -> None:
         "vip_models_error": None,
         "vip_test_audio": None,
         "vip_test_model": None,
+        "vip_safety_mode": SAFETY_STANDARD,
     }
     for key, val in defaults.items():
         if key not in st.session_state:
@@ -1762,9 +1829,11 @@ def main() -> None:
                 ).strip()
                 effective_style = custom_style if custom_style else GEMINI_STYLE_MAP[gem_style_label]
                 gem_voice_id = GEMINI_VOICE_MAP[gem_voice_label]
+                active_safety_mode = st.session_state.get("vip_safety_mode", SAFETY_STANDARD)
                 current_signature = (
                     "gemini",
                     active_gemini_model,
+                    active_safety_mode,
                     story_id,
                     gem_voice_id,
                     effective_style,
@@ -1777,8 +1846,10 @@ def main() -> None:
                         "or refresh to keep playing!"
                     )
                 else:
+                    safety_short = "Relaxed" if active_safety_mode == SAFETY_RELAXED else "Standard"
                     st.caption(
                         f"✨ VIP Gemini AI unlocked &bull; Model: `{active_gemini_model}` &bull; "
+                        f"Safety: **{safety_short}** &bull; "
                         f"**{remaining_reads} / {vip_cfg['max_reads']}** reads left this session"
                     )
 
@@ -1800,6 +1871,7 @@ def main() -> None:
                                 api_key=vip_cfg["api_key"],
                                 model=active_gemini_model,
                                 fallback_models=tts_fallbacks,
+                                safety_mode=active_safety_mode,
                             )
                         if used_model != active_gemini_model:
                             st.session_state["vip_selected_model"] = used_model
@@ -1813,6 +1885,7 @@ def main() -> None:
                         st.session_state["audio_signature"] = (
                             "gemini",
                             used_model,
+                            active_safety_mode,
                             story_id,
                             gem_voice_id,
                             effective_style,
