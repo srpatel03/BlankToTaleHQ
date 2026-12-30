@@ -12,6 +12,7 @@ import io
 import json
 import os
 import random
+import re
 import string
 import wave
 from pathlib import Path
@@ -103,6 +104,13 @@ PITCH_MAP: dict[str, str] = {
 }
 
 DEFAULT_GEMINI_TTS_MODEL = "gemini-3.8-flash-tts"
+KNOWN_GEMINI_TTS_FALLBACKS: tuple[str, ...] = (
+    "gemini-3.8-flash-tts",
+    "gemini-3.8-flash-lite-tts",
+    "gemini-3.1-flash-tts-preview",
+    "gemini-2.5-flash-preview-tts",
+    "gemini-2.5-pro-preview-tts",
+)
 MAX_VIP_PASSWORD_ATTEMPTS = 5
 DEFAULT_VIP_MAX_READS = 15
 ENGINE_FREE = "🆓 Free Neural Voices (edge-tts)"
@@ -568,9 +576,8 @@ def get_vip_config() -> dict[str, Any]:
     if isinstance(single_pw, str) and single_pw.strip():
         passwords.append(single_pw.strip())
 
-    model = str(_read_secret_value("GEMINI_TTS_MODEL", DEFAULT_GEMINI_TTS_MODEL) or "").strip()
-    if not model:
-        model = DEFAULT_GEMINI_TTS_MODEL
+    explicit_model = str(_read_secret_value("GEMINI_TTS_MODEL", "") or "").strip()
+    model = explicit_model if explicit_model else DEFAULT_GEMINI_TTS_MODEL
 
     raw_max_reads = _read_secret_value("VIP_MAX_READS_PER_SESSION", DEFAULT_VIP_MAX_READS)
     try:
@@ -583,6 +590,7 @@ def get_vip_config() -> dict[str, Any]:
         "api_key": api_key,
         "passwords": passwords,
         "model": model,
+        "explicit_model": explicit_model,
         "max_reads": max_reads,
     }
 
@@ -611,61 +619,48 @@ def ensure_wav_bytes(audio_bytes: bytes, sample_rate: int = 24000) -> bytes:
     return buffer.getvalue()
 
 
-def synthesize_gemini_tts(
-    text: str,
-    voice_name: str,
-    style_prompt: str,
-    api_key: str,
-    model: str = DEFAULT_GEMINI_TTS_MODEL,
-) -> bytes:
-    """Generate expressive WAV narration via Gemini TTS (API key stays strictly server-side)."""
-    if not GENAI_AVAILABLE or genai is None or genai_types is None:
-        raise RuntimeError("The `google-genai` package is not installed in this environment.")
+def _create_gemini_client(api_key: str, api_version: str = "v1beta") -> Any:
+    """Create a Gemini client (defaults to v1beta, required for speechConfig/speechMetadata & TTS models)."""
+    return genai.Client(
+        api_key=api_key,
+        http_options=genai_types.HttpOptions(api_version=api_version),
+    )
 
-    try:
-        client = genai.Client(api_key=api_key)
-        config = genai_types.GenerateContentConfig(
-            response_modalities=["AUDIO"],
-            speech_config=genai_types.SpeechConfig(
-                voice_config=genai_types.VoiceConfig(
-                    prebuilt_voice_config=genai_types.PrebuiltVoiceConfig(
-                        voice_name=voice_name
-                    )
-                )
-            ),
-        )
-        if style_prompt and hasattr(genai_types, "SpeechMetadata"):
-            contents: Any = [
-                genai_types.Content(
-                    role="user",
-                    parts=[
-                        genai_types.Part(
-                            text=text,
-                            speech_metadata=genai_types.SpeechMetadata(style=style_prompt),
-                        )
-                    ],
-                )
-            ]
-        elif style_prompt:
-            contents = (
-                f"Style direction: {style_prompt}\n\n"
-                f"Read the following story aloud verbatim:\n\n{text}"
-            )
-        else:
-            contents = text
 
-        response = client.models.generate_content(
-            model=model,
-            contents=contents,
-            config=config,
-        )
-    except Exception as exc:
-        err_text = str(exc)
-        if api_key:
-            err_text = err_text.replace(api_key, "[REDACTED]")
-        raise RuntimeError(f"Gemini TTS request failed: {err_text[:240]}") from None
+def _is_fatal_gemini_error(err_lower: str) -> bool:
+    """Return True for errors where trying another model won't help (bad key, quota, network)."""
+    fatal_markers = (
+        "api_key_invalid",
+        "api key not valid",
+        "unauthenticated",
+        "401",
+        "429",
+        "resource_exhausted",
+        "quota",
+        "billing",
+    )
+    return any(marker in err_lower for marker in fatal_markers)
 
-    audio_data: bytes | None = None
+
+def _is_retryable_model_error(err_lower: str) -> bool:
+    """Return True when a Gemini model is retired, unavailable, or unsupported for this key."""
+    markers = (
+        "404",
+        "not_found",
+        "not found",
+        "deprecated",
+        "retired",
+        "no longer available",
+        "not supported",
+        "permission_denied",
+        "403",
+        "invalid argument",
+        "invalid_argument",
+    )
+    return any(marker in err_lower for marker in markers)
+
+
+def _extract_audio_bytes(response: Any) -> bytes | None:
     candidates = getattr(response, "candidates", None) or []
     for candidate in candidates:
         content = getattr(candidate, "content", None)
@@ -673,15 +668,117 @@ def synthesize_gemini_tts(
             inline = getattr(part, "inline_data", None)
             data = getattr(inline, "data", None) if inline is not None else None
             if data:
-                audio_data = bytes(data)
-                break
-        if audio_data:
-            break
+                return bytes(data)
+    return None
 
-    if not audio_data:
-        raise RuntimeError("Gemini TTS did not return audio data. Please try again.")
 
-    return ensure_wav_bytes(audio_data)
+def synthesize_gemini_tts(
+    text: str,
+    voice_name: str,
+    style_prompt: str,
+    api_key: str,
+    model: str = DEFAULT_GEMINI_TTS_MODEL,
+    fallback_models: list[str] | None = None,
+) -> tuple[bytes, str]:
+    """Generate expressive WAV narration via Gemini TTS with automatic model failover.
+
+    Returns (wav_bytes, used_model_id). API key stays strictly server-side and is redacted from errors.
+    """
+    if not GENAI_AVAILABLE or genai is None or genai_types is None:
+        raise RuntimeError("The `google-genai` package is not installed in this environment.")
+
+    candidates: list[str] = []
+    for candidate in [model, *(fallback_models or []), *KNOWN_GEMINI_TTS_FALLBACKS]:
+        cid = str(candidate or "").strip()
+        if cid and cid not in candidates:
+            candidates.append(cid)
+
+    client = _create_gemini_client(api_key, api_version="v1beta")
+    config = genai_types.GenerateContentConfig(
+        response_modalities=["AUDIO"],
+        speech_config=genai_types.SpeechConfig(
+            voice_config=genai_types.VoiceConfig(
+                prebuilt_voice_config=genai_types.PrebuiltVoiceConfig(
+                    voice_name=voice_name
+                )
+            )
+        ),
+    )
+    prompt_fallback = f"{style_prompt}\n\n{text}" if style_prompt else text
+    structured_contents: Any = (
+        [
+            genai_types.Content(
+                role="user",
+                parts=[
+                    genai_types.Part(
+                        text=text,
+                        speech_metadata=genai_types.SpeechMetadata(style=style_prompt),
+                    )
+                ],
+            )
+        ]
+        if style_prompt and hasattr(genai_types, "SpeechMetadata")
+        else prompt_fallback
+    )
+
+    last_error = "No compatible Gemini TTS model returned audio."
+    for candidate_model in candidates:
+        try:
+            try:
+                response = client.models.generate_content(
+                    model=candidate_model,
+                    contents=structured_contents,
+                    config=config,
+                )
+            except Exception as inner_exc:
+                inner_lower = str(inner_exc).lower()
+                if style_prompt and any(
+                    tok in inner_lower for tok in ("speechmetadata", "unknown name", "cannot find field")
+                ):
+                    # Automatic fallback for older Gemini TTS models that reject speechMetadata
+                    response = client.models.generate_content(
+                        model=candidate_model,
+                        contents=prompt_fallback,
+                        config=config,
+                    )
+                else:
+                    raise
+
+            audio_data = _extract_audio_bytes(response)
+            if audio_data:
+                return ensure_wav_bytes(audio_data), candidate_model
+            last_error = f"Model `{candidate_model}` returned no audio data."
+        except Exception as exc:
+            err_text = str(exc)
+            if api_key:
+                err_text = err_text.replace(api_key, "[REDACTED]")
+            err_lower = err_text.lower()
+            last_error = err_text[:240]
+            if _is_fatal_gemini_error(err_lower):
+                raise RuntimeError(f"Gemini TTS request failed: {last_error}") from None
+            if _is_retryable_model_error(err_lower):
+                continue
+            raise RuntimeError(f"Gemini TTS request failed: {last_error}") from None
+
+    raise RuntimeError(
+        f"None of the available Gemini TTS models succeeded ({', '.join(candidates[:4])}). "
+        f"Last error: {last_error}"
+    )
+
+
+def _gemini_model_sort_key(model_info: dict[str, Any]) -> tuple[int, tuple[int, ...], int, int, str]:
+    """Sort Gemini models semantically: TTS first, highest numeric version first, GA before preview."""
+    mid = model_info["id"].lower()
+    version_nums = tuple(int(n) for n in re.findall(r"\d+", mid)[:3])
+    is_non_lite = 0 if "lite" in mid else 1
+    is_ga = 0 if ("preview" in mid or "exp" in mid) else 1
+    return (
+        1 if model_info["is_tts"] else 0,
+        version_nums,
+        is_ga,
+        is_non_lite,
+        mid,
+    )
 
 
 def parse_gemini_model_list(raw_models: list[Any]) -> list[dict[str, Any]]:
@@ -716,24 +813,27 @@ def parse_gemini_model_list(raw_models: list[Any]) -> list[dict[str, Any]]:
             }
         )
 
-    tts_models = sorted([m for m in parsed if m["is_tts"]], key=lambda x: x["id"], reverse=True)
-    other_models = sorted([m for m in parsed if not m["is_tts"]], key=lambda x: x["id"], reverse=True)
-    return tts_models + other_models
+    return sorted(parsed, key=_gemini_model_sort_key, reverse=True)
 
 
 def fetch_available_gemini_models(api_key: str) -> list[dict[str, Any]]:
-    """Query the Gemini API for models available to the configured API key (never cached globally)."""
+    """Query the Gemini API (v1beta with v1 fallback) for models enabled on this API key."""
     if not GENAI_AVAILABLE or genai is None:
         raise RuntimeError("The `google-genai` package is not installed in this environment.")
-    try:
-        client = genai.Client(api_key=api_key)
-        raw_models = list(client.models.list())
-        return parse_gemini_model_list(raw_models)
-    except Exception as exc:
-        err_text = str(exc)
-        if api_key:
-            err_text = err_text.replace(api_key, "[REDACTED]")
-        raise RuntimeError(f"Could not fetch Gemini models: {err_text[:240]}") from None
+    last_err = ""
+    for version in ("v1beta", "v1"):
+        try:
+            client = _create_gemini_client(api_key, api_version=version)
+            raw_models = list(client.models.list())
+            parsed = parse_gemini_model_list(raw_models)
+            if parsed:
+                return parsed
+        except Exception as exc:
+            err_text = str(exc)
+            if api_key:
+                err_text = err_text.replace(api_key, "[REDACTED]")
+            last_err = err_text[:240]
+    raise RuntimeError(f"Could not fetch Gemini models: {last_err or 'No compatible models returned.'}")
 
 
 def get_active_gemini_model(vip_cfg: dict[str, Any]) -> str:
@@ -748,22 +848,29 @@ def get_active_gemini_model(vip_cfg: dict[str, Any]) -> str:
 
 
 def ensure_vip_models_loaded(vip_cfg: dict[str, Any], force: bool = False) -> None:
-    """Load available Gemini models once per unlocked session (or on explicit refresh)."""
+    """Load available Gemini models once per unlocked session and auto-pick the newest live TTS model."""
     if not force and st.session_state.get("vip_models_loaded"):
         return
     try:
         models = fetch_available_gemini_models(vip_cfg["api_key"])
         st.session_state["vip_models_list"] = models
         st.session_state["vip_models_error"] = None
-        if not st.session_state.get("vip_selected_model"):
-            model_ids = [m["id"] for m in models]
-            if vip_cfg["model"] in model_ids:
-                st.session_state["vip_selected_model"] = vip_cfg["model"]
-            elif models:
-                tts_first = [m["id"] for m in models if m["is_tts"]]
-                st.session_state["vip_selected_model"] = tts_first[0] if tts_first else models[0]["id"]
+        model_ids = [m["id"] for m in models]
+        tts_ids = [m["id"] for m in models if m["is_tts"]]
+        current_selected = st.session_state.get("vip_selected_model", "")
+        explicit_model = vip_cfg.get("explicit_model", "")
+
+        if not current_selected or (force and current_selected not in model_ids):
+            if explicit_model and explicit_model in model_ids:
+                st.session_state["vip_selected_model"] = explicit_model
+            elif tts_ids:
+                st.session_state["vip_selected_model"] = tts_ids[0]
+            elif model_ids:
+                st.session_state["vip_selected_model"] = model_ids[0]
             else:
                 st.session_state["vip_selected_model"] = vip_cfg["model"]
+        elif current_selected not in model_ids and tts_ids:
+            st.session_state["vip_selected_model"] = tts_ids[0]
     except Exception as exc:
         st.session_state["vip_models_list"] = []
         st.session_state["vip_models_error"] = str(exc)
@@ -805,13 +912,20 @@ def render_vip_options_tab(vip_cfg: dict[str, Any]) -> None:
     with m_col3:
         st.metric("Session Reads Left", f"{remaining_reads} / {vip_cfg['max_reads']}")
 
-    btn_col1, btn_col2, _btn_spacer = st.columns([2.2, 1.4, 2.4])
+    btn_col1, btn_col2, btn_col3 = st.columns([2.1, 2.2, 1.3])
     with btn_col1:
         if st.button("🔄 Refresh Models from Gemini API", use_container_width=True):
             with st.spinner("Querying Gemini API for available models..."):
                 ensure_vip_models_loaded(vip_cfg, force=True)
             st.rerun()
     with btn_col2:
+        if st.button("✨ Auto-Select Newest TTS Model", use_container_width=True):
+            st.session_state["vip_custom_model"] = ""
+            st.session_state["vip_selected_model"] = ""
+            with st.spinner("Finding newest active TTS model on your API key..."):
+                ensure_vip_models_loaded(vip_cfg, force=True)
+            st.rerun()
+    with btn_col3:
         if st.button("🔒 Lock VIP", key="lock_vip_options_btn", use_container_width=True):
             reset_vip_session()
             st.rerun()
@@ -881,19 +995,25 @@ def render_vip_options_tab(vip_cfg: dict[str, Any]) -> None:
         type="primary",
         disabled=(remaining_reads <= 0),
     ):
+        tts_fallbacks = [m["id"] for m in models_list if m["is_tts"]]
         try:
             with st.spinner(f"Testing `{updated_active_model}` with sample narration..."):
-                sample_wav = synthesize_gemini_tts(
+                sample_wav, used_model = synthesize_gemini_tts(
                     text="Hello from BlankToTaleHQ! Your selected Gemini voice model is ready for story time.",
                     voice_name="Puck",
                     style_prompt="Read warmly and cheerfully with clear pacing.",
                     api_key=vip_cfg["api_key"],
                     model=updated_active_model,
+                    fallback_models=tts_fallbacks,
                 )
             st.session_state["vip_test_audio"] = sample_wav
-            st.session_state["vip_test_model"] = updated_active_model
+            st.session_state["vip_test_model"] = used_model
             st.session_state["vip_reads_used"] += 1
-            st.success(f"Sample audio generated cleanly with `{updated_active_model}`!")
+            if used_model != updated_active_model:
+                st.session_state["vip_selected_model"] = used_model
+                st.session_state["vip_custom_model"] = ""
+                st.info(f"Switched automatically to active Gemini TTS model: **`{used_model}`**")
+            st.success(f"Sample audio generated cleanly with `{used_model}`!")
         except Exception as exc:
             st.error(f"Model test failed for `{updated_active_model}`: {exc}")
 
@@ -1664,22 +1784,40 @@ def main() -> None:
 
                 if gem_read_clicked:
                     narration_text = f"{story['title']}.\n\n{plain_story}"
+                    tts_fallbacks = [
+                        m["id"]
+                        for m in st.session_state.get("vip_models_list", [])
+                        if m["is_tts"]
+                    ]
                     try:
                         with st.spinner(
                             f"Generating Gemini AI narration ({active_gemini_model}, {gem_voice_label})..."
                         ):
-                            wav_bytes = synthesize_gemini_tts(
+                            wav_bytes, used_model = synthesize_gemini_tts(
                                 text=narration_text,
                                 voice_name=gem_voice_id,
                                 style_prompt=effective_style,
                                 api_key=vip_cfg["api_key"],
                                 model=active_gemini_model,
+                                fallback_models=tts_fallbacks,
+                            )
+                        if used_model != active_gemini_model:
+                            st.session_state["vip_selected_model"] = used_model
+                            st.info(
+                                f"Switched automatically to active Gemini TTS model: **`{used_model}`**"
                             )
                         st.session_state["audio_bytes"] = wav_bytes
                         st.session_state["audio_mime"] = "audio/wav"
                         st.session_state["audio_ext"] = "wav"
                         st.session_state["audio_story_id"] = story_id
-                        st.session_state["audio_signature"] = current_signature
+                        st.session_state["audio_signature"] = (
+                            "gemini",
+                            used_model,
+                            story_id,
+                            gem_voice_id,
+                            effective_style,
+                            plain_story,
+                        )
                         st.session_state["audio_autoplay"] = True
                         st.session_state["vip_reads_used"] += 1
                     except Exception as exc:

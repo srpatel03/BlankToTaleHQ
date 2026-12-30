@@ -160,7 +160,7 @@ VIP_VOICE_PASSWORD = "choose-a-strong-passphrase"
 - **Server-side only:** Your API key never leaves Python/Streamlit and is redacted from any error messages.
 - **Built-in guardrails:** Constant-time password check (`hmac.compare_digest`), 5-try session lockout, and a per-session read cap (default `15`). Set a hard monthly budget cap on your Google AI / Cloud billing dashboard for extra peace of mind.
 - **8 Gemini Studio Voices + 6 Acting Styles** plus an optional **custom acting direction** prompt and `.wav` download when unlocked.
-- **`⚙️ VIP Gemini Options` tab (when unlocked):** Queries available models live from your Gemini API key (`client.models.list()`), prioritizes TTS-optimized models, lets you enter a custom model ID override, includes a one-click **Test Selected Model** audio check, and shows all discovered models — so you never have to redeploy when Google releases a newer model.
+- **`⚙️ VIP Gemini Options` tab (when unlocked):** Auto-selects the newest live TTS model available on your Gemini API key (`client.models.list()`), automatically fails over across active models if one is retired or rejects `speechMetadata`, lets you set a custom model ID override, includes a one-click **Test Selected Model** audio check, and shows all discovered models — so you never have to redeploy when Google updates Gemini.
 
 ---
 

@@ -296,22 +296,67 @@ def main() -> int:
     assert btt_app.verify_vip_password("secret-vip-pass", ["secret-vip-pass"]) is True
     assert btt_app.verify_vip_password("wrong-pass", ["secret-vip-pass"]) is False
     assert btt_app.verify_vip_password("", ["secret-vip-pass"]) is False
+    dummy_client = btt_app._create_gemini_client("test-dummy-key")
+    assert dummy_client._api_client._http_options.api_version == "v1beta", (
+        f"Expected Gemini client api_version='v1beta', got {dummy_client._api_client._http_options.api_version!r}"
+    )
 
-    # Unit-test parse_gemini_model_list sorting, prefix stripping, and action filtering
+    # Unit-test parse_gemini_model_list semantic version sorting, prefix stripping, and action filtering
     mock_models = [
         SimpleNamespace(name="models/text-embedding-004", display_name="Embedding 004", description="embed", supported_actions=["embedContent"]),
         SimpleNamespace(name="models/gemini-2.5-pro", display_name="Gemini 2.5 Pro", description="general", supported_actions=["generateContent"]),
+        SimpleNamespace(name="models/gemini-2.5-flash-preview-tts", display_name="Gemini 2.5 Flash Preview TTS", description="text-to-speech", supported_actions=["generateContent"]),
+        SimpleNamespace(name="models/gemini-3.1-flash-tts-preview", display_name="Gemini 3.1 Flash TTS Preview", description="text-to-speech", supported_actions=["generateContent"]),
+        SimpleNamespace(name="models/gemini-3.8-flash-lite-tts", display_name="Gemini 3.8 Flash Lite TTS", description="text-to-speech", supported_actions=["generateContent"]),
         SimpleNamespace(name="models/gemini-3.8-flash-tts", display_name="Gemini 3.8 Flash TTS", description="text-to-speech", supported_actions=["generateContent"]),
-        SimpleNamespace(name="models/gemini-4.0-flash-tts", display_name="Gemini 4.0 Flash TTS", description="text-to-speech", supported_actions=["generateContent"]),
+        SimpleNamespace(name="models/gemini-10.0-flash-tts", display_name="Gemini 10.0 Flash TTS", description="text-to-speech", supported_actions=["generateContent"]),
     ]
     parsed_models = btt_app.parse_gemini_model_list(mock_models)
     parsed_ids = [m["id"] for m in parsed_models]
     assert parsed_ids == [
-        "gemini-4.0-flash-tts",
+        "gemini-10.0-flash-tts",
         "gemini-3.8-flash-tts",
+        "gemini-3.8-flash-lite-tts",
+        "gemini-3.1-flash-tts-preview",
+        "gemini-2.5-flash-preview-tts",
         "gemini-2.5-pro",
     ], f"Unexpected parsed model order: {parsed_ids}"
-    assert parsed_models[0]["is_tts"] is True and parsed_models[2]["is_tts"] is False
+    assert parsed_models[0]["is_tts"] is True and parsed_models[-1]["is_tts"] is False
+
+    # Unit-test automatic model failover + speechMetadata fallback in synthesize_gemini_tts
+    orig_creator = btt_app._create_gemini_client
+    call_log: list[tuple[str, bool]] = []
+
+    class _FakeModels:
+        def generate_content(self, *, model, contents, config):
+            uses_meta = isinstance(contents, list)
+            call_log.append((model, uses_meta))
+            if model == "gemini-retired-tts":
+                raise RuntimeError("404 NOT_FOUND: Model deprecated")
+            if model == "gemini-older-tts" and uses_meta:
+                raise RuntimeError('400 INVALID_ARGUMENT: Unknown name "speechMetadata"')
+            fake_part = SimpleNamespace(inline_data=SimpleNamespace(data=b"\x00\x01" * 100))
+            return SimpleNamespace(candidates=[SimpleNamespace(content=SimpleNamespace(parts=[fake_part]))])
+
+    try:
+        btt_app._create_gemini_client = lambda api_key, api_version="v1beta": SimpleNamespace(models=_FakeModels())
+        fb_wav, used_model = btt_app.synthesize_gemini_tts(
+            text="Testing failover.",
+            voice_name="Puck",
+            style_prompt="Cheerful",
+            api_key="dummy-key",
+            model="gemini-retired-tts",
+            fallback_models=["gemini-older-tts"],
+        )
+        assert used_model == "gemini-older-tts", f"Expected failover to gemini-older-tts, got {used_model!r}"
+        assert fb_wav.startswith(b"RIFF") and b"WAVE" in fb_wav[:16]
+        assert call_log == [
+            ("gemini-retired-tts", True),
+            ("gemini-older-tts", True),
+            ("gemini-older-tts", False),
+        ], f"Unexpected failover call log: {call_log}"
+    finally:
+        btt_app._create_gemini_client = orig_creator
 
     old_key = os.environ.get("GEMINI_API_KEY")
     old_pw = os.environ.get("VIP_VOICE_PASSWORD")
