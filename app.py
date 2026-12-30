@@ -4,16 +4,31 @@ from __future__ import annotations
 
 import asyncio
 import concurrent.futures
+import contextlib
 from datetime import datetime
+import hmac
 import html
+import io
 import json
+import os
 import random
 import string
+import wave
 from pathlib import Path
 from typing import Any
 
 import edge_tts
 import streamlit as st
+
+try:
+    from google import genai
+    from google.genai import types as genai_types
+
+    GENAI_AVAILABLE = True
+except ImportError:
+    genai = None  # type: ignore[assignment]
+    genai_types = None  # type: ignore[assignment]
+    GENAI_AVAILABLE = False
 
 st.set_page_config(
     page_title="BlankToTaleHQ",
@@ -85,6 +100,32 @@ PITCH_MAP: dict[str, str] = {
     "🎙️ Normal (0Hz)": "+0Hz",
     "🎈 Playful High (+12Hz)": "+12Hz",
     "🐿️ Silly Chipmunk (+25Hz)": "+25Hz",
+}
+
+DEFAULT_GEMINI_TTS_MODEL = "gemini-3.8-flash-tts"
+MAX_VIP_PASSWORD_ATTEMPTS = 5
+DEFAULT_VIP_MAX_READS = 15
+ENGINE_FREE = "🆓 Free Neural Voices (edge-tts)"
+ENGINE_VIP = "✨ VIP Gemini AI Voices"
+
+GEMINI_VOICE_MAP: dict[str, str] = {
+    "🎭 Puck — Playful & Energetic": "Puck",
+    "🎙️ Kore — Crisp & Expressive": "Kore",
+    "🎬 Charon — Deep & Dramatic": "Charon",
+    "☀️ Aoede — Warm Storyteller": "Aoede",
+    "🐺 Fenrir — Bold & Booming": "Fenrir",
+    "💨 Zephyr — Bright & Breezy": "Zephyr",
+    "🌟 Leda — Youthful & Lively": "Leda",
+    "🎩 Orus — Confident & Theatrical": "Orus",
+}
+
+GEMINI_STYLE_MAP: dict[str, str] = {
+    "🎭 Theatrical Storyteller": "Read like an enthusiastic, theatrical storybook narrator with lively comedic timing and expressive pauses.",
+    "🎬 Epic Movie Trailer": "Read in a deep, dramatic, overly serious blockbuster movie trailer voice with suspenseful pauses.",
+    "😂 Giggling Comedy Host": "Read with bright, playful energy and infectious amusement, emphasizing the silly words with comedic punch.",
+    "🕵️ Whispering Mystery Detective": "Read like a hushed, conspiratorial noir detective sharing a hilarious top-secret case.",
+    "📣 Excited Sports Announcer": "Read like an over-the-top live sports commentator calling the play-by-play of the century.",
+    "👑 Royal Narrator": "Read with regal, grand, slightly pompous theatrical dignity that makes silly words even funnier.",
 }
 
 # Ordered from most specific (multi-word/distinct) to most general.
@@ -505,6 +546,377 @@ def synthesize_speech(text: str, voice: str, rate: str, pitch: str = "+0Hz") -> 
     return audio_bytes
 
 
+def _read_secret_value(key: str, default: Any = None) -> Any:
+    """Safely read a key from st.secrets (without crashing if secrets.toml is absent) or env."""
+    try:
+        if key in st.secrets:
+            return st.secrets[key]
+    except Exception:
+        pass
+    return os.environ.get(key, default)
+
+
+def get_vip_config() -> dict[str, Any]:
+    """Return server-side VIP Gemini TTS configuration from Streamlit Secrets or env vars."""
+    api_key = str(_read_secret_value("GEMINI_API_KEY", "") or "").strip()
+
+    passwords: list[str] = []
+    pw_list = _read_secret_value("VIP_VOICE_PASSWORDS", None)
+    if isinstance(pw_list, (list, tuple)):
+        passwords.extend(str(p).strip() for p in pw_list if str(p).strip())
+    single_pw = _read_secret_value("VIP_VOICE_PASSWORD", "")
+    if isinstance(single_pw, str) and single_pw.strip():
+        passwords.append(single_pw.strip())
+
+    model = str(_read_secret_value("GEMINI_TTS_MODEL", DEFAULT_GEMINI_TTS_MODEL) or "").strip()
+    if not model:
+        model = DEFAULT_GEMINI_TTS_MODEL
+
+    raw_max_reads = _read_secret_value("VIP_MAX_READS_PER_SESSION", DEFAULT_VIP_MAX_READS)
+    try:
+        max_reads = max(1, int(raw_max_reads))
+    except (TypeError, ValueError):
+        max_reads = DEFAULT_VIP_MAX_READS
+
+    return {
+        "configured": bool(GENAI_AVAILABLE and api_key and passwords),
+        "api_key": api_key,
+        "passwords": passwords,
+        "model": model,
+        "max_reads": max_reads,
+    }
+
+
+def verify_vip_password(entered: str, valid_passwords: list[str]) -> bool:
+    """Constant-time password check against configured VIP passphrases."""
+    if not entered or not valid_passwords:
+        return False
+    matched = False
+    for pw in valid_passwords:
+        if hmac.compare_digest(entered, pw):
+            matched = True
+    return matched
+
+
+def ensure_wav_bytes(audio_bytes: bytes, sample_rate: int = 24000) -> bytes:
+    """Ensure audio bytes are wrapped in a valid RIFF/WAVE container."""
+    if audio_bytes.startswith(b"RIFF") and b"WAVE" in audio_bytes[:16]:
+        return audio_bytes
+    buffer = io.BytesIO()
+    with wave.open(buffer, "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(sample_rate)
+        wf.writeframes(audio_bytes)
+    return buffer.getvalue()
+
+
+def synthesize_gemini_tts(
+    text: str,
+    voice_name: str,
+    style_prompt: str,
+    api_key: str,
+    model: str = DEFAULT_GEMINI_TTS_MODEL,
+) -> bytes:
+    """Generate expressive WAV narration via Gemini TTS (API key stays strictly server-side)."""
+    if not GENAI_AVAILABLE or genai is None or genai_types is None:
+        raise RuntimeError("The `google-genai` package is not installed in this environment.")
+
+    try:
+        client = genai.Client(api_key=api_key)
+        config = genai_types.GenerateContentConfig(
+            response_modalities=["AUDIO"],
+            speech_config=genai_types.SpeechConfig(
+                voice_config=genai_types.VoiceConfig(
+                    prebuilt_voice_config=genai_types.PrebuiltVoiceConfig(
+                        voice_name=voice_name
+                    )
+                )
+            ),
+        )
+        if style_prompt and hasattr(genai_types, "SpeechMetadata"):
+            contents: Any = [
+                genai_types.Content(
+                    role="user",
+                    parts=[
+                        genai_types.Part(
+                            text=text,
+                            speech_metadata=genai_types.SpeechMetadata(style=style_prompt),
+                        )
+                    ],
+                )
+            ]
+        elif style_prompt:
+            contents = (
+                f"Style direction: {style_prompt}\n\n"
+                f"Read the following story aloud verbatim:\n\n{text}"
+            )
+        else:
+            contents = text
+
+        response = client.models.generate_content(
+            model=model,
+            contents=contents,
+            config=config,
+        )
+    except Exception as exc:
+        err_text = str(exc)
+        if api_key:
+            err_text = err_text.replace(api_key, "[REDACTED]")
+        raise RuntimeError(f"Gemini TTS request failed: {err_text[:240]}") from None
+
+    audio_data: bytes | None = None
+    candidates = getattr(response, "candidates", None) or []
+    for candidate in candidates:
+        content = getattr(candidate, "content", None)
+        for part in getattr(content, "parts", None) or []:
+            inline = getattr(part, "inline_data", None)
+            data = getattr(inline, "data", None) if inline is not None else None
+            if data:
+                audio_data = bytes(data)
+                break
+        if audio_data:
+            break
+
+    if not audio_data:
+        raise RuntimeError("Gemini TTS did not return audio data. Please try again.")
+
+    return ensure_wav_bytes(audio_data)
+
+
+def parse_gemini_model_list(raw_models: list[Any]) -> list[dict[str, Any]]:
+    """Normalize and sort Gemini models returned by client.models.list() (TTS first, newest first)."""
+    seen: set[str] = set()
+    parsed: list[dict[str, Any]] = []
+    for m in raw_models:
+        raw_name = str(getattr(m, "name", "") or "").strip()
+        model_id = raw_name.removeprefix("models/").strip()
+        if not model_id or model_id in seen:
+            continue
+
+        display_name = str(getattr(m, "display_name", "") or model_id).strip()
+        description = str(getattr(m, "description", "") or "").strip()
+        actions = list(getattr(m, "supported_actions", None) or [])
+
+        if actions and "generateContent" not in actions:
+            continue
+        if not actions and "gemini" not in model_id.lower():
+            continue
+
+        combined = f"{model_id} {display_name} {description}".lower()
+        is_tts = "tts" in model_id.lower() or "tts" in display_name.lower() or "text-to-speech" in combined
+
+        seen.add(model_id)
+        parsed.append(
+            {
+                "id": model_id,
+                "display_name": display_name,
+                "description": description,
+                "is_tts": is_tts,
+            }
+        )
+
+    tts_models = sorted([m for m in parsed if m["is_tts"]], key=lambda x: x["id"], reverse=True)
+    other_models = sorted([m for m in parsed if not m["is_tts"]], key=lambda x: x["id"], reverse=True)
+    return tts_models + other_models
+
+
+def fetch_available_gemini_models(api_key: str) -> list[dict[str, Any]]:
+    """Query the Gemini API for models available to the configured API key (never cached globally)."""
+    if not GENAI_AVAILABLE or genai is None:
+        raise RuntimeError("The `google-genai` package is not installed in this environment.")
+    try:
+        client = genai.Client(api_key=api_key)
+        raw_models = list(client.models.list())
+        return parse_gemini_model_list(raw_models)
+    except Exception as exc:
+        err_text = str(exc)
+        if api_key:
+            err_text = err_text.replace(api_key, "[REDACTED]")
+        raise RuntimeError(f"Could not fetch Gemini models: {err_text[:240]}") from None
+
+
+def get_active_gemini_model(vip_cfg: dict[str, Any]) -> str:
+    """Return the active Gemini model ID (custom override > dropdown selection > config default)."""
+    custom = str(st.session_state.get("vip_custom_model", "") or "").strip()
+    if custom:
+        return custom
+    selected = str(st.session_state.get("vip_selected_model", "") or "").strip()
+    if selected:
+        return selected
+    return vip_cfg["model"]
+
+
+def ensure_vip_models_loaded(vip_cfg: dict[str, Any], force: bool = False) -> None:
+    """Load available Gemini models once per unlocked session (or on explicit refresh)."""
+    if not force and st.session_state.get("vip_models_loaded"):
+        return
+    try:
+        models = fetch_available_gemini_models(vip_cfg["api_key"])
+        st.session_state["vip_models_list"] = models
+        st.session_state["vip_models_error"] = None
+        if not st.session_state.get("vip_selected_model"):
+            model_ids = [m["id"] for m in models]
+            if vip_cfg["model"] in model_ids:
+                st.session_state["vip_selected_model"] = vip_cfg["model"]
+            elif models:
+                tts_first = [m["id"] for m in models if m["is_tts"]]
+                st.session_state["vip_selected_model"] = tts_first[0] if tts_first else models[0]["id"]
+            else:
+                st.session_state["vip_selected_model"] = vip_cfg["model"]
+    except Exception as exc:
+        st.session_state["vip_models_list"] = []
+        st.session_state["vip_models_error"] = str(exc)
+        if not st.session_state.get("vip_selected_model"):
+            st.session_state["vip_selected_model"] = vip_cfg["model"]
+    finally:
+        st.session_state["vip_models_loaded"] = True
+
+
+def reset_vip_session() -> None:
+    """Lock VIP mode and clear all VIP session-only model lists and test audio."""
+    st.session_state["vip_unlocked"] = False
+    st.session_state["tts_engine"] = ENGINE_FREE
+    st.session_state["vip_models_list"] = []
+    st.session_state["vip_models_loaded"] = False
+    st.session_state["vip_models_error"] = None
+    st.session_state["vip_test_audio"] = None
+    st.session_state["vip_test_model"] = None
+    clear_audio_state()
+
+
+def render_vip_options_tab(vip_cfg: dict[str, Any]) -> None:
+    """Render the password-gated VIP Gemini Model & Audio Options page."""
+    st.markdown("### ⚙️ VIP Gemini Model & Audio Options")
+    st.caption(
+        "Models are discovered dynamically from your configured Gemini API key so you can "
+        "switch to newer releases anytime without editing code or redeploying."
+    )
+
+    active_model = get_active_gemini_model(vip_cfg)
+    models_list: list[dict[str, Any]] = st.session_state.get("vip_models_list", [])
+    remaining_reads = max(0, vip_cfg["max_reads"] - st.session_state["vip_reads_used"])
+
+    m_col1, m_col2, m_col3 = st.columns(3)
+    with m_col1:
+        st.metric("Active Gemini Model", active_model)
+    with m_col2:
+        st.metric("Models Discovered", len(models_list))
+    with m_col3:
+        st.metric("Session Reads Left", f"{remaining_reads} / {vip_cfg['max_reads']}")
+
+    btn_col1, btn_col2, _btn_spacer = st.columns([2.2, 1.4, 2.4])
+    with btn_col1:
+        if st.button("🔄 Refresh Models from Gemini API", use_container_width=True):
+            with st.spinner("Querying Gemini API for available models..."):
+                ensure_vip_models_loaded(vip_cfg, force=True)
+            st.rerun()
+    with btn_col2:
+        if st.button("🔒 Lock VIP", key="lock_vip_options_btn", use_container_width=True):
+            reset_vip_session()
+            st.rerun()
+
+    models_error = st.session_state.get("vip_models_error")
+    if models_error:
+        st.warning(
+            f"{models_error} — You can still use the default model or enter a custom model ID below."
+        )
+
+    tts_only = st.checkbox(
+        "🎙️ Show TTS-optimized models only",
+        value=True,
+        key="vip_tts_only",
+    )
+
+    filtered_models = [m for m in models_list if m["is_tts"]] if tts_only else list(models_list)
+    model_meta = {m["id"]: m for m in models_list}
+    option_ids = [m["id"] for m in filtered_models]
+
+    # Ensure configured default and currently selected model stay selectable even on API error
+    for fallback_id in (st.session_state.get("vip_selected_model", ""), vip_cfg["model"]):
+        if fallback_id and fallback_id not in option_ids:
+            option_ids.append(fallback_id)
+
+    current_selected = st.session_state.get("vip_selected_model", "")
+    if current_selected not in option_ids:
+        current_selected = option_ids[0]
+        st.session_state["vip_selected_model"] = current_selected
+
+    # Keep widget state synced safely without passing value= alongside key=
+    st.session_state.setdefault("vip_model_select", current_selected)
+    if st.session_state["vip_model_select"] not in option_ids:
+        st.session_state["vip_model_select"] = current_selected
+
+    def _format_model_option(mid: str) -> str:
+        info = model_meta.get(mid)
+        if not info:
+            return f"{mid} (configured fallback)"
+        tag = "🎙️ TTS" if info["is_tts"] else "💬 General"
+        if info["display_name"] and info["display_name"] != mid:
+            return f"{mid} — {info['display_name']} [{tag}]"
+        return f"{mid} [{tag}]"
+
+    chosen_model = st.selectbox(
+        "Select Gemini TTS Model",
+        options=option_ids,
+        format_func=_format_model_option,
+        key="vip_model_select",
+    )
+    st.session_state["vip_selected_model"] = chosen_model
+
+    st.text_input(
+        "Custom model ID override (optional)",
+        placeholder="e.g., gemini-4.0-flash-tts",
+        help="If entered, this exact model ID overrides the dropdown above immediately.",
+        key="vip_custom_model",
+    )
+
+    updated_active_model = get_active_gemini_model(vip_cfg)
+    if updated_active_model != active_model:
+        st.info(f"Using custom override model: **`{updated_active_model}`**")
+
+    st.markdown("#### 🧪 Quick Model Check")
+    if st.button(
+        "🔊 Test Selected Model",
+        type="primary",
+        disabled=(remaining_reads <= 0),
+    ):
+        try:
+            with st.spinner(f"Testing `{updated_active_model}` with sample narration..."):
+                sample_wav = synthesize_gemini_tts(
+                    text="Hello from BlankToTaleHQ! Your selected Gemini voice model is ready for story time.",
+                    voice_name="Puck",
+                    style_prompt="Read warmly and cheerfully with clear pacing.",
+                    api_key=vip_cfg["api_key"],
+                    model=updated_active_model,
+                )
+            st.session_state["vip_test_audio"] = sample_wav
+            st.session_state["vip_test_model"] = updated_active_model
+            st.session_state["vip_reads_used"] += 1
+            st.success(f"Sample audio generated cleanly with `{updated_active_model}`!")
+        except Exception as exc:
+            st.error(f"Model test failed for `{updated_active_model}`: {exc}")
+
+    if st.session_state.get("vip_test_audio"):
+        st.caption(f"Latest test clip from `{st.session_state.get('vip_test_model')}`:")
+        st.audio(st.session_state["vip_test_audio"], format="audio/wav")
+
+    with st.expander(f"📋 All Available Models on This API Key ({len(models_list)})", expanded=False):
+        if not models_list:
+            st.caption("No model list loaded yet. Click **Refresh Models from Gemini API** above.")
+        else:
+            table_rows = [
+                {
+                    "Model ID": m["id"],
+                    "Display Name": m["display_name"],
+                    "TTS": "Yes" if m["is_tts"] else "No",
+                    "Description": (m["description"][:120] + "…") if len(m["description"]) > 120 else m["description"],
+                }
+                for m in models_list
+            ]
+            st.dataframe(table_rows, use_container_width=True, hide_index=True)
+
+
 def init_state() -> None:
     defaults: dict[str, Any] = {
         "selected_story_id": None,
@@ -516,6 +928,8 @@ def init_state() -> None:
         "audio_story_id": None,
         "audio_signature": None,
         "audio_autoplay": False,
+        "audio_mime": "audio/mp3",
+        "audio_ext": "mp3",
         "known_blank_bounds": None,
         "favorite_ids": [],
         "played_ids": [],
@@ -526,6 +940,17 @@ def init_state() -> None:
         "play_mode": "📝 Classic Form",
         "draft_answers": {},
         "just_completed_story_id": None,
+        "vip_unlocked": False,
+        "vip_failed_attempts": 0,
+        "vip_reads_used": 0,
+        "tts_engine": ENGINE_FREE,
+        "vip_selected_model": "",
+        "vip_custom_model": "",
+        "vip_models_list": [],
+        "vip_models_loaded": False,
+        "vip_models_error": None,
+        "vip_test_audio": None,
+        "vip_test_model": None,
     }
     for key, val in defaults.items():
         if key not in st.session_state:
@@ -537,6 +962,8 @@ def clear_audio_state() -> None:
     st.session_state["audio_story_id"] = None
     st.session_state["audio_signature"] = None
     st.session_state["audio_autoplay"] = False
+    st.session_state["audio_mime"] = "audio/mp3"
+    st.session_state["audio_ext"] = "mp3"
 
 
 def get_story_draft(story_id: str) -> dict[str, str]:
@@ -787,6 +1214,64 @@ def main() -> None:
                     st.session_state["played_history"] = []
                     st.rerun()
 
+        vip_cfg = get_vip_config()
+        if vip_cfg["configured"] and st.session_state["vip_unlocked"]:
+            ensure_vip_models_loaded(vip_cfg)
+        active_gemini_model = get_active_gemini_model(vip_cfg)
+
+        if vip_cfg["configured"]:
+            if st.session_state["vip_unlocked"]:
+                remaining_reads = max(0, vip_cfg["max_reads"] - st.session_state["vip_reads_used"])
+                with st.expander("✨ VIP Gemini Voices (Unlocked)", expanded=False):
+                    st.caption(
+                        f"Active model: `{active_gemini_model}`  \n"
+                        f"Gemini AI reads left this session: **{remaining_reads} / {vip_cfg['max_reads']}**"
+                    )
+                    if st.button("🔒 Lock VIP", key="lock_vip_btn", use_container_width=True):
+                        reset_vip_session()
+                        st.rerun()
+            else:
+                with st.expander("🔐 VIP Gemini Voices", expanded=False):
+                    st.caption(
+                        "Have a VIP passcode? Unlock expressive Gemini AI studio narration "
+                        "(API key stays strictly on the server)."
+                    )
+                    if st.session_state["vip_failed_attempts"] >= MAX_VIP_PASSWORD_ATTEMPTS:
+                        st.warning(
+                            "Too many incorrect passcodes this session. Please refresh to try again."
+                        )
+                    else:
+                        with st.form(key="vip_unlock_form"):
+                            entered_pw = st.text_input(
+                                "Enter VIP passcode",
+                                type="password",
+                                key="vip_passcode_input",
+                            )
+                            unlock_clicked = st.form_submit_button(
+                                "🔓 Unlock VIP Voices",
+                                use_container_width=True,
+                            )
+                        if unlock_clicked:
+                            if verify_vip_password(entered_pw, vip_cfg["passwords"]):
+                                st.session_state["vip_unlocked"] = True
+                                st.session_state["vip_failed_attempts"] = 0
+                                st.session_state["tts_engine"] = ENGINE_VIP
+                                clear_audio_state()
+                                st.rerun()
+                            else:
+                                st.session_state["vip_failed_attempts"] += 1
+                                left = max(
+                                    0, MAX_VIP_PASSWORD_ATTEMPTS - st.session_state["vip_failed_attempts"]
+                                )
+                                st.error(f"Incorrect passcode. ({left} tries remaining)")
+        else:
+            with st.expander("✨ VIP Gemini Voices (Optional)", expanded=False):
+                st.caption(
+                    "Free neural voices work for everyone! To enable password-gated Gemini AI voices, "
+                    "add `GEMINI_API_KEY` and `VIP_VOICE_PASSWORD` to `.streamlit/secrets.toml` "
+                    "or Streamlit Cloud Secrets."
+                )
+
         st.markdown("---")
         st.caption(
             f"**{len(categories)}** genres &bull; **{unique_story_count}** unique stories  \n"
@@ -805,401 +1290,515 @@ def main() -> None:
             pick_random_story(filtered_stories)
             st.rerun()
 
-    if not filtered_stories:
-        st.info(
-            "No stories match your current filters. "
-            "Try clearing the search box, unchecking **Favorites only** / **Hide played stories**, "
-            "switching **Story length** to **All Lengths**, widening the **Words to fill in** slider, "
-            "or choosing **All Categories**."
+    vip_active = bool(st.session_state.get("vip_unlocked") and vip_cfg["configured"])
+    with contextlib.ExitStack() as layout_stack:
+        if vip_active:
+            studio_tab, options_tab = st.tabs(["📖 Story Studio", "⚙️ VIP Gemini Options"])
+            with options_tab:
+                render_vip_options_tab(vip_cfg)
+            layout_stack.enter_context(studio_tab)
+        active_gemini_model = get_active_gemini_model(vip_cfg)
+
+        if not filtered_stories:
+            st.info(
+                "No stories match your current filters. "
+                "Try clearing the search box, unchecking **Favorites only** / **Hide played stories**, "
+                "switching **Story length** to **All Lengths**, widening the **Words to fill in** slider, "
+                "or choosing **All Categories**."
+            )
+            return
+
+        story = next(s for s in filtered_stories if s["id"] == st.session_state["selected_story_id"])
+        story_id = story["id"]
+        blanks = story["blanks"]
+        is_favorite = story_id in st.session_state["favorite_ids"]
+
+        # Story Heading + Favorite toggle
+        title_col, fav_col = st.columns([4.6, 1.4])
+        with title_col:
+            st.markdown(f"## {story['title']}")
+        with fav_col:
+            st.write("")
+            fav_label = "🌟 Favorited" if is_favorite else "⭐ Favorite"
+            if st.button(fav_label, key=f"toggle_fav_{story_id}", use_container_width=True):
+                favs: list[str] = st.session_state["favorite_ids"]
+                if is_favorite:
+                    st.session_state["favorite_ids"] = [fid for fid in favs if fid != story_id]
+                else:
+                    favs.append(story_id)
+                st.rerun()
+
+        played_pill = (
+            '<span class="meta-pill">✓ Played</span>'
+            if story_id in st.session_state["played_ids"]
+            else ""
         )
-        return
-
-    story = next(s for s in filtered_stories if s["id"] == st.session_state["selected_story_id"])
-    story_id = story["id"]
-    blanks = story["blanks"]
-    is_favorite = story_id in st.session_state["favorite_ids"]
-
-    # Story Heading + Favorite toggle
-    title_col, fav_col = st.columns([4.6, 1.4])
-    with title_col:
-        st.markdown(f"## {story['title']}")
-    with fav_col:
+        st.markdown(
+            f'<span class="meta-pill">🏷️ {html.escape(story["category"])}</span>'
+            f'<span class="meta-pill">{html.escape(get_length_badge(len(blanks)))}</span>'
+            f'<span class="meta-pill">✍️ {len(blanks)} Words</span>'
+            f'<span class="meta-pill">🆔 {html.escape(story_id)}</span>'
+            f"{played_pill}",
+            unsafe_allow_html=True,
+        )
         st.write("")
-        fav_label = "🌟 Favorited" if is_favorite else "⭐ Favorite"
-        if st.button(fav_label, key=f"toggle_fav_{story_id}", use_container_width=True):
-            favs: list[str] = st.session_state["favorite_ids"]
-            if is_favorite:
-                st.session_state["favorite_ids"] = [fid for fid in favs if fid != story_id]
-            else:
-                favs.append(story_id)
-            st.rerun()
 
-    played_pill = (
-        '<span class="meta-pill">✓ Played</span>'
-        if story_id in st.session_state["played_ids"]
-        else ""
-    )
-    st.markdown(
-        f'<span class="meta-pill">🏷️ {html.escape(story["category"])}</span>'
-        f'<span class="meta-pill">{html.escape(get_length_badge(len(blanks)))}</span>'
-        f'<span class="meta-pill">✍️ {len(blanks)} Words</span>'
-        f'<span class="meta-pill">🆔 {html.escape(story_id)}</span>'
-        f"{played_pill}",
-        unsafe_allow_html=True,
-    )
-    st.write("")
+        # Initialize non-widget draft answers dict for this story
+        draft = get_story_draft(story_id)
 
-    # Initialize non-widget draft answers dict for this story
-    draft = get_story_draft(story_id)
-
-    # Play mode selector
-    play_mode = st.radio(
-        "Play Mode",
-        options=["📝 Classic Form", "🎉 Pass-and-Play Party Mode"],
-        horizontal=True,
-        key="play_mode",
-        label_visibility="collapsed",
-    )
-
-    if play_mode == "📝 Classic Form":
-        # Seed Classic Form widget keys from persistent draft state
-        for blank in blanks:
-            bkey = blank["key"]
-            st.session_state.setdefault(f"input_{story_id}_{bkey}", draft.get(bkey, ""))
-
-        # Action bar above form
-        top_col1, top_col2, top_col3 = st.columns([2, 1.3, 3.7])
-        with top_col1:
-            if st.button("🤪 Auto-Fill Silly Words", use_container_width=True):
-                used: set[str] = set()
-                for blank in blanks:
-                    word = get_silly_word(blank["label"], used)
-                    draft[blank["key"]] = word
-                    st.session_state[f"input_{story_id}_{blank['key']}"] = word
-                st.session_state["missing_keys"] = []
-                st.rerun()
-        with top_col2:
-            if st.button("🧹 Clear Fields", use_container_width=True):
-                clear_story_inputs(story)
-                st.session_state["submitted_story_id"] = None
-                st.session_state["submitted_answers"] = {}
-                clear_audio_state()
-                st.rerun()
-        with top_col3:
-            st.caption(
-                "Fill in every blank below (without peeking at the story!) and click "
-                "**Reveal My Story!** — or hit **Auto-Fill Silly Words** for an instant laugh."
-            )
-
-        # Dynamic 2-column form
-        missing_set = set(st.session_state.get("missing_keys", []))
-        with st.form(key=f"form_{story_id}"):
-            col_left, col_right = st.columns(2)
-            for idx, blank in enumerate(blanks, start=1):
-                widget_key = f"input_{story_id}_{blank['key']}"
-                target_col = col_left if (idx - 1) % 2 == 0 else col_right
-                is_missing = blank["key"] in missing_set
-                label_text = (
-                    f"⚠️ {idx}. {blank['label']} (required)"
-                    if is_missing
-                    else f"{idx}. {blank['label']}"
-                )
-                with target_col:
-                    st.text_input(
-                        label=label_text,
-                        placeholder=blank["hint"],
-                        key=widget_key,
-                    )
-
-            submitted = st.form_submit_button(
-                "✨ Reveal My Story!",
-                type="primary",
-                use_container_width=True,
-            )
-
-        if submitted:
-            answers: dict[str, str] = {}
-            missing_keys: list[str] = []
-            missing_labels: list[str] = []
-            for idx, blank in enumerate(blanks, start=1):
-                val = st.session_state.get(f"input_{story_id}_{blank['key']}", "").strip()
-                draft[blank["key"]] = val
-                if not val:
-                    missing_keys.append(blank["key"])
-                    missing_labels.append(f"{idx}. {blank['label']}")
-                else:
-                    answers[blank["key"]] = val
-
-            if missing_keys:
-                st.session_state["missing_keys"] = missing_keys
-                st.error(
-                    "Please fill in all blanks before revealing your story! Missing: "
-                    + ", ".join(missing_labels)
-                )
-            else:
-                previous_answers = st.session_state.get("submitted_answers", {})
-                previous_sid = st.session_state.get("submitted_story_id")
-                st.session_state["missing_keys"] = []
-                st.session_state["submitted_story_id"] = story_id
-                st.session_state["submitted_answers"] = answers
-                st.session_state["just_completed_story_id"] = story_id
-                record_played_story(story, answers)
-                if previous_sid != story_id or previous_answers != answers:
-                    clear_audio_state()
-                st.rerun()
-    else:
-        # Pass-and-Play Party Mode
-        party_players_raw = st.text_input(
-            "Players (optional, comma-separated)",
-            placeholder="e.g., Sunny, Alex, Maya",
-            key="party_players",
+        # Play mode selector
+        play_mode = st.radio(
+            "Play Mode",
+            options=["📝 Classic Form", "🎉 Pass-and-Play Party Mode"],
+            horizontal=True,
+            key="play_mode",
+            label_visibility="collapsed",
         )
-        players = [p.strip() for p in party_players_raw.split(",") if p.strip()]
 
-        if st.session_state.get("submitted_story_id") == story_id:
-            done_col1, done_col2 = st.columns([4, 1.8])
-            with done_col1:
-                st.success("🎉 All words are in! Read your hilarious creation below.")
-            with done_col2:
-                if st.button("✏️ Edit Words / Play Again", use_container_width=True):
-                    st.session_state["submitted_story_id"] = None
-                    st.session_state["submitted_answers"] = {}
-                    st.session_state["party_step"] = 0
-                    st.session_state["party_nonce"] += 1
-                    clear_audio_state()
+        if play_mode == "📝 Classic Form":
+            # Seed Classic Form widget keys from persistent draft state
+            for blank in blanks:
+                bkey = blank["key"]
+                st.session_state.setdefault(f"input_{story_id}_{bkey}", draft.get(bkey, ""))
+
+            # Action bar above form
+            top_col1, top_col2, top_col3 = st.columns([2, 1.3, 3.7])
+            with top_col1:
+                if st.button("🤪 Auto-Fill Silly Words", use_container_width=True):
+                    used: set[str] = set()
+                    for blank in blanks:
+                        word = get_silly_word(blank["label"], used)
+                        draft[blank["key"]] = word
+                        st.session_state[f"input_{story_id}_{blank['key']}"] = word
+                    st.session_state["missing_keys"] = []
                     st.rerun()
-        else:
-            party_step = max(0, min(len(blanks) - 1, int(st.session_state.get("party_step", 0))))
-            st.session_state["party_step"] = party_step
-            current_blank = blanks[party_step]
-            current_nonce = st.session_state.get("party_nonce", 0)
-            is_final_step = party_step == len(blanks) - 1
-
-            st.progress(
-                (party_step + 1) / len(blanks),
-                text=f"Word {party_step + 1} of {len(blanks)}",
-            )
-
-            turn_html = ""
-            if players:
-                current_player = players[party_step % len(players)]
-                turn_html = f'<div class="party-turn">🎤 {html.escape(current_player)}\'s Turn!</div>'
-
-            st.markdown(
-                '<div class="party-card">'
-                f"{turn_html}"
-                f'<div class="party-label">{html.escape(current_blank["label"])}</div>'
-                f'<div class="party-hint">{html.escape(current_blank["hint"])}</div>'
-                "</div>",
-                unsafe_allow_html=True,
-            )
-
-            party_input_key = f"party_input_{story_id}_{party_step}_{current_nonce}"
-            saved_val = draft.get(current_blank["key"], "")
-            st.session_state.setdefault(party_input_key, saved_val)
-
-            with st.form(key=f"party_form_{story_id}_{party_step}_{current_nonce}"):
-                st.text_input(
-                    "Enter your word (no peeking!)",
-                    placeholder=current_blank["hint"],
-                    key=party_input_key,
-                )
-                submit_label = "✨ Reveal My Story!" if is_final_step else "Next Word ➡️"
-                party_submitted = st.form_submit_button(
-                    submit_label,
-                    type="primary",
-                    use_container_width=True,
-                )
-
-            if party_submitted:
-                entered = st.session_state.get(party_input_key, "").strip()
-                if not entered:
-                    st.error("Please enter a word before passing the device!")
-                else:
-                    draft[current_blank["key"]] = entered
-                    if not is_final_step:
-                        st.session_state["party_step"] = party_step + 1
-                        st.session_state["party_nonce"] += 1
-                        st.rerun()
-                    else:
-                        answers = {}
-                        first_missing_idx: int | None = None
-                        for idx, blank in enumerate(blanks):
-                            val = draft.get(blank["key"], "").strip()
-                            if not val and first_missing_idx is None:
-                                first_missing_idx = idx
-                            answers[blank["key"]] = val
-                        if first_missing_idx is not None:
-                            st.session_state["party_step"] = first_missing_idx
-                            st.session_state["party_nonce"] += 1
-                            st.error(
-                                f"Oops! Word {first_missing_idx + 1} ({blanks[first_missing_idx]['label']}) is still blank."
-                            )
-                            st.rerun()
-                        else:
-                            previous_answers = st.session_state.get("submitted_answers", {})
-                            previous_sid = st.session_state.get("submitted_story_id")
-                            st.session_state["missing_keys"] = []
-                            st.session_state["submitted_story_id"] = story_id
-                            st.session_state["submitted_answers"] = answers
-                            st.session_state["just_completed_story_id"] = story_id
-                            record_played_story(story, answers)
-                            if previous_sid != story_id or previous_answers != answers:
-                                clear_audio_state()
-                            st.rerun()
-
-            p_col1, p_col2, p_col3 = st.columns(3)
-            with p_col1:
-                if st.button(
-                    "⬅️ Previous Word",
-                    disabled=(party_step == 0),
-                    use_container_width=True,
-                ):
-                    st.session_state["party_step"] = party_step - 1
-                    st.session_state["party_nonce"] += 1
-                    st.rerun()
-            with p_col2:
-                if st.button("🤪 Silly Word", use_container_width=True):
-                    used_words = {
-                        draft.get(b["key"], "").strip().lower()
-                        for b in blanks
-                        if draft.get(b["key"], "").strip()
-                    }
-                    draft[current_blank["key"]] = get_silly_word(
-                        current_blank["label"], used_words
-                    )
-                    st.session_state["party_nonce"] += 1
-                    st.rerun()
-            with p_col3:
-                if st.button("🔄 Restart Round", use_container_width=True):
+            with top_col2:
+                if st.button("🧹 Clear Fields", use_container_width=True):
                     clear_story_inputs(story)
                     st.session_state["submitted_story_id"] = None
                     st.session_state["submitted_answers"] = {}
                     clear_audio_state()
                     st.rerun()
-
-    # Completed Story Reveal & Read Out Loud
-    if st.session_state.get("submitted_story_id") == story_id:
-        answers = st.session_state["submitted_answers"]
-        plain_story = render_story_plain(story["template"], answers)
-        html_story = render_story_html(story["title"], story["template"], answers)
-        txt_export = (
-            f"{story['title']}\n"
-            f"Category: {story['category']} | BlankToTaleHQ\n"
-            + "=" * 50
-            + "\n\n"
-            + plain_story
-            + "\n"
-        )
-
-        st.markdown("---")
-        st.markdown("### 🎉 Your Completed Story")
-        st.markdown(html_story, unsafe_allow_html=True)
-
-        # Narrator Controls
-        st.markdown(
-            '<div class="narrator-header">🎧 Read Out Loud (Keyless Neural Voices)</div>',
-            unsafe_allow_html=True,
-        )
-        narr_col1, narr_col2, narr_col3, narr_col4 = st.columns([2.1, 1.7, 1.6, 1.6])
-        with narr_col1:
-            voice_label = st.selectbox(
-                "Narrator Voice",
-                options=list(VOICE_MAP.keys()),
-                index=0,
-                key="tts_voice_label",
-            )
-        with narr_col2:
-            pitch_label = st.selectbox(
-                "Voice Pitch / Style",
-                options=list(PITCH_MAP.keys()),
-                index=2,
-                key="tts_pitch_label",
-            )
-        with narr_col3:
-            speed_label = st.select_slider(
-                "Playback Speed",
-                options=list(SPEED_MAP.keys()),
-                value="1.0x",
-                key="tts_speed_label",
-            )
-        with narr_col4:
-            st.write("")
-            st.write("")
-            read_clicked = st.button(
-                "🔊 Read Story Out Loud",
-                type="primary",
-                use_container_width=True,
-            )
-
-        current_voice_id = VOICE_MAP[voice_label]
-        current_pitch = PITCH_MAP[pitch_label]
-        current_rate = SPEED_MAP[speed_label]
-        current_signature = (story_id, current_voice_id, current_pitch, current_rate, plain_story)
-
-        if read_clicked:
-            narration_text = f"{story['title']}.\n\n{plain_story}"
-            try:
-                with st.spinner(
-                    f"Generating neural narration ({voice_label}, {pitch_label}, {speed_label})..."
-                ):
-                    mp3_bytes = synthesize_speech(
-                        text=narration_text,
-                        voice=current_voice_id,
-                        rate=current_rate,
-                        pitch=current_pitch,
-                    )
-                st.session_state["audio_bytes"] = mp3_bytes
-                st.session_state["audio_story_id"] = story_id
-                st.session_state["audio_signature"] = current_signature
-                st.session_state["audio_autoplay"] = True
-            except Exception as exc:
-                st.error(
-                    f"Could not generate audio narration right now: {exc}. "
-                    "Please check your internet connection and try again."
-                )
-
-        has_story_audio = (
-            st.session_state.get("audio_story_id") == story_id
-            and bool(st.session_state.get("audio_bytes"))
-        )
-        if has_story_audio:
-            autoplay_flag = bool(st.session_state.get("audio_autoplay", False))
-            st.audio(
-                st.session_state["audio_bytes"],
-                format="audio/mp3",
-                autoplay=autoplay_flag,
-            )
-            st.session_state["audio_autoplay"] = False
-            if st.session_state.get("audio_signature") != current_signature:
+            with top_col3:
                 st.caption(
-                    "ℹ️ Voice, pitch, or speed changed — click **🔊 Read Story Out Loud** to regenerate audio."
+                    "Fill in every blank below (without peeking at the story!) and click "
+                    "**Reveal My Story!** — or hit **Auto-Fill Silly Words** for an instant laugh."
                 )
 
-        # Downloads & Play Another Story
-        st.write("")
-        act_col1, act_col2, act_col3 = st.columns(3)
-        with act_col1:
-            st.download_button(
-                label="⬇️ Download Audio (.mp3)",
-                data=st.session_state["audio_bytes"] if has_story_audio else b"",
-                file_name=f"blanktotalehq_{story_id}.mp3",
-                mime="audio/mpeg",
-                disabled=not has_story_audio,
-                use_container_width=True,
+            # Dynamic 2-column form
+            missing_set = set(st.session_state.get("missing_keys", []))
+            with st.form(key=f"form_{story_id}"):
+                col_left, col_right = st.columns(2)
+                for idx, blank in enumerate(blanks, start=1):
+                    widget_key = f"input_{story_id}_{blank['key']}"
+                    target_col = col_left if (idx - 1) % 2 == 0 else col_right
+                    is_missing = blank["key"] in missing_set
+                    label_text = (
+                        f"⚠️ {idx}. {blank['label']} (required)"
+                        if is_missing
+                        else f"{idx}. {blank['label']}"
+                    )
+                    with target_col:
+                        st.text_input(
+                            label=label_text,
+                            placeholder=blank["hint"],
+                            key=widget_key,
+                        )
+
+                submitted = st.form_submit_button(
+                    "✨ Reveal My Story!",
+                    type="primary",
+                    use_container_width=True,
+                )
+
+            if submitted:
+                answers: dict[str, str] = {}
+                missing_keys: list[str] = []
+                missing_labels: list[str] = []
+                for idx, blank in enumerate(blanks, start=1):
+                    val = st.session_state.get(f"input_{story_id}_{blank['key']}", "").strip()
+                    draft[blank["key"]] = val
+                    if not val:
+                        missing_keys.append(blank["key"])
+                        missing_labels.append(f"{idx}. {blank['label']}")
+                    else:
+                        answers[blank["key"]] = val
+
+                if missing_keys:
+                    st.session_state["missing_keys"] = missing_keys
+                    st.error(
+                        "Please fill in all blanks before revealing your story! Missing: "
+                        + ", ".join(missing_labels)
+                    )
+                else:
+                    previous_answers = st.session_state.get("submitted_answers", {})
+                    previous_sid = st.session_state.get("submitted_story_id")
+                    st.session_state["missing_keys"] = []
+                    st.session_state["submitted_story_id"] = story_id
+                    st.session_state["submitted_answers"] = answers
+                    st.session_state["just_completed_story_id"] = story_id
+                    record_played_story(story, answers)
+                    if previous_sid != story_id or previous_answers != answers:
+                        clear_audio_state()
+                    st.rerun()
+        else:
+            # Pass-and-Play Party Mode
+            party_players_raw = st.text_input(
+                "Players (optional, comma-separated)",
+                placeholder="e.g., Sunny, Alex, Maya",
+                key="party_players",
             )
-        with act_col2:
-            st.download_button(
-                label="📄 Download Story (.txt)",
-                data=txt_export.encode("utf-8"),
-                file_name=f"blanktotalehq_{story_id}.txt",
-                mime="text/plain",
-                use_container_width=True,
+            players = [p.strip() for p in party_players_raw.split(",") if p.strip()]
+
+            if st.session_state.get("submitted_story_id") == story_id:
+                done_col1, done_col2 = st.columns([4, 1.8])
+                with done_col1:
+                    st.success("🎉 All words are in! Read your hilarious creation below.")
+                with done_col2:
+                    if st.button("✏️ Edit Words / Play Again", use_container_width=True):
+                        st.session_state["submitted_story_id"] = None
+                        st.session_state["submitted_answers"] = {}
+                        st.session_state["party_step"] = 0
+                        st.session_state["party_nonce"] += 1
+                        clear_audio_state()
+                        st.rerun()
+            else:
+                party_step = max(0, min(len(blanks) - 1, int(st.session_state.get("party_step", 0))))
+                st.session_state["party_step"] = party_step
+                current_blank = blanks[party_step]
+                current_nonce = st.session_state.get("party_nonce", 0)
+                is_final_step = party_step == len(blanks) - 1
+
+                st.progress(
+                    (party_step + 1) / len(blanks),
+                    text=f"Word {party_step + 1} of {len(blanks)}",
+                )
+
+                turn_html = ""
+                if players:
+                    current_player = players[party_step % len(players)]
+                    turn_html = f'<div class="party-turn">🎤 {html.escape(current_player)}\'s Turn!</div>'
+
+                st.markdown(
+                    '<div class="party-card">'
+                    f"{turn_html}"
+                    f'<div class="party-label">{html.escape(current_blank["label"])}</div>'
+                    f'<div class="party-hint">{html.escape(current_blank["hint"])}</div>'
+                    "</div>",
+                    unsafe_allow_html=True,
+                )
+
+                party_input_key = f"party_input_{story_id}_{party_step}_{current_nonce}"
+                saved_val = draft.get(current_blank["key"], "")
+                st.session_state.setdefault(party_input_key, saved_val)
+
+                with st.form(key=f"party_form_{story_id}_{party_step}_{current_nonce}"):
+                    st.text_input(
+                        "Enter your word (no peeking!)",
+                        placeholder=current_blank["hint"],
+                        key=party_input_key,
+                    )
+                    submit_label = "✨ Reveal My Story!" if is_final_step else "Next Word ➡️"
+                    party_submitted = st.form_submit_button(
+                        submit_label,
+                        type="primary",
+                        use_container_width=True,
+                    )
+
+                if party_submitted:
+                    entered = st.session_state.get(party_input_key, "").strip()
+                    if not entered:
+                        st.error("Please enter a word before passing the device!")
+                    else:
+                        draft[current_blank["key"]] = entered
+                        if not is_final_step:
+                            st.session_state["party_step"] = party_step + 1
+                            st.session_state["party_nonce"] += 1
+                            st.rerun()
+                        else:
+                            answers = {}
+                            first_missing_idx: int | None = None
+                            for idx, blank in enumerate(blanks):
+                                val = draft.get(blank["key"], "").strip()
+                                if not val and first_missing_idx is None:
+                                    first_missing_idx = idx
+                                answers[blank["key"]] = val
+                            if first_missing_idx is not None:
+                                st.session_state["party_step"] = first_missing_idx
+                                st.session_state["party_nonce"] += 1
+                                st.error(
+                                    f"Oops! Word {first_missing_idx + 1} ({blanks[first_missing_idx]['label']}) is still blank."
+                                )
+                                st.rerun()
+                            else:
+                                previous_answers = st.session_state.get("submitted_answers", {})
+                                previous_sid = st.session_state.get("submitted_story_id")
+                                st.session_state["missing_keys"] = []
+                                st.session_state["submitted_story_id"] = story_id
+                                st.session_state["submitted_answers"] = answers
+                                st.session_state["just_completed_story_id"] = story_id
+                                record_played_story(story, answers)
+                                if previous_sid != story_id or previous_answers != answers:
+                                    clear_audio_state()
+                                st.rerun()
+
+                p_col1, p_col2, p_col3 = st.columns(3)
+                with p_col1:
+                    if st.button(
+                        "⬅️ Previous Word",
+                        disabled=(party_step == 0),
+                        use_container_width=True,
+                    ):
+                        st.session_state["party_step"] = party_step - 1
+                        st.session_state["party_nonce"] += 1
+                        st.rerun()
+                with p_col2:
+                    if st.button("🤪 Silly Word", use_container_width=True):
+                        used_words = {
+                            draft.get(b["key"], "").strip().lower()
+                            for b in blanks
+                            if draft.get(b["key"], "").strip()
+                        }
+                        draft[current_blank["key"]] = get_silly_word(
+                            current_blank["label"], used_words
+                        )
+                        st.session_state["party_nonce"] += 1
+                        st.rerun()
+                with p_col3:
+                    if st.button("🔄 Restart Round", use_container_width=True):
+                        clear_story_inputs(story)
+                        st.session_state["submitted_story_id"] = None
+                        st.session_state["submitted_answers"] = {}
+                        clear_audio_state()
+                        st.rerun()
+
+        # Completed Story Reveal & Read Out Loud
+        if st.session_state.get("submitted_story_id") == story_id:
+            answers = st.session_state["submitted_answers"]
+            plain_story = render_story_plain(story["template"], answers)
+            html_story = render_story_html(story["title"], story["template"], answers)
+            txt_export = (
+                f"{story['title']}\n"
+                f"Category: {story['category']} | BlankToTaleHQ\n"
+                + "=" * 50
+                + "\n\n"
+                + plain_story
+                + "\n"
             )
-        with act_col3:
-            if st.button("🎲 Play Another Story", use_container_width=True):
-                pick_random_story(filtered_stories)
-                st.rerun()
+
+            st.markdown("---")
+            st.markdown("### 🎉 Your Completed Story")
+            st.markdown(html_story, unsafe_allow_html=True)
+
+            # Narrator Controls
+            st.markdown(
+                '<div class="narrator-header">🎧 Read Out Loud</div>',
+                unsafe_allow_html=True,
+            )
+
+            vip_active = bool(st.session_state.get("vip_unlocked") and vip_cfg["configured"])
+            if vip_active:
+                active_engine = st.radio(
+                    "Voice Engine",
+                    options=[ENGINE_FREE, ENGINE_VIP],
+                    horizontal=True,
+                    key="tts_engine",
+                    label_visibility="collapsed",
+                )
+            else:
+                active_engine = ENGINE_FREE
+
+            if vip_active and active_engine == ENGINE_VIP:
+                remaining_reads = max(0, vip_cfg["max_reads"] - st.session_state["vip_reads_used"])
+                g_col1, g_col2, g_col3 = st.columns([2.1, 2.1, 1.8])
+                with g_col1:
+                    gem_voice_label = st.selectbox(
+                        "Gemini Studio Voice",
+                        options=list(GEMINI_VOICE_MAP.keys()),
+                        index=0,
+                        key="gemini_voice_label",
+                    )
+                with g_col2:
+                    gem_style_label = st.selectbox(
+                        "Acting Style",
+                        options=list(GEMINI_STYLE_MAP.keys()),
+                        index=0,
+                        key="gemini_style_label",
+                    )
+                with g_col3:
+                    st.write("")
+                    st.write("")
+                    gem_read_clicked = st.button(
+                        "🔊 Read Out Loud (Gemini)",
+                        type="primary",
+                        disabled=(remaining_reads <= 0),
+                        use_container_width=True,
+                    )
+
+                custom_style = st.text_input(
+                    "Custom acting direction (optional)",
+                    placeholder="e.g., dramatic pirate captain, sleepy wizard, fast auctioneer...",
+                    key="gemini_custom_style",
+                ).strip()
+                effective_style = custom_style if custom_style else GEMINI_STYLE_MAP[gem_style_label]
+                gem_voice_id = GEMINI_VOICE_MAP[gem_voice_label]
+                current_signature = (
+                    "gemini",
+                    active_gemini_model,
+                    story_id,
+                    gem_voice_id,
+                    effective_style,
+                    plain_story,
+                )
+
+                if remaining_reads <= 0:
+                    st.warning(
+                        "Session limit reached for VIP Gemini AI reads. Switch to Free Neural Voices "
+                        "or refresh to keep playing!"
+                    )
+                else:
+                    st.caption(
+                        f"✨ VIP Gemini AI unlocked &bull; Model: `{active_gemini_model}` &bull; "
+                        f"**{remaining_reads} / {vip_cfg['max_reads']}** reads left this session"
+                    )
+
+                if gem_read_clicked:
+                    narration_text = f"{story['title']}.\n\n{plain_story}"
+                    try:
+                        with st.spinner(
+                            f"Generating Gemini AI narration ({active_gemini_model}, {gem_voice_label})..."
+                        ):
+                            wav_bytes = synthesize_gemini_tts(
+                                text=narration_text,
+                                voice_name=gem_voice_id,
+                                style_prompt=effective_style,
+                                api_key=vip_cfg["api_key"],
+                                model=active_gemini_model,
+                            )
+                        st.session_state["audio_bytes"] = wav_bytes
+                        st.session_state["audio_mime"] = "audio/wav"
+                        st.session_state["audio_ext"] = "wav"
+                        st.session_state["audio_story_id"] = story_id
+                        st.session_state["audio_signature"] = current_signature
+                        st.session_state["audio_autoplay"] = True
+                        st.session_state["vip_reads_used"] += 1
+                    except Exception as exc:
+                        st.error(
+                            f"Could not generate Gemini narration right now: {exc}. "
+                            "You can always switch to Free Neural Voices!"
+                        )
+            else:
+                narr_col1, narr_col2, narr_col3, narr_col4 = st.columns([2.1, 1.7, 1.6, 1.6])
+                with narr_col1:
+                    voice_label = st.selectbox(
+                        "Narrator Voice",
+                        options=list(VOICE_MAP.keys()),
+                        index=0,
+                        key="tts_voice_label",
+                    )
+                with narr_col2:
+                    pitch_label = st.selectbox(
+                        "Voice Pitch / Style",
+                        options=list(PITCH_MAP.keys()),
+                        index=2,
+                        key="tts_pitch_label",
+                    )
+                with narr_col3:
+                    speed_label = st.select_slider(
+                        "Playback Speed",
+                        options=list(SPEED_MAP.keys()),
+                        value="1.0x",
+                        key="tts_speed_label",
+                    )
+                with narr_col4:
+                    st.write("")
+                    st.write("")
+                    read_clicked = st.button(
+                        "🔊 Read Story Out Loud",
+                        type="primary",
+                        use_container_width=True,
+                    )
+
+                current_voice_id = VOICE_MAP[voice_label]
+                current_pitch = PITCH_MAP[pitch_label]
+                current_rate = SPEED_MAP[speed_label]
+                current_signature = (
+                    "edge",
+                    story_id,
+                    current_voice_id,
+                    current_pitch,
+                    current_rate,
+                    plain_story,
+                )
+
+                if read_clicked:
+                    narration_text = f"{story['title']}.\n\n{plain_story}"
+                    try:
+                        with st.spinner(
+                            f"Generating neural narration ({voice_label}, {pitch_label}, {speed_label})..."
+                        ):
+                            mp3_bytes = synthesize_speech(
+                                text=narration_text,
+                                voice=current_voice_id,
+                                rate=current_rate,
+                                pitch=current_pitch,
+                            )
+                        st.session_state["audio_bytes"] = mp3_bytes
+                        st.session_state["audio_mime"] = "audio/mp3"
+                        st.session_state["audio_ext"] = "mp3"
+                        st.session_state["audio_story_id"] = story_id
+                        st.session_state["audio_signature"] = current_signature
+                        st.session_state["audio_autoplay"] = True
+                    except Exception as exc:
+                        st.error(
+                            f"Could not generate audio narration right now: {exc}. "
+                            "Please check your internet connection and try again."
+                        )
+
+            has_story_audio = (
+                st.session_state.get("audio_story_id") == story_id
+                and bool(st.session_state.get("audio_bytes"))
+            )
+            audio_mime = st.session_state.get("audio_mime", "audio/mp3")
+            audio_ext = st.session_state.get("audio_ext", "mp3")
+            dl_mime = "audio/wav" if audio_ext == "wav" else "audio/mpeg"
+            if has_story_audio:
+                autoplay_flag = bool(st.session_state.get("audio_autoplay", False))
+                st.audio(
+                    st.session_state["audio_bytes"],
+                    format=audio_mime,
+                    autoplay=autoplay_flag,
+                )
+                st.session_state["audio_autoplay"] = False
+                if st.session_state.get("audio_signature") != current_signature:
+                    st.caption(
+                        "ℹ️ Narration settings changed — click **Read Out Loud** to regenerate audio."
+                    )
+
+            # Downloads & Play Another Story
+            st.write("")
+            act_col1, act_col2, act_col3 = st.columns(3)
+            with act_col1:
+                st.download_button(
+                    label=f"⬇️ Download Audio (.{audio_ext})",
+                    data=st.session_state["audio_bytes"] if has_story_audio else b"",
+                    file_name=f"blanktotalehq_{story_id}.{audio_ext}",
+                    mime=dl_mime,
+                    disabled=not has_story_audio,
+                    use_container_width=True,
+                )
+            with act_col2:
+                st.download_button(
+                    label="📄 Download Story (.txt)",
+                    data=txt_export.encode("utf-8"),
+                    file_name=f"blanktotalehq_{story_id}.txt",
+                    mime="text/plain",
+                    use_container_width=True,
+                )
+            with act_col3:
+                if st.button("🎲 Play Another Story", use_container_width=True):
+                    pick_random_story(filtered_stories)
+                    st.rerun()
 
 
 if __name__ == "__main__":

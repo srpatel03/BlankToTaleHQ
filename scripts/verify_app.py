@@ -285,7 +285,106 @@ def main() -> int:
     assert at.info and "No stories match" in at.info[0].value
     print("[PASS] 10. Clear History resets session history; unmatched search shows empty-state notice.")
 
-    print("\nALL 10/10 FULL-FEATURE APPTEST + LIVE EDGE-TTS CHECKS PASSED!")
+    # 11. Verify password-gated VIP Gemini AI Voices, dynamic model discovery, options tab, & lock UX
+    import os
+    from types import SimpleNamespace
+
+    pcm_sample = b"\x00\x01" * 100
+    wav_out = btt_app.ensure_wav_bytes(pcm_sample)
+    assert wav_out.startswith(b"RIFF") and b"WAVE" in wav_out[:16], "ensure_wav_bytes did not emit valid RIFF/WAVE header."
+    assert btt_app.ensure_wav_bytes(wav_out) == wav_out, "ensure_wav_bytes modified existing WAV container."
+    assert btt_app.verify_vip_password("secret-vip-pass", ["secret-vip-pass"]) is True
+    assert btt_app.verify_vip_password("wrong-pass", ["secret-vip-pass"]) is False
+    assert btt_app.verify_vip_password("", ["secret-vip-pass"]) is False
+
+    # Unit-test parse_gemini_model_list sorting, prefix stripping, and action filtering
+    mock_models = [
+        SimpleNamespace(name="models/text-embedding-004", display_name="Embedding 004", description="embed", supported_actions=["embedContent"]),
+        SimpleNamespace(name="models/gemini-2.5-pro", display_name="Gemini 2.5 Pro", description="general", supported_actions=["generateContent"]),
+        SimpleNamespace(name="models/gemini-3.8-flash-tts", display_name="Gemini 3.8 Flash TTS", description="text-to-speech", supported_actions=["generateContent"]),
+        SimpleNamespace(name="models/gemini-4.0-flash-tts", display_name="Gemini 4.0 Flash TTS", description="text-to-speech", supported_actions=["generateContent"]),
+    ]
+    parsed_models = btt_app.parse_gemini_model_list(mock_models)
+    parsed_ids = [m["id"] for m in parsed_models]
+    assert parsed_ids == [
+        "gemini-4.0-flash-tts",
+        "gemini-3.8-flash-tts",
+        "gemini-2.5-pro",
+    ], f"Unexpected parsed model order: {parsed_ids}"
+    assert parsed_models[0]["is_tts"] is True and parsed_models[2]["is_tts"] is False
+
+    old_key = os.environ.get("GEMINI_API_KEY")
+    old_pw = os.environ.get("VIP_VOICE_PASSWORD")
+    try:
+        os.environ["GEMINI_API_KEY"] = "test-dummy-key-never-called"
+        os.environ["VIP_VOICE_PASSWORD"] = "secret-vip-pass"
+
+        vip_at = AppTest.from_file(APP_PATH, default_timeout=30).run()
+        assert_no_errors(vip_at, "vip initial load")
+        assert vip_at.session_state["vip_unlocked"] is False
+        assert not any(sb.key == "vip_model_select" for sb in vip_at.selectbox), "VIP model selector should be hidden while locked."
+        assert not any(ti.key == "vip_custom_model" for ti in vip_at.text_input), "VIP custom model input should be hidden while locked."
+
+        # Wrong passcode should fail and increment attempts
+        vip_at.sidebar.text_input(key="vip_passcode_input").set_value("wrong-pass")
+        find_button(vip_at.sidebar.button, "🔓 Unlock VIP Voices").click().run()
+        assert vip_at.session_state["vip_unlocked"] is False
+        assert vip_at.session_state["vip_failed_attempts"] == 1
+        assert vip_at.error and "Incorrect passcode" in vip_at.error[0].value
+
+        # Correct passcode should unlock VIP controls & VIP Gemini Options tab
+        vip_at.sidebar.text_input(key="vip_passcode_input").set_value("secret-vip-pass")
+        find_button(vip_at.sidebar.button, "🔓 Unlock VIP Voices").click().run()
+        assert_no_errors(vip_at, "vip correct unlock")
+        assert vip_at.session_state["vip_unlocked"] is True
+
+        # Confirm VIP Gemini Options tab controls render
+        assert vip_at.checkbox(key="vip_tts_only") is not None
+        assert vip_at.selectbox(key="vip_model_select") is not None
+        assert vip_at.text_input(key="vip_custom_model") is not None
+        assert any(b.label == "🔄 Refresh Models from Gemini API" for b in vip_at.button)
+        assert any(b.label == "🔊 Test Selected Model" for b in vip_at.button)
+
+        # Custom model ID override updates active model immediately
+        vip_at.text_input(key="vip_custom_model").set_value("gemini-4.0-flash-tts").run()
+        assert_no_errors(vip_at, "vip custom model override")
+        sidebar_caps = "\n".join(c.value for c in vip_at.sidebar.caption)
+        assert "gemini-4.0-flash-tts" in sidebar_caps, f"Sidebar did not reflect override model: {sidebar_caps!r}"
+
+        # Complete a story to verify Gemini narrator controls appear with active model
+        find_button(vip_at.button, "🤪 Auto-Fill Silly Words").click().run()
+        find_button(vip_at.button, "✨ Reveal My Story!").click().run()
+        assert_no_errors(vip_at, "vip reveal story")
+
+        engine_radio = vip_at.radio(key="tts_engine")
+        assert list(engine_radio.options) == [
+            "🆓 Free Neural Voices (edge-tts)",
+            "✨ VIP Gemini AI Voices",
+        ]
+        assert len(vip_at.selectbox(key="gemini_voice_label").options) == 8
+        assert len(vip_at.selectbox(key="gemini_style_label").options) == 6
+        assert vip_at.text_input(key="gemini_custom_style") is not None
+        assert "gemini-4.0-flash-tts" in "\n".join(c.value for c in vip_at.caption)
+
+        # Lock VIP cleanly and confirm VIP options disappear
+        find_button(vip_at.sidebar.button, "🔒 Lock VIP").click().run()
+        assert_no_errors(vip_at, "vip lock")
+        assert vip_at.session_state["vip_unlocked"] is False
+        assert vip_at.session_state["tts_engine"] == "🆓 Free Neural Voices (edge-tts)"
+        assert not any(sb.key == "vip_model_select" for sb in vip_at.selectbox)
+    finally:
+        if old_key is None:
+            os.environ.pop("GEMINI_API_KEY", None)
+        else:
+            os.environ["GEMINI_API_KEY"] = old_key
+        if old_pw is None:
+            os.environ.pop("VIP_VOICE_PASSWORD", None)
+        else:
+            os.environ["VIP_VOICE_PASSWORD"] = old_pw
+
+    print("[PASS] 11. VIP Gemini AI passcode gate, dynamic model parser, Options tab, custom override, WAV wrapper, & Lock VIP work cleanly.")
+
+    print("\nALL 11/11 FULL-FEATURE APPTEST + LIVE EDGE-TTS CHECKS PASSED!")
     return 0
 
 

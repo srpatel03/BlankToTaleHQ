@@ -143,6 +143,27 @@ python scripts/verify_app.py
 
 ---
 
+## 🔐 Optional: Password-Gated VIP Gemini AI Voices (No Database Needed)
+
+BlankToTaleHQ stays **100% free and keyless** for everyone by default using `edge-tts`. If you want to unlock expressive **Gemini AI studio voices** (`google-genai`) for friends, family, or demos using your own Gemini API key — without ever exposing the key to users or setting up a SQL database — add two secrets to `.streamlit/secrets.toml` (template in `.streamlit/secrets.toml.example`) or **Streamlit Community Cloud → Settings → Secrets**:
+
+```toml
+GEMINI_API_KEY = "paste-your-gemini-api-key-here"
+VIP_VOICE_PASSWORD = "choose-a-strong-passphrase"
+# Or support multiple passphrases:
+# VIP_VOICE_PASSWORDS = ["family-passphrase", "demo-passphrase"]
+# Optional overrides:
+# GEMINI_TTS_MODEL = "gemini-3.8-flash-tts"
+# VIP_MAX_READS_PER_SESSION = 15
+```
+
+- **Server-side only:** Your API key never leaves Python/Streamlit and is redacted from any error messages.
+- **Built-in guardrails:** Constant-time password check (`hmac.compare_digest`), 5-try session lockout, and a per-session read cap (default `15`). Set a hard monthly budget cap on your Google AI / Cloud billing dashboard for extra peace of mind.
+- **8 Gemini Studio Voices + 6 Acting Styles** plus an optional **custom acting direction** prompt and `.wav` download when unlocked.
+- **`⚙️ VIP Gemini Options` tab (when unlocked):** Queries available models live from your Gemini API key (`client.models.list()`), prioritizes TTS-optimized models, lets you enter a custom model ID override, includes a one-click **Test Selected Model** audio check, and shows all discovered models — so you never have to redeploy when Google releases a newer model.
+
+---
+
 ## 📁 Project Structure
 
 ```text
